@@ -4,7 +4,7 @@
     <title>Entertainment News | CableTV.com</title>
     <link>https://www.cabletv.com/category/news</link>
     <description>Super fans, rejoice! Our entertainment news keeps you passionate about sports, TV, and streaming.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 04:03:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:53:20 +0000</lastBuildDate>
     <language>en-US</language>
     <atom:link href="https://www.cabletv.com/category/news/feed" rel="self" type="application/rss+xml"/>
     <sy:updatePeriod>hourly</sy:updatePeriod>
@@ -19,6 +19,719 @@
       <width>32</width>
       <height>32</height>
     </image>
+    <item>
+      <title>It Pains Me to Say It, But The Live-Action Zelda Movie Looks Good, Actually</title>
+      <link>https://www.cabletv.com/news/the-legend-of-zelda-movie-direct-recap</link>
+      <pubDate>Tue, 22 Dec 2026 11:01:28 +0000</pubDate>
+      <dc:creator><![CDATA[CableTV.com]]></dc:creator>
+      <guid isPermaLink="false">https://www.cabletv.com/news/the-legend-of-zelda-movie-direct-recap</guid>
+      <description><![CDATA[<p>The first “Legend of Zelda” movie trailer just dropped in a dedicated Nintendo Direct, and fans are already forming their opinions about the live-action film.</p>]]></description>
+      <content:encoded><![CDATA[<div style="margin:20px 0;text-align:center;"><img src="https://www.cabletv.com/app/uploads/2026/12/ZeldaPoster1200x630.webp" alt="" style="max-width:100%;height:auto;border-radius:8px;"/></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>An update from Shigeru Miyamoto</h2><p>
+I’ll admit it: When Nintendo first announced that it was partnering with Sony to make a live-action “Legend of Zelda” film, I was disappointed. I was hoping for an animated film (dare I hope for a Ghibli adaptation?) to really capture the magic of Hyrule. And it was hard to tell if the movie would be good from just the few stills Nintendo released at the time.
+
+But this morning, Nintendo held <a href="https://www.youtube.com/watch?v=vCSXGgZgC1g" rel="noopener" target="_blank">one of its famous Nintendo Directs</a>, this time focused entirely on the upcoming film instead of any games. In this Direct, we got our first look at the “Legend of Zelda” trailer and some more casting announcements, and guys, I’m feeling optimistic. I reserve the right to change my mind once the movie actually comes out, but I think it looks pretty good.
+
+Don’t believe me? Keep reading and I’ll discuss both the trailer and the new cast members it revealed.</p></div></div><div class="row section--padding-bottom-30"><div class="columns small-12 medium-12 large-12">
+<div class="row align-center vc-email-subscribe__wrapper">
+<div class="columns small-12 large-6">
+<div class="callout-area">
+
+<div class="callout-text">
+<h3>Keep up with all the latest in entertainment news</h3> <p>Subscribe to CableTV.com's email newsletter for the latest TV event viewing guides, entertaining takes, and money-saving promotions.</p> </div>
+</div>
+</div>
+<div class="columns small-12 large-6">
+<div class="vc-email-subscribe">
+<div class="vc-email-subscribe__inline-form">
+<form action="https://cabletv.activehosted.com/proc.php" class="_form _form_19 _inline-form" id="_form_19_" method="POST">
+<input name="u" type="hidden" value="19"/>
+<input name="f" type="hidden" value="19"/>
+<input name="s" type="hidden"/>
+<input name="c" type="hidden" value="0"/>
+<input name="m" type="hidden" value="0"/>
+<input name="act" type="hidden" value="sub"/>
+<input name="v" type="hidden" value="2"/>
+<input name="or" type="hidden" value="8b2db1a6b150094e4ac73dc0ec08c9b4"/>
+<input id="ls" name="ls" type="hidden" value="1"/>
+<input id="nlbox_2" name="nlbox[]" type="hidden" value="2"/><input id="nlbox_3" name="nlbox[]" type="hidden" value="3"/><input id="nlbox_5" name="nlbox[]" type="hidden" value="5"/><input id="nlbox_16" name="nlbox[]" type="hidden" value="16"/><input id="nlbox_17" name="nlbox[]" type="hidden" value="17"/> <div class="_form-content">
+<div class="_field-wrapper">
+<input class="field-email" id="email" name="email" placeholder="Email Address" required="" type="text"/>
+<label class="show-for-sr" for="email">Email*</label>
+</div>
+<div class="_field-wrapper">
+<input class="field-zip" id="field[1]" maxlength="5" minlength="5" name="field[1]" pattern="[0-9]{5}" placeholder="Zip Code" required="" type="text"/>
+<label class="show-for-sr" for="field[1]">Zip code*</label>
+</div>
+<div class="_button-wrapper _inline-style">
+<button class="button button--generic" id="_form_19_submit" type="submit">
+        Sign Up
+      </button>
+</div>
+
+</div>
+
+</form>
+<script type="text/javascript">
+window.cfields = {"1":"zip_code"};
+window._show_thank_you = function(id, message, trackcmp_url, email) {
+  var form = document.getElementById('_form_' + id + '_'), thank_you = form.querySelector('._form-thank-you');
+  form.querySelector('._form-content').style.display = 'none';
+  thank_you.innerHTML = message;
+  thank_you.style.display = 'block';
+  const vgoAlias = typeof visitorGlobalObjectAlias === 'undefined' ? 'vgo' : visitorGlobalObjectAlias;
+  var visitorObject = window;
+  if (email && typeof visitorObject !== 'undefined') {
+    visitorObject('setEmail', email);
+    visitorObject('update');
+  } else if (typeof(trackcmp_url) != 'undefined' && trackcmp_url) {
+    // Site tracking URL to use after inline form submission.
+    _load_script(trackcmp_url);
+  }
+  if (typeof window._form_callback !== 'undefined') window._form_callback(id);
+};
+window._show_error = function(id, message, html) {
+  var form = document.getElementById('_form_' + id + '_'),
+    err = document.createElement('div'),
+    button = form.querySelector('button'),
+    old_error = form.querySelector('._form_error');
+  if (old_error) old_error.parentNode.removeChild(old_error);
+  err.innerHTML = message;
+  err.className = '_error-inner _form_error _no_arrow';
+  var wrapper = document.createElement('div');
+  wrapper.className = '_form-inner';
+  wrapper.appendChild(err);
+  button.parentNode.insertBefore(wrapper, button);
+  var submitButton = form.querySelector('');
+  submitButton.disabled = false;
+  submitButton.classList.remove('processing');
+  if (html) {
+    var div = document.createElement('div');
+    div.className = '_error-html';
+    div.innerHTML = html;
+    err.appendChild(div);
+  }
+};
+window._load_script = function(url, callback, isSubmit) {
+  var head = document.querySelector('head'), script = document.createElement('script'), r = false;
+  var submitButton = document.querySelector('#_form_19_submit');
+  script.type = 'text/javascript';
+  script.charset = 'utf-8';
+  script.src = url;
+  if (callback) {
+    script.onload = script.onreadystatechange = function() {
+      if (!r && (!this.readyState || this.readyState == 'complete')) {
+        r = true;
+        callback();
+      }
+    };
+  }
+  script.onerror = function() {
+    if (isSubmit) {
+      if (script.src.length > 10000) {
+        _show_error("19", "Sorry, your submission failed. Please shorten your responses and try again.");
+      } else {
+        _show_error("19", "Sorry, your submission failed. Please try again.");
+      }
+      submitButton.disabled = false;
+      submitButton.classList.remove('processing');
+    }
+  }
+  head.appendChild(script);
+};
+(function() {
+  if (window.location.search.search("excludeform") !== -1) return false;
+  var getCookie = function(name) {
+    var match = document.cookie.match(new RegExp('(^|; )' + name + '=([^;]+)'));
+    return match ? match[2] : null;
+  }
+  var setCookie = function(name, value) {
+    var now = new Date();
+    var time = now.getTime();
+    var expireTime = time + 1000 * 60 * 60 * 24 * 365;
+    now.setTime(expireTime);
+    document.cookie = name + '=' + value + '; expires=' + now + ';path=/; Secure; SameSite=Lax;';
+  }
+      var addEvent = function(element, event, func) {
+    if (element.addEventListener) {
+      element.addEventListener(event, func);
+    } else {
+      var oldFunc = element['on' + event];
+      element['on' + event] = function() {
+        oldFunc.apply(this, arguments);
+        func.apply(this, arguments);
+      };
+    }
+  }
+  var _removed = false;
+    var form_to_submit = document.getElementById('_form_19_');
+  var allInputs = form_to_submit.querySelectorAll('input, select, textarea'), tooltips = [], submitted = false;
+  var getUrlParam = function(name) {
+    var params = new URLSearchParams(window.location.search);
+    return params.get(name) || false;
+  };
+  var acctDateFormat = "%m/%d/%Y";
+  var getNormalizedDate = function(date, acctFormat) {
+    var decodedDate = decodeURIComponent(date);
+    if (acctFormat && acctFormat.match(/(%d|%e).*%m/gi) !== null) {
+      return decodedDate.replace(/(\d{2}).*(\d{2}).*(\d{4})/g, '$3-$2-$1');
+    } else if (Date.parse(decodedDate)) {
+      var dateObj = new Date(decodedDate);
+      var year = dateObj.getFullYear();
+      var month = dateObj.getMonth() + 1;
+      var day = dateObj.getDate();
+      return `${year}-${month < 10 ? `0${month}` : month}-${day < 10 ? `0${day}` : day}`;
+    }
+    return false;
+  };
+  var getNormalizedTime = function(time) {
+    var hour, minutes;
+    var decodedTime = decodeURIComponent(time);
+    var timeParts = Array.from(decodedTime.matchAll(/(\d{1,2}):(\d{1,2})\W*()?/gm))[0];
+    if (timeParts[3]) { // 12 hour format
+      var isPM = timeParts[3].toLowerCase() === 'pm';
+      if (isPM) {
+        hour = parseInt(timeParts[1]) === 12 ? '12' : `${parseInt(timeParts[1]) + 12}`;
+      } else {
+        hour = parseInt(timeParts[1]) === 12 ? '0' : timeParts[1];
+      }
+    } else { // 24 hour format
+      hour = timeParts[1];
+    }
+    var normalizedHour = parseInt(hour) < 10 ? `0${parseInt(hour)}` : hour;
+    var minutes = timeParts[2];
+    return `${normalizedHour}:${minutes}`;
+  };
+  for (var i = 0; i < allInputs.length; i++) {
+    var regexStr = "field\\[(\\d+)\\]";
+    var results = new RegExp(regexStr).exec(allInputs.name);
+    if (results != undefined) {
+      allInputs.dataset.name = allInputs.name.match(/\$/)
+        ? `${window.cfields]}_time`
+        : window.cfields];
+    } else {
+      allInputs.dataset.name = allInputs.name;
+    }
+    var fieldVal = getUrlParam(allInputs.dataset.name);
+    if (fieldVal) {
+      if (allInputs.dataset.autofill === "false") {
+        continue;
+      }
+      if (allInputs.type == "radio" || allInputs.type == "checkbox") {
+        if (allInputs.value == fieldVal) {
+          allInputs.checked = true;
+        }
+      } else if (allInputs.type == "date") {
+        allInputs.value = getNormalizedDate(fieldVal, acctDateFormat);
+      } else if (allInputs.type == "time") {
+        allInputs.value = getNormalizedTime(fieldVal);
+      } else {
+        allInputs.value = fieldVal;
+      }
+    }
+  }
+  var remove_tooltips = function() {
+    for (var i = 0; i < tooltips.length; i++) {
+      tooltips.tip.parentNode.removeChild(tooltips.tip);
+    }
+    tooltips = [];
+  };
+  var remove_tooltip = function(elem) {
+    for (var i = 0; i < tooltips.length; i++) {
+      if (tooltips.elem === elem) {
+        tooltips.tip.parentNode.removeChild(tooltips.tip);
+        tooltips.splice(i, 1);
+        return;
+      }
+    }
+  };
+  var create_tooltip = function(elem, text) {
+    var tooltip = document.createElement('div'),
+      arrow = document.createElement('div'),
+      inner = document.createElement('div'), new_tooltip = {};
+    if (elem.type != 'radio' && elem.type != 'checkbox') {
+      tooltip.className = '_error';
+      arrow.className = '_error-arrow';
+      inner.className = '_error-inner';
+      inner.innerHTML = text;
+      tooltip.appendChild(arrow);
+      tooltip.appendChild(inner);
+      elem.parentNode.appendChild(tooltip);
+    } else {
+      tooltip.className = '_error-inner _no_arrow';
+      tooltip.innerHTML = text;
+      elem.parentNode.insertBefore(tooltip, elem);
+      new_tooltip.no_arrow = true;
+    }
+    new_tooltip.tip = tooltip;
+    new_tooltip.elem = elem;
+    tooltips.push(new_tooltip);
+    return new_tooltip;
+  };
+  var resize_tooltip = function(tooltip) {
+    var rect = tooltip.elem.getBoundingClientRect();
+    var doc = document.documentElement,
+      scrollPosition = rect.top - ((window.pageYOffset || doc.scrollTop) - (doc.clientTop || 0));
+    if (scrollPosition < 40) {
+      tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _below';
+    } else {
+      tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _above';
+    }
+  };
+  var resize_tooltips = function() {
+    if (_removed) return;
+    for (var i = 0; i < tooltips.length; i++) {
+      if (!tooltips.no_arrow) resize_tooltip(tooltips);
+    }
+  };
+  var validate_field = function(elem, remove) {
+    var tooltip = null, value = elem.value, no_error = true;
+    remove ? remove_tooltip(elem) : false;
+    if (elem.type != 'checkbox') elem.className = elem.className.replace(/ ?_has_error ?/g, '');
+    if (elem.getAttribute('required') !== null) {
+      if (elem.type == 'radio' || (elem.type == 'checkbox' && /any/.test(elem.className))) {
+        var elems = form_to_submit.elements;
+        if (!(elems instanceof NodeList || elems instanceof HTMLCollection) || elems.length <= 1) {
+          no_error = elem.checked;
+        }
+        else {
+          no_error = false;
+          for (var i = 0; i < elems.length; i++) {
+            if (elems.checked) no_error = true;
+          }
+        }
+        if (!no_error) {
+          tooltip = create_tooltip(elem, "Please select an option.");
+        }
+      } else if (elem.type =='checkbox') {
+        var elems = form_to_submit.elements, found = false, err = [];
+        no_error = true;
+        for (var i = 0; i < elems.length; i++) {
+          if (elems.getAttribute('required') === null) continue;
+          if (!found && elems !== elem) return true;
+          found = true;
+          elems.className = elems.className.replace(/ ?_has_error ?/g, '');
+          if (!elems.checked) {
+            no_error = false;
+            elems.className = elems.className + ' _has_error';
+            err.push("Checking %s is required".replace("%s", elems.value));
+          }
+        }
+        if (!no_error) {
+          tooltip = create_tooltip(elem, err.join('<br/>'));
+        }
+      } else if (elem.tagName == 'SELECT') {
+        var selected = true;
+        if (elem.multiple) {
+          selected = false;
+          for (var i = 0; i < elem.options.length; i++) {
+            if (elem.options.selected) {
+              selected = true;
+              break;
+            }
+          }
+        } else {
+          for (var i = 0; i < elem.options.length; i++) {
+            if (elem.options.selected
+              && (!elem.options.value
+              || (elem.options.value.match(/\n/g)))
+            ) {
+              selected = false;
+            }
+          }
+        }
+        if (!selected) {
+          elem.className = elem.className + ' _has_error';
+          no_error = false;
+          tooltip = create_tooltip(elem, "Please select an option.");
+        }
+      } else if (value === undefined || value === null || value === '') {
+        elem.className = elem.className + ' _has_error';
+        no_error = false;
+        tooltip = create_tooltip(elem, "This field is required.");
+      }
+    }
+    if (no_error && (elem.id == 'field[]' || elem.id == 'ca[11]')) {
+      if (elem.className.includes('phone-input-error')) {
+        elem.className = elem.className + ' _has_error';
+        no_error = false;
+      }
+    }
+    if (no_error && elem.name == 'email') {
+      if (!value.match(/^[\+_a-z0-9-'&=]+(\.[\+_a-z0-9-']+)*@+(\.+)*(\.{2,})$/i)) {
+        elem.className = elem.className + ' _has_error';
+        no_error = false;
+        tooltip = create_tooltip(elem, "Enter a valid email address.");
+      }
+    }
+    if (no_error && /date_field/.test(elem.className)) {
+      if (!value.match(/^\d\d\d\d-\d\d-\d\d$/)) {
+        elem.className = elem.className + ' _has_error';
+        no_error = false;
+        tooltip = create_tooltip(elem, "Enter a valid date.");
+      }
+    }
+    tooltip ? resize_tooltip(tooltip) : false;
+    return no_error;
+  };
+  var needs_validate = function(el) {
+    if(el.getAttribute('required') !== null){
+      return true
+    }
+    if(el.name === 'email' && el.value !== ""){
+      return true
+    }
+    if((el.id == 'field[]' || el.id == 'ca[11]') && el.className.includes('phone-input-error')){
+      return true
+    }
+    return false
+  };
+  var validate_form = function(e) {
+    var err = form_to_submit.querySelector('._form_error'), no_error = true;
+    if (!submitted) {
+      submitted = true;
+      for (var i = 0, len = allInputs.length; i < len; i++) {
+        var input = allInputs;
+        if (needs_validate(input)) {
+          if (input.type == 'tel') {
+            addEvent(input, 'blur', function() {
+              this.value = this.value.trim();
+              validate_field(this, true);
+            });
+          }
+          if (input.type == 'text' || input.type == 'number' || input.type == 'time') {
+            addEvent(input, 'blur', function() {
+              this.value = this.value.trim();
+              validate_field(this, true);
+            });
+            addEvent(input, 'input', function() {
+              validate_field(this, true);
+            });
+          } else if (input.type == 'radio' || input.type == 'checkbox') {
+            (function(el) {
+              var radios = form_to_submit.elements;
+              for (var i = 0; i < radios.length; i++) {
+                addEvent(radios, 'click', function() {
+                  validate_field(el, true);
+                });
+              }
+            })(input);
+          } else if (input.tagName == 'SELECT') {
+            addEvent(input, 'change', function() {
+              validate_field(this, true);
+            });
+          } else if (input.type == 'textarea'){
+            addEvent(input, 'input', function() {
+              validate_field(this, true);
+            });
+          }
+        }
+      }
+    }
+    remove_tooltips();
+    for (var i = 0, len = allInputs.length; i < len; i++) {
+      var elem = allInputs;
+      if (needs_validate(elem)) {
+        if (elem.tagName.toLowerCase() !== "select") {
+          elem.value = elem.value.trim();
+        }
+        validate_field(elem) ? true : no_error = false;
+      }
+    }
+    if (!no_error && e) {
+      e.preventDefault();
+    }
+    resize_tooltips();
+    return no_error;
+  };
+  addEvent(window, 'resize', resize_tooltips);
+  addEvent(window, 'scroll', resize_tooltips);
+  var hidePhoneInputError = function(inputId) {
+    var errorMessage = document.getElementById("error-msg-" + inputId);
+    var input = document.getElementById(inputId);
+    errorMessage.classList.remove("phone-error");
+    errorMessage.classList.add("phone-error-hidden");
+    input.classList.remove("phone-input-error");
+  };
+  var initializePhoneInput = function(input, defaultCountry) {
+    return window.intlTelInput(input, {
+      utilsScript: "https://unpkg.com/intl-tel-input@17.0.18/build/js/utils.js",
+      autoHideDialCode: false,
+      separateDialCode: true,
+      initialCountry: defaultCountry,
+      preferredCountries: []
+    });
+  }
+  var setPhoneInputEventListeners = function(inputId, input, iti) {
+    input.addEventListener('blur', function() {
+      var errorMessage = document.getElementById("error-msg-" + inputId);
+      if (input.value.trim()) {
+        if (iti.isValidNumber()) {
+          iti.setNumber(iti.getNumber());
+          if (errorMessage.classList.contains("phone-error")){
+            hidePhoneInputError(inputId);
+          }
+        } else {
+          showPhoneInputError(inputId)
+        }
+      } else {
+        if (errorMessage.classList.contains("phone-error")){
+          hidePhoneInputError(inputId);
+        }
+      }
+    });
+    input.addEventListener("countrychange", function() {
+      iti.setNumber('');
+    });
+    input.addEventListener("keydown", function(e) {
+      var charCode = (e.which) ? e.which : e.keyCode;
+      if (charCode > 31 && (charCode < 48 || charCode > 57) && charCode !== 8) {
+        e.preventDefault();
+      }
+    });
+  };
+  var showPhoneInputError = function(inputId) {
+    var errorMessage = document.getElementById("error-msg-" + inputId);
+    var input = document.getElementById(inputId);
+    errorMessage.classList.add("phone-error");
+    errorMessage.classList.remove("phone-error-hidden");
+    input.classList.add("phone-input-error");
+  };
+  var _form_serialize = function(form){if(!form||form.nodeName!=="FORM"){return }var i,j,q=[];for(i=0;i<form.elements.length;i++){if(form.elements.name===""){continue}switch(form.elements.nodeName){case"INPUT":switch(form.elements.type){case"tel":q.push(form.elements.name+"="+encodeURIComponent(form.elements.previousSibling.querySelector('div.iti__selected-dial-code').innerText)+encodeURIComponent(" ")+encodeURIComponent(form.elements.value));break;case"text":case"number":case"date":case"time":case"hidden":case"password":case"button":case"reset":case"submit":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"checkbox":case"radio":if(form.elements.checked){q.push(form.elements.name+"="+encodeURIComponent(form.elements.value))}break;case"file":break}break;case"TEXTAREA":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"SELECT":switch(form.elements.type){case"select-one":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"select-multiple":for(j=0;j<form.elements.options.length;j++){if(form.elements.options.selected){q.push(form.elements.name+"="+encodeURIComponent(form.elements.options.value))}}break}break;case"BUTTON":switch(form.elements.type){case"reset":case"submit":case"button":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break}break}}return q.join("&")};
+  const formSupportsPost = false;
+  var form_submit = function(e) {
+    e.preventDefault();
+    if (validate_form()) {
+      // use this trick to get the submit button & disable it using plain javascript
+      var submitButton = e.target.querySelector('#_form_19_submit');
+      submitButton.disabled = true;
+      submitButton.classList.add('processing');
+            var serialized = _form_serialize(
+        document.getElementById('_form_19_')
+      ).replace(/%0A/g, '\\n');
+      var err = form_to_submit.querySelector('._form_error');
+      err ? err.parentNode.removeChild(err) : false;
+      async function submitForm() {
+       var formData = new FormData();
+       const searchParams = new URLSearchParams(serialized);
+       searchParams.forEach((value, key) => {
+        formData.append(key, value);
+       });
+       const response = await fetch('https://cabletv.activehosted.com/proc.php?jsonp=true', {
+        headers: {
+         "Accept": "application/json"
+        },
+        body: formData,
+        method: "POST"
+       });
+       return response.json();
+      }
+      if (formSupportsPost) {
+       submitForm().then((data) => {
+        eval(data.js);
+       });
+      } else {
+       _load_script('https://cabletv.activehosted.com/proc.php?' + serialized + '&jsonp=true', null, true);
+      }
+    }
+    return false;
+  };
+  addEvent(form_to_submit, 'submit', form_submit);
+})();
+</script>
+<p class="vc-email-subscribe__disclaimer">
+          By signing up, you agree to our <a href="/privacy-policy-terms-and-conditions">Privacy Policy &amp; Terms and Conditions</a>.
+        </p>
+</div>
+</div>
+</div>
+</div>
+</div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>The new “Legend of Zelda” trailer</h2><p>
+The new movie is simply called “The Legend of Zelda,” with no subtitle, but to my eyes, it seems to be taking cues from two of the best Zelda games: “Breath of the Wild” and “Ocarina of Time.”
+
+From “Breath of the Wild,” it takes the Blood Moon, the Koroks, and the architecture in Zora’s Domain. Zelda is even wearing her signature “Breath of the Wild” blue tunic in some scenes. But in the same trailer, we also see Link play Epona’s Song on an ocarina, a forest village full of Kokori and their fairies, and Impa in her prime as Zelda’s mentor just like in “Ocarina of Time.”
+
+And then there’s Ganondorf. In this movie, he just looks like a regular guy, not the swirling miasma of dark magic we know as Calamity Ganon in “Breath of the Wild.” Ganon’s lore is vast and complicated in the games, but it looks to me like we might see Ganon’s origin and corruption from the only male Gerudo to the world’s greatest evil.
+
+Speaking of the Gerudo — this trailer shows us each of Hyrule’s main five races: Hylians, Gorons, Rito, Zora, and Gerudo. Three of the five are CGI (as you might expect), but they look pretty good. I still wish we could have seen them in some hand-drawn 2D animation, but director Wes Ball seems to have a decent vision so far.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>The new cast members</h2><p>
+Nintendo Direct casting announcements are usually full of ups and downs, giving us both Jack Black Bowser and Chris Pratt Mario in one fell swoop. But this Direct’s casting announcements were all hits, no flops.Let’s start with the Triforce users. We already knew that Bo Bragason and Benjamin Evan Ainsworth would be playing Zelda and Link, respectively. But this Direct came with the announcement that Uli Latukefu would be playing Ganondorf.
+
+You know Latukefu better as a younger version of Dwayne “The Rock” Johnson: He played Johnson in “Young Rock” as well as Johnson’s character’s son Hurut in “Black Adam.”
+
+Like I said earlier, I think it’s interesting to make Ganondorf just a regular handsome man, with nary a lock of the Gerudo’s signature red hair. But then again, sometimes Ganon is a big blue pig guy, and sometimes he’s a cursed pile of ghost hands, so it’s not like his form is super consistent in the games either. I’m excited to see Latukefu’s performance regardless.We also got our first look at the supporting cast, and man, what great picks.
+
+The first is Dichen Lachman as Impa. I first knew her as the Inhuman Jiaying from Marvel’s “Agents of S.H.I.E.L.D.,” but you probably know her as the enigmatic Ms. Casey on Apple TV’s “Severance.” From both roles, we know that Lachman can carry a character with a lot of mystique and authority, making her perfect for Zelda’s warrior mentor and protector.
+
+The next casting announcement is something I never saw coming, mostly because I wasn’t expecting this character to show up at all. Simon Helberg is Beedle. Simon Helberg is, of course, best known as Howard Wolowitz on “The Big Bang Theory.” And Beedle is a travelling shopkeeper, one of the last NPCs I would have expected in this movie. Who’s next? <a href="https://zelda.fandom.com/wiki/Tingle" rel="noopener" target="_blank">Tingle</a>?
+
+The final cast member is the late Sam Neill as King Rhoam. This is one of the movie’s most obvious connections to “Breath of the Wild.” While all heroes are named Link and all princesses are named Zelda, the King of Hyrule always has a different name, and it’s only Rhoam in “Breath of the Wild.”
+
+Sam Neill is one of the biggest names in this cast — he played Dr. Alan Grant in the original “Jurassic Park” (and its sequels). Unfortunately, he passed away earlier this year, making “The Legend of Zelda” one of his final films. You can also see him in “Godzilla x Kong: Supernova” and “The Last Resort,” also slated for release in 2027.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>How to watch “The Legend of Zelda” (2027)</h2><h3><a href="/netflix">Netflix</a></h3><p>
+”The Legend of Zelda” is coming to theaters on April 30, 2027. At some point later in the year, the movie will end up on Netflix as part of a new exclusivity deal with Sony Pictures Entertainment.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>Who we are</h2><p>
+At CableTV.com, we’re not just entertainment experts — we’re also fans just like you. So while our first priority is reporting the best and most accurate information about TV providers and streaming services, we also love talking about our favorite shows, movies, and sporting events. You can count on us to share our honest opinions and unbridled enthusiasm. For more on our process, check out our <a href="/how-we-rank">Editorial Policy</a>.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>More entertaining coverage from CableTV.com</h2><p>
+<div class="row margin--top-15"><div class="columns small-12 medium-24 large-4">
+<div class="post-block">
+<div class="post-block--featured-image">
+<a href="https://www.cabletv.com/news/anime-to-watch-winter-2027"><img alt="An anime lion man smiles at the camera." class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/TwistedWonderland1200x630.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/TwistedWonderland1200x630.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/TwistedWonderland1200x630-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/TwistedWonderland1200x630-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/TwistedWonderland1200x630-300x158.webp 300w"/></a> </div>
+<div class="post-block--title">
+<h4><a href="https://www.cabletv.com/news/anime-to-watch-winter-2027">January 2027 Brings a Host of New Anime Titles for the Winter Simulcast Season: Our Picks</a></h4>
+</div>
+<div class="post-block--author-area">
+<div class="author-area--image-link">
+<a href="https://www.cabletv.com/author/olivia-bono">
+<img alt="Olivia Bono's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
+</div>
+<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/olivia-bono" rel="author" title="Posts by Olivia Bono">Olivia Bono</a></div>
+<div class="author-area--date">Dec 21, 2026</div>
+</div>
+<p class="post-block--excerpt">
+          Crunchyroll and the other anime streamers have released their Winter schedules, and I've picked some of my most anticipated titles.        </p>
+</div>
+</div><div class="columns small-12 medium-24 large-4">
+<div class="post-block">
+<div class="post-block--featured-image">
+<a href="https://www.cabletv.com/news/paramount-movies-on-movies-anywhere"><img alt="Paramount Pictures Joins Movies Anywhere" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/MoviesAnywhere1200x630.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/MoviesAnywhere1200x630.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/MoviesAnywhere1200x630-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/MoviesAnywhere1200x630-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/MoviesAnywhere1200x630-300x158.webp 300w"/></a> </div>
+<div class="post-block--title">
+<h4><a href="https://www.cabletv.com/news/paramount-movies-on-movies-anywhere">Skydance Brings Paramount Pictures Titles to Movies Anywhere, Opening Up Easier Movie Ownership</a></h4>
+</div>
+<div class="post-block--author-area">
+<div class="author-area--image-link">
+<a href="https://www.cabletv.com/author/olivia-bono">
+<img alt="Olivia Bono's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
+</div>
+<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/olivia-bono" rel="author" title="Posts by Olivia Bono">Olivia Bono</a></div>
+<div class="author-area--date">Dec 16, 2026</div>
+</div>
+<p class="post-block--excerpt">
+          Disney's VOD aggregator Movies Anywhere hosts a lot of popular films, but not Paramount Pictures'... Until now. Read on to learn why the company changed its policies.        </p>
+</div>
+</div><div class="columns small-12 medium-24 large-4">
+<div class="post-block">
+<div class="post-block--featured-image">
+<a href="https://www.cabletv.com/news/star-trek-on-hbo-max"><img alt="An old man (Bill Nighy) sits at a piano emblazoned with the Star Trek Starfleet Insignia." class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630-300x158.webp 300w"/></a> </div>
+<div class="post-block--title">
+<h4><a href="https://www.cabletv.com/news/star-trek-on-hbo-max">Skydance Pulls ‘Star Trek’ Plans From Paramount+, Brings The Sci-Fi Titan Over to HBO Max</a></h4>
+</div>
+<div class="post-block--author-area">
+<div class="author-area--image-link">
+<a href="https://www.cabletv.com/author/olivia-bono">
+<img alt="Olivia Bono's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
+</div>
+<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/olivia-bono" rel="author" title="Posts by Olivia Bono">Olivia Bono</a></div>
+<div class="author-area--date">Dec 15, 2026</div>
+</div>
+<p class="post-block--excerpt">
+          It's time for 'Star Trek' to boldly go towards a new streaming service. But what does this mean for its old home, Paramount+?        </p>
+</div>
+</div></div></p></div></div>
+]]></content:encoded>
+      <media:thumbnail url="https://www.cabletv.com/app/uploads/2026/12/ZeldaPoster1200x630.webp"/>
+    </item>
+    <item>
+      <title>AT&amp;T Data Breach Settlement: $90 Million FCC Deal Over 2024 Hack</title>
+      <link>https://www.cabletv.com/news/att-data-breach-settlement</link>
+      <pubDate>Tue, 22 Dec 2026 10:08:25 +0000</pubDate>
+      <dc:creator><![CDATA[CableTV.com]]></dc:creator>
+      <guid isPermaLink="false">https://www.cabletv.com/news/att-data-breach-settlement</guid>
+      <description><![CDATA[<p>AT&T data breach settlement: AT&T will pay $15M and spend $75M on security upgrades to close the FCC probe into its 2024 call and text records hack.</p>]]></description>
+      <content:encoded><![CDATA[<div style="margin:20px 0;text-align:center;"><img src="https://www.cabletv.com/app/uploads/2026/12/CTV_ATT-BreachSettlement.webp" alt="" style="max-width:100%;height:auto;border-radius:8px;"/></div><div class="row section--padding-top-30"><div class="columns small-12 medium-12 large-12">✦ Edited and fact-checked by <a href="/author/mike-strayer">Mike Strayer</a>, our Managing Editor with more than 11 years covering TV, internet, and tech.</div></div><div class="row"><div class="columns small-12 medium-12 large-12"><a href="/att">AT&amp;T</a> agreed to a $90 million data breach settlement with the Federal Communications Commission (FCC) over the 2024 theft of call and text records from nearly all of its wireless customers.
+
+Under the deal <a href="https://www.fcc.gov/document/fcc-settles-att-largest-known-cpni-exposure-history" rel="noopener" target="_blank">the FCC announced</a> last week, AT&amp;T will pay $15 million to the U.S. Treasury and spend at least $75 million on security upgrades.</div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>What’s in AT&amp;T’s FCC settlement</h2><p>
+The deal is a consent decree, which ends the probe and pairs the $15 million “voluntary contribution” with a compliance plan based on known security standards, <a href="https://www.sdxcentral.com/news/att-slapped-by-fcc-for-largest-known-customer-data-security-attack/" rel="noopener" target="_blank">according to SDxCentral</a>.
+
+AT&amp;T disclosed the breach in July 2024 after hackers got into its account on Snowflake’s cloud platform.
+
+The stolen logs covered calls and texts from May 1 to October 31, 2022, and January 2, 2023, and showed the numbers customers contacted but not what they said, their Social Security numbers, or their birth dates, <a href="https://www.sdxcentral.com/news/att-slapped-by-fcc-for-largest-known-customer-data-security-attack/" rel="noopener" target="_blank">as reported by SDxCentral</a>.
+
+AT&amp;T told the outlet it will “remain committed to protecting our customers’ data.”
+</p><h3>What the separate U.S. state settlement requires</h3><p>
+On December 17, 2026, <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-59-million-settlement-att-over-data-breaches" rel="noopener" target="_blank">California Attorney General Rob Bonta announced</a> that 43 attorneys general had reached their own $59 million settlement with AT&amp;T.
+
+It covers the 2024 breach, which his office says affected about 110 million customers, and an older data leak involving more than 70 million people. AT&amp;T agreed to these steps:
+</p><ul>
+<li>Audit its vendors for security gaps</li>
+<li>Encrypt customer data kept on outside platforms</li>
+<li>Require multifactor login checks for some workers</li>
+<li>Train workers to spot phishing and other scams</li>
+</ul></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>More entertaining coverage from CableTV.com</h2><p>
+<div class="row margin--top-15"><div class="columns small-12 medium-24 large-4">
+<div class="post-block">
+<div class="post-block--featured-image">
+<a href="https://www.cabletv.com/news/csg-cyberattack-bill-pay"><img alt="CSG logo with a payment outage label on a gray background" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/CTV_CSG-PaymentOutage.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/CTV_CSG-PaymentOutage.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/CTV_CSG-PaymentOutage-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/CTV_CSG-PaymentOutage-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/CTV_CSG-PaymentOutage-300x158.webp 300w"/></a> </div>
+<div class="post-block--title">
+<h4><a href="https://www.cabletv.com/news/csg-cyberattack-bill-pay">Cyberattack Disrupts Bill Pay — What Internet and TV Customers Need to Know</a></h4>
+</div>
+<div class="post-block--author-area">
+<div class="author-area--image-link">
+<a href="https://www.cabletv.com/author/cabletv">
+<img alt="Cable TV Staff 's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/d77fd0521435df726be646cb0ea9ae053adb8e659211d02e47b64daf0af43954?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/d77fd0521435df726be646cb0ea9ae053adb8e659211d02e47b64daf0af43954?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
+</div>
+<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/cabletv" rel="author" title="Posts by CableTV.com Staff">CableTV.com Staff</a></div>
+<div class="author-area--date">Dec 21, 2026</div>
+</div>
+<p class="post-block--excerpt">
+          The CSG cyberattack that broke bill pay for some Xfinity, Spectrum, and DISH customers is easing, but CSG hasn't set a date for full recovery.        </p>
+</div>
+</div><div class="columns small-12 medium-24 large-4">
+<div class="post-block">
+<div class="post-block--featured-image">
+<a href="https://www.cabletv.com/news/fcc-local-tv-ownership-rules"><img alt="FCC Commissioner Anna Gomez speaking at the Dec. 2026 Open Commission Meeting." class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/FCC-Dec-2026-Meeting.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/FCC-Dec-2026-Meeting.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/FCC-Dec-2026-Meeting-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/FCC-Dec-2026-Meeting-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/FCC-Dec-2026-Meeting-300x158.webp 300w"/></a> </div>
+<div class="post-block--title">
+<h4><a href="https://www.cabletv.com/news/fcc-local-tv-ownership-rules">FCC Eases Local TV Ownership Rules — What It Means for TV Fans</a></h4>
+</div>
+<div class="post-block--author-area">
+<div class="author-area--image-link">
+<a href="https://www.cabletv.com/author/cabletv">
+<img alt="Cable TV Staff 's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/d77fd0521435df726be646cb0ea9ae053adb8e659211d02e47b64daf0af43954?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/d77fd0521435df726be646cb0ea9ae053adb8e659211d02e47b64daf0af43954?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
+</div>
+<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/cabletv" rel="author" title="Posts by CableTV.com Staff">CableTV.com Staff</a></div>
+<div class="author-area--date">Dec 18, 2026</div>
+</div>
+<p class="post-block--excerpt">
+          FCC local TV ownership rules now let broadcasters seek more stations per market. Here's what the December 17 vote could mean for your TV bill.        </p>
+</div>
+</div><div class="columns small-12 medium-24 large-4">
+<div class="post-block">
+<div class="post-block--featured-image">
+<a href="https://www.cabletv.com/news/verizon-fidium-merger-announced"><img alt="" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/Verizon-Fidium-Merger-Featured.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/Verizon-Fidium-Merger-Featured.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/Verizon-Fidium-Merger-Featured-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/Verizon-Fidium-Merger-Featured-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/Verizon-Fidium-Merger-Featured-300x158.webp 300w"/></a> </div>
+<div class="post-block--title">
+<h4><a href="https://www.cabletv.com/news/verizon-fidium-merger-announced">Verizon Acquires Fiber ISP Fidium: What You Need To Know</a></h4>
+</div>
+<div class="post-block--author-area">
+<div class="author-area--image-link">
+<a href="https://www.cabletv.com/author/eric-chiu">
+<img alt="Eric Chiu's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/12d5c08b1dc79e90149a6ce76238abf753e5974a4179a149905391a0b83d6546?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/12d5c08b1dc79e90149a6ce76238abf753e5974a4179a149905391a0b83d6546?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
+</div>
+<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/eric-chiu" rel="author" title="Posts by Eric Chiu">Eric Chiu</a></div>
+<div class="author-area--date">Dec 9, 2026</div>
+</div>
+<p class="post-block--excerpt">
+          Verizon has acquired the regional fiber ISP Fidium — here's what you need to know about why they made the deal and what happens next for Verizon and Fidium customers.        </p>
+</div>
+</div></div></p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>What this means for AT&amp;T customers</h2><p>
+Neither deal includes payments to customers, and you don’t need to do anything to be covered by AT&amp;T’s new security promises.
+
+Because the stolen logs link phone numbers to calling habits, be wary of surprise calls or texts asking for account details or payment.
+
+If the breach has you rethinking your carrier, our <a href="/internet/free-cell-phone-with-internet-guide">Free Cell Phones With Home Internet Guide</a> breaks down how to get a new phone by bundling mobile and internet services, and our <a href="/deals/best-tv-internet-phone-deals">Best TV, Internet, and Phone Deals for December 2026</a> covers every current deal from every major carrier in the U.S.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>What happens next</h2><p>
+AT&amp;T now has to start its compliance plan and spend the $75 million over the life of the consent decree.
+
+The state rules apply at the same time, so AT&amp;T will answer to both federal and state regulators on how it guards your data.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
+<h2>Who we are</h2><p>
+At CableTV.com, we’re not just entertainment experts — we’re also fans just like you. So while our first priority is reporting the best and most accurate information about TV providers and streaming services, we also love talking about our favorite shows, movies, and sporting events. You can count on us to share our honest opinions and unbridled enthusiasm. For more on our process, check out our Editorial Policy.
+</p><p style="font-size: 10px;"><em>CableTV.com editors created this article using original analysis and proprietary inputs, with AI tools assisting in drafting. The final content was reviewed and edited for accuracy and quality.</em></p></div></div>
+]]></content:encoded>
+      <media:thumbnail url="https://www.cabletv.com/app/uploads/2026/12/CTV_ATT-BreachSettlement.webp"/>
+    </item>
     <item>
       <title>January 2027 Brings a Host of New Anime Titles for the Winter Simulcast Season: Our Picks</title>
       <link>https://www.cabletv.com/news/anime-to-watch-winter-2027</link>
@@ -2747,1223 +3460,6 @@ At CableTV.com, we’re not just entertainment experts — we’re also fans jus
 </p><p style="font-size: 10px;"><em>CableTV.com editors created this article using original analysis and proprietary inputs, with AI tools assisting in drafting. The final content was reviewed and edited for accuracy and quality.</em></p></div></div>
 ]]></content:encoded>
       <media:thumbnail url="https://www.cabletv.com/app/uploads/2026/12/Holiday-Touchdown-A-Bills-Love-Story.webp"/>
-    </item>
-    <item>
-      <title>Skydance Brings Paramount Pictures Titles to Movies Anywhere, Opening Up Easier Movie Ownership</title>
-      <link>https://www.cabletv.com/news/paramount-movies-on-movies-anywhere</link>
-      <pubDate>Wed, 16 Dec 2026 14:32:50 +0000</pubDate>
-      <dc:creator><![CDATA[CableTV.com]]></dc:creator>
-      <guid isPermaLink="false">https://www.cabletv.com/news/paramount-movies-on-movies-anywhere</guid>
-      <description><![CDATA[<p>Disney’s VOD aggregator Movies Anywhere hosts a lot of popular films, but not Paramount Pictures’… Until now. Read on to learn why the company changed its policies.</p>]]></description>
-      <content:encoded><![CDATA[<div style="margin:20px 0;text-align:center;"><img src="https://www.cabletv.com/app/uploads/2026/12/MoviesAnywhere1200x630.webp" alt="" style="max-width:100%;height:auto;border-radius:8px;"/></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>Paramount Pictures joins the VOD hub</h2><p>
-When a movie is too new for traditional streaming services, or maybe just switches between services pretty often, our experts will recommend that you purchase the film <a href="/entertainment/what-is-video-on-demand">on VOD (video-on-demand) from one of the standard retailers</a>. That means Amazon Prime Video, Google Play, Apple TV, and even Fandango. But your movie collection is going to be pretty fractured, unlike your DVD collection of old.
-
-Enter <a href="https://moviesanywhere.com/home" rel="noopener" target="_blank">Movies Anywhere</a>, a service that connects to your VOD accounts and puts your whole library in one place, more like a physical media collection. It’s just a cosmetic difference — you’re still buying the titles through their original services — but people seem to like the convenience. It’s certainly a favorite among CableTV.com staff!
-
-There’s one catch: in order for Movies Anywhere to host a film in your virtual collection, the rights holders have to be okay with it. Until now, Paramount Pictures wasn’t participating. But that all changes this week.
-
-<a href="https://cordcuttersnews.com/paramount-pictures-titles-now-available-on-movies-anywhere-digital-locker/" rel="noopener" target="_blank">Effective immediately</a>, you can now connect your Paramount VOD purchases (from any storefront) to your Movies Anywhere account.
-
-Let’s talk more about how we got here and what this means for viewers.</p></div></div><div class="row section--padding-bottom-30"><div class="columns small-12 medium-12 large-12">
-<div class="row align-center vc-email-subscribe__wrapper">
-<div class="columns small-12 large-6">
-<div class="callout-area">
-
-<div class="callout-text">
-<h3>Keep up with all the latest in entertainment news</h3> <p>Subscribe to CableTV.com's email newsletter for the latest TV event viewing guides, entertaining takes, and money-saving promotions.</p> </div>
-</div>
-</div>
-<div class="columns small-12 large-6">
-<div class="vc-email-subscribe">
-<div class="vc-email-subscribe__inline-form">
-<form action="https://cabletv.activehosted.com/proc.php" class="_form _form_19 _inline-form" id="_form_19_" method="POST">
-<input name="u" type="hidden" value="19"/>
-<input name="f" type="hidden" value="19"/>
-<input name="s" type="hidden"/>
-<input name="c" type="hidden" value="0"/>
-<input name="m" type="hidden" value="0"/>
-<input name="act" type="hidden" value="sub"/>
-<input name="v" type="hidden" value="2"/>
-<input name="or" type="hidden" value="8b2db1a6b150094e4ac73dc0ec08c9b4"/>
-<input id="ls" name="ls" type="hidden" value="1"/>
-<input id="nlbox_2" name="nlbox[]" type="hidden" value="2"/><input id="nlbox_3" name="nlbox[]" type="hidden" value="3"/><input id="nlbox_5" name="nlbox[]" type="hidden" value="5"/><input id="nlbox_16" name="nlbox[]" type="hidden" value="16"/><input id="nlbox_17" name="nlbox[]" type="hidden" value="17"/> <div class="_form-content">
-<div class="_field-wrapper">
-<input class="field-email" id="email" name="email" placeholder="Email Address" required="" type="text"/>
-<label class="show-for-sr" for="email">Email*</label>
-</div>
-<div class="_field-wrapper">
-<input class="field-zip" id="field[1]" maxlength="5" minlength="5" name="field[1]" pattern="[0-9]{5}" placeholder="Zip Code" required="" type="text"/>
-<label class="show-for-sr" for="field[1]">Zip code*</label>
-</div>
-<div class="_button-wrapper _inline-style">
-<button class="button button--generic" id="_form_19_submit" type="submit">
-        Sign Up
-      </button>
-</div>
-
-</div>
-
-</form>
-<script type="text/javascript">
-window.cfields = {"1":"zip_code"};
-window._show_thank_you = function(id, message, trackcmp_url, email) {
-  var form = document.getElementById('_form_' + id + '_'), thank_you = form.querySelector('._form-thank-you');
-  form.querySelector('._form-content').style.display = 'none';
-  thank_you.innerHTML = message;
-  thank_you.style.display = 'block';
-  const vgoAlias = typeof visitorGlobalObjectAlias === 'undefined' ? 'vgo' : visitorGlobalObjectAlias;
-  var visitorObject = window;
-  if (email && typeof visitorObject !== 'undefined') {
-    visitorObject('setEmail', email);
-    visitorObject('update');
-  } else if (typeof(trackcmp_url) != 'undefined' && trackcmp_url) {
-    // Site tracking URL to use after inline form submission.
-    _load_script(trackcmp_url);
-  }
-  if (typeof window._form_callback !== 'undefined') window._form_callback(id);
-};
-window._show_error = function(id, message, html) {
-  var form = document.getElementById('_form_' + id + '_'),
-    err = document.createElement('div'),
-    button = form.querySelector('button'),
-    old_error = form.querySelector('._form_error');
-  if (old_error) old_error.parentNode.removeChild(old_error);
-  err.innerHTML = message;
-  err.className = '_error-inner _form_error _no_arrow';
-  var wrapper = document.createElement('div');
-  wrapper.className = '_form-inner';
-  wrapper.appendChild(err);
-  button.parentNode.insertBefore(wrapper, button);
-  var submitButton = form.querySelector('');
-  submitButton.disabled = false;
-  submitButton.classList.remove('processing');
-  if (html) {
-    var div = document.createElement('div');
-    div.className = '_error-html';
-    div.innerHTML = html;
-    err.appendChild(div);
-  }
-};
-window._load_script = function(url, callback, isSubmit) {
-  var head = document.querySelector('head'), script = document.createElement('script'), r = false;
-  var submitButton = document.querySelector('#_form_19_submit');
-  script.type = 'text/javascript';
-  script.charset = 'utf-8';
-  script.src = url;
-  if (callback) {
-    script.onload = script.onreadystatechange = function() {
-      if (!r && (!this.readyState || this.readyState == 'complete')) {
-        r = true;
-        callback();
-      }
-    };
-  }
-  script.onerror = function() {
-    if (isSubmit) {
-      if (script.src.length > 10000) {
-        _show_error("19", "Sorry, your submission failed. Please shorten your responses and try again.");
-      } else {
-        _show_error("19", "Sorry, your submission failed. Please try again.");
-      }
-      submitButton.disabled = false;
-      submitButton.classList.remove('processing');
-    }
-  }
-  head.appendChild(script);
-};
-(function() {
-  if (window.location.search.search("excludeform") !== -1) return false;
-  var getCookie = function(name) {
-    var match = document.cookie.match(new RegExp('(^|; )' + name + '=([^;]+)'));
-    return match ? match[2] : null;
-  }
-  var setCookie = function(name, value) {
-    var now = new Date();
-    var time = now.getTime();
-    var expireTime = time + 1000 * 60 * 60 * 24 * 365;
-    now.setTime(expireTime);
-    document.cookie = name + '=' + value + '; expires=' + now + ';path=/; Secure; SameSite=Lax;';
-  }
-      var addEvent = function(element, event, func) {
-    if (element.addEventListener) {
-      element.addEventListener(event, func);
-    } else {
-      var oldFunc = element['on' + event];
-      element['on' + event] = function() {
-        oldFunc.apply(this, arguments);
-        func.apply(this, arguments);
-      };
-    }
-  }
-  var _removed = false;
-    var form_to_submit = document.getElementById('_form_19_');
-  var allInputs = form_to_submit.querySelectorAll('input, select, textarea'), tooltips = [], submitted = false;
-  var getUrlParam = function(name) {
-    var params = new URLSearchParams(window.location.search);
-    return params.get(name) || false;
-  };
-  var acctDateFormat = "%m/%d/%Y";
-  var getNormalizedDate = function(date, acctFormat) {
-    var decodedDate = decodeURIComponent(date);
-    if (acctFormat && acctFormat.match(/(%d|%e).*%m/gi) !== null) {
-      return decodedDate.replace(/(\d{2}).*(\d{2}).*(\d{4})/g, '$3-$2-$1');
-    } else if (Date.parse(decodedDate)) {
-      var dateObj = new Date(decodedDate);
-      var year = dateObj.getFullYear();
-      var month = dateObj.getMonth() + 1;
-      var day = dateObj.getDate();
-      return `${year}-${month < 10 ? `0${month}` : month}-${day < 10 ? `0${day}` : day}`;
-    }
-    return false;
-  };
-  var getNormalizedTime = function(time) {
-    var hour, minutes;
-    var decodedTime = decodeURIComponent(time);
-    var timeParts = Array.from(decodedTime.matchAll(/(\d{1,2}):(\d{1,2})\W*()?/gm))[0];
-    if (timeParts[3]) { // 12 hour format
-      var isPM = timeParts[3].toLowerCase() === 'pm';
-      if (isPM) {
-        hour = parseInt(timeParts[1]) === 12 ? '12' : `${parseInt(timeParts[1]) + 12}`;
-      } else {
-        hour = parseInt(timeParts[1]) === 12 ? '0' : timeParts[1];
-      }
-    } else { // 24 hour format
-      hour = timeParts[1];
-    }
-    var normalizedHour = parseInt(hour) < 10 ? `0${parseInt(hour)}` : hour;
-    var minutes = timeParts[2];
-    return `${normalizedHour}:${minutes}`;
-  };
-  for (var i = 0; i < allInputs.length; i++) {
-    var regexStr = "field\\[(\\d+)\\]";
-    var results = new RegExp(regexStr).exec(allInputs.name);
-    if (results != undefined) {
-      allInputs.dataset.name = allInputs.name.match(/\$/)
-        ? `${window.cfields]}_time`
-        : window.cfields];
-    } else {
-      allInputs.dataset.name = allInputs.name;
-    }
-    var fieldVal = getUrlParam(allInputs.dataset.name);
-    if (fieldVal) {
-      if (allInputs.dataset.autofill === "false") {
-        continue;
-      }
-      if (allInputs.type == "radio" || allInputs.type == "checkbox") {
-        if (allInputs.value == fieldVal) {
-          allInputs.checked = true;
-        }
-      } else if (allInputs.type == "date") {
-        allInputs.value = getNormalizedDate(fieldVal, acctDateFormat);
-      } else if (allInputs.type == "time") {
-        allInputs.value = getNormalizedTime(fieldVal);
-      } else {
-        allInputs.value = fieldVal;
-      }
-    }
-  }
-  var remove_tooltips = function() {
-    for (var i = 0; i < tooltips.length; i++) {
-      tooltips.tip.parentNode.removeChild(tooltips.tip);
-    }
-    tooltips = [];
-  };
-  var remove_tooltip = function(elem) {
-    for (var i = 0; i < tooltips.length; i++) {
-      if (tooltips.elem === elem) {
-        tooltips.tip.parentNode.removeChild(tooltips.tip);
-        tooltips.splice(i, 1);
-        return;
-      }
-    }
-  };
-  var create_tooltip = function(elem, text) {
-    var tooltip = document.createElement('div'),
-      arrow = document.createElement('div'),
-      inner = document.createElement('div'), new_tooltip = {};
-    if (elem.type != 'radio' && elem.type != 'checkbox') {
-      tooltip.className = '_error';
-      arrow.className = '_error-arrow';
-      inner.className = '_error-inner';
-      inner.innerHTML = text;
-      tooltip.appendChild(arrow);
-      tooltip.appendChild(inner);
-      elem.parentNode.appendChild(tooltip);
-    } else {
-      tooltip.className = '_error-inner _no_arrow';
-      tooltip.innerHTML = text;
-      elem.parentNode.insertBefore(tooltip, elem);
-      new_tooltip.no_arrow = true;
-    }
-    new_tooltip.tip = tooltip;
-    new_tooltip.elem = elem;
-    tooltips.push(new_tooltip);
-    return new_tooltip;
-  };
-  var resize_tooltip = function(tooltip) {
-    var rect = tooltip.elem.getBoundingClientRect();
-    var doc = document.documentElement,
-      scrollPosition = rect.top - ((window.pageYOffset || doc.scrollTop) - (doc.clientTop || 0));
-    if (scrollPosition < 40) {
-      tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _below';
-    } else {
-      tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _above';
-    }
-  };
-  var resize_tooltips = function() {
-    if (_removed) return;
-    for (var i = 0; i < tooltips.length; i++) {
-      if (!tooltips.no_arrow) resize_tooltip(tooltips);
-    }
-  };
-  var validate_field = function(elem, remove) {
-    var tooltip = null, value = elem.value, no_error = true;
-    remove ? remove_tooltip(elem) : false;
-    if (elem.type != 'checkbox') elem.className = elem.className.replace(/ ?_has_error ?/g, '');
-    if (elem.getAttribute('required') !== null) {
-      if (elem.type == 'radio' || (elem.type == 'checkbox' && /any/.test(elem.className))) {
-        var elems = form_to_submit.elements;
-        if (!(elems instanceof NodeList || elems instanceof HTMLCollection) || elems.length <= 1) {
-          no_error = elem.checked;
-        }
-        else {
-          no_error = false;
-          for (var i = 0; i < elems.length; i++) {
-            if (elems.checked) no_error = true;
-          }
-        }
-        if (!no_error) {
-          tooltip = create_tooltip(elem, "Please select an option.");
-        }
-      } else if (elem.type =='checkbox') {
-        var elems = form_to_submit.elements, found = false, err = [];
-        no_error = true;
-        for (var i = 0; i < elems.length; i++) {
-          if (elems.getAttribute('required') === null) continue;
-          if (!found && elems !== elem) return true;
-          found = true;
-          elems.className = elems.className.replace(/ ?_has_error ?/g, '');
-          if (!elems.checked) {
-            no_error = false;
-            elems.className = elems.className + ' _has_error';
-            err.push("Checking %s is required".replace("%s", elems.value));
-          }
-        }
-        if (!no_error) {
-          tooltip = create_tooltip(elem, err.join('<br/>'));
-        }
-      } else if (elem.tagName == 'SELECT') {
-        var selected = true;
-        if (elem.multiple) {
-          selected = false;
-          for (var i = 0; i < elem.options.length; i++) {
-            if (elem.options.selected) {
-              selected = true;
-              break;
-            }
-          }
-        } else {
-          for (var i = 0; i < elem.options.length; i++) {
-            if (elem.options.selected
-              && (!elem.options.value
-              || (elem.options.value.match(/\n/g)))
-            ) {
-              selected = false;
-            }
-          }
-        }
-        if (!selected) {
-          elem.className = elem.className + ' _has_error';
-          no_error = false;
-          tooltip = create_tooltip(elem, "Please select an option.");
-        }
-      } else if (value === undefined || value === null || value === '') {
-        elem.className = elem.className + ' _has_error';
-        no_error = false;
-        tooltip = create_tooltip(elem, "This field is required.");
-      }
-    }
-    if (no_error && (elem.id == 'field[]' || elem.id == 'ca[11]')) {
-      if (elem.className.includes('phone-input-error')) {
-        elem.className = elem.className + ' _has_error';
-        no_error = false;
-      }
-    }
-    if (no_error && elem.name == 'email') {
-      if (!value.match(/^[\+_a-z0-9-'&=]+(\.[\+_a-z0-9-']+)*@+(\.+)*(\.{2,})$/i)) {
-        elem.className = elem.className + ' _has_error';
-        no_error = false;
-        tooltip = create_tooltip(elem, "Enter a valid email address.");
-      }
-    }
-    if (no_error && /date_field/.test(elem.className)) {
-      if (!value.match(/^\d\d\d\d-\d\d-\d\d$/)) {
-        elem.className = elem.className + ' _has_error';
-        no_error = false;
-        tooltip = create_tooltip(elem, "Enter a valid date.");
-      }
-    }
-    tooltip ? resize_tooltip(tooltip) : false;
-    return no_error;
-  };
-  var needs_validate = function(el) {
-    if(el.getAttribute('required') !== null){
-      return true
-    }
-    if(el.name === 'email' && el.value !== ""){
-      return true
-    }
-    if((el.id == 'field[]' || el.id == 'ca[11]') && el.className.includes('phone-input-error')){
-      return true
-    }
-    return false
-  };
-  var validate_form = function(e) {
-    var err = form_to_submit.querySelector('._form_error'), no_error = true;
-    if (!submitted) {
-      submitted = true;
-      for (var i = 0, len = allInputs.length; i < len; i++) {
-        var input = allInputs;
-        if (needs_validate(input)) {
-          if (input.type == 'tel') {
-            addEvent(input, 'blur', function() {
-              this.value = this.value.trim();
-              validate_field(this, true);
-            });
-          }
-          if (input.type == 'text' || input.type == 'number' || input.type == 'time') {
-            addEvent(input, 'blur', function() {
-              this.value = this.value.trim();
-              validate_field(this, true);
-            });
-            addEvent(input, 'input', function() {
-              validate_field(this, true);
-            });
-          } else if (input.type == 'radio' || input.type == 'checkbox') {
-            (function(el) {
-              var radios = form_to_submit.elements;
-              for (var i = 0; i < radios.length; i++) {
-                addEvent(radios, 'click', function() {
-                  validate_field(el, true);
-                });
-              }
-            })(input);
-          } else if (input.tagName == 'SELECT') {
-            addEvent(input, 'change', function() {
-              validate_field(this, true);
-            });
-          } else if (input.type == 'textarea'){
-            addEvent(input, 'input', function() {
-              validate_field(this, true);
-            });
-          }
-        }
-      }
-    }
-    remove_tooltips();
-    for (var i = 0, len = allInputs.length; i < len; i++) {
-      var elem = allInputs;
-      if (needs_validate(elem)) {
-        if (elem.tagName.toLowerCase() !== "select") {
-          elem.value = elem.value.trim();
-        }
-        validate_field(elem) ? true : no_error = false;
-      }
-    }
-    if (!no_error && e) {
-      e.preventDefault();
-    }
-    resize_tooltips();
-    return no_error;
-  };
-  addEvent(window, 'resize', resize_tooltips);
-  addEvent(window, 'scroll', resize_tooltips);
-  var hidePhoneInputError = function(inputId) {
-    var errorMessage = document.getElementById("error-msg-" + inputId);
-    var input = document.getElementById(inputId);
-    errorMessage.classList.remove("phone-error");
-    errorMessage.classList.add("phone-error-hidden");
-    input.classList.remove("phone-input-error");
-  };
-  var initializePhoneInput = function(input, defaultCountry) {
-    return window.intlTelInput(input, {
-      utilsScript: "https://unpkg.com/intl-tel-input@17.0.18/build/js/utils.js",
-      autoHideDialCode: false,
-      separateDialCode: true,
-      initialCountry: defaultCountry,
-      preferredCountries: []
-    });
-  }
-  var setPhoneInputEventListeners = function(inputId, input, iti) {
-    input.addEventListener('blur', function() {
-      var errorMessage = document.getElementById("error-msg-" + inputId);
-      if (input.value.trim()) {
-        if (iti.isValidNumber()) {
-          iti.setNumber(iti.getNumber());
-          if (errorMessage.classList.contains("phone-error")){
-            hidePhoneInputError(inputId);
-          }
-        } else {
-          showPhoneInputError(inputId)
-        }
-      } else {
-        if (errorMessage.classList.contains("phone-error")){
-          hidePhoneInputError(inputId);
-        }
-      }
-    });
-    input.addEventListener("countrychange", function() {
-      iti.setNumber('');
-    });
-    input.addEventListener("keydown", function(e) {
-      var charCode = (e.which) ? e.which : e.keyCode;
-      if (charCode > 31 && (charCode < 48 || charCode > 57) && charCode !== 8) {
-        e.preventDefault();
-      }
-    });
-  };
-  var showPhoneInputError = function(inputId) {
-    var errorMessage = document.getElementById("error-msg-" + inputId);
-    var input = document.getElementById(inputId);
-    errorMessage.classList.add("phone-error");
-    errorMessage.classList.remove("phone-error-hidden");
-    input.classList.add("phone-input-error");
-  };
-  var _form_serialize = function(form){if(!form||form.nodeName!=="FORM"){return }var i,j,q=[];for(i=0;i<form.elements.length;i++){if(form.elements.name===""){continue}switch(form.elements.nodeName){case"INPUT":switch(form.elements.type){case"tel":q.push(form.elements.name+"="+encodeURIComponent(form.elements.previousSibling.querySelector('div.iti__selected-dial-code').innerText)+encodeURIComponent(" ")+encodeURIComponent(form.elements.value));break;case"text":case"number":case"date":case"time":case"hidden":case"password":case"button":case"reset":case"submit":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"checkbox":case"radio":if(form.elements.checked){q.push(form.elements.name+"="+encodeURIComponent(form.elements.value))}break;case"file":break}break;case"TEXTAREA":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"SELECT":switch(form.elements.type){case"select-one":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"select-multiple":for(j=0;j<form.elements.options.length;j++){if(form.elements.options.selected){q.push(form.elements.name+"="+encodeURIComponent(form.elements.options.value))}}break}break;case"BUTTON":switch(form.elements.type){case"reset":case"submit":case"button":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break}break}}return q.join("&")};
-  const formSupportsPost = false;
-  var form_submit = function(e) {
-    e.preventDefault();
-    if (validate_form()) {
-      // use this trick to get the submit button & disable it using plain javascript
-      var submitButton = e.target.querySelector('#_form_19_submit');
-      submitButton.disabled = true;
-      submitButton.classList.add('processing');
-            var serialized = _form_serialize(
-        document.getElementById('_form_19_')
-      ).replace(/%0A/g, '\\n');
-      var err = form_to_submit.querySelector('._form_error');
-      err ? err.parentNode.removeChild(err) : false;
-      async function submitForm() {
-       var formData = new FormData();
-       const searchParams = new URLSearchParams(serialized);
-       searchParams.forEach((value, key) => {
-        formData.append(key, value);
-       });
-       const response = await fetch('https://cabletv.activehosted.com/proc.php?jsonp=true', {
-        headers: {
-         "Accept": "application/json"
-        },
-        body: formData,
-        method: "POST"
-       });
-       return response.json();
-      }
-      if (formSupportsPost) {
-       submitForm().then((data) => {
-        eval(data.js);
-       });
-      } else {
-       _load_script('https://cabletv.activehosted.com/proc.php?' + serialized + '&jsonp=true', null, true);
-      }
-    }
-    return false;
-  };
-  addEvent(form_to_submit, 'submit', form_submit);
-})();
-</script>
-<p class="vc-email-subscribe__disclaimer">
-          By signing up, you agree to our <a href="/privacy-policy-terms-and-conditions">Privacy Policy &amp; Terms and Conditions</a>.
-        </p>
-</div>
-</div>
-</div>
-</div>
-</div></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>Why now?</h2><p>
-The Walt Disney Company created Movies Anywhere (previously Disney Movies Anywhere) in 2014. It was initially just a place for consumers to watch their purchased Disney movies. One of its main features: a place for you to type in the bonus digital copy code that comes with your Disney DVD.
-
-But over time, Disney dropped its name from the branding and invited other production companies into the venture. Universal and Warner Bros. also joined Movies Anywhere.
-
-But Paramount Pictures still refused to join — that is, until <a href="/news/skydance-deal-closes">its parent company, Paramount Skydance, acquired Warner Bros. Discovery</a>. The newly merged company, renamed Skydance, now has control over both Paramount Pictures and Warner Bros. Since Warner Bros. is already part of the platform, it makes a lot of sense for Skydance to bring the rest of its movie library over as well.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>How does this change Movies Anywhere?</h2><p>
-Well, for starters, it means that Movies Anywhere offers a much more comprehensive library than before. Paramount Pictures owns the rights to tons of blockbuster films, including the Mission: Impossible, Transformers, Star Trek, Indiana Jones, and Sonic the Hedgehog franchises.
-
-If you’ve been hoping to purchase recent releases, this also means that you can watch “Street Fighter,” “<a href="/family/where-to-watch-paw-patrol">Paw Patrol</a>: The Dino Movie,” and more. This initial rollout includes over 200 titles, with more expected to join the library in time.<div class="row"><div class="columns small-12 medium-24 large-6">
-<div class="pull_quote dark">
-<div class="pull_quote_icon image--is-circle"><img alt="" decoding="async" height="33" loading="lazy" src="/app/themes/bifrost-child/dist/images/icons/quotes-icon.svg" width="42"/></div>
-<p>"I had 50 titles in my Movies Anywhere account until Paramount joined. Now I have 100."</p><div class="author_name text--is-bold">–Randy Harward, CableTV.com Entertainment Editor</div> 
-</div>
-</div></div><div class="row"><div class="columns small-12 medium-24 large-6">
-<div class="pull_quote dark">
-<div class="pull_quote_icon image--is-circle"><img alt="" decoding="async" height="33" loading="lazy" src="/app/themes/bifrost-child/dist/images/icons/quotes-icon.svg" width="42"/></div>
-<p>"I'm especially happy about  because some of my franchise collections finally feel more complete. Indiana Jones is a great one since the first four movies are Paramount and the fifth is Disney."</p><div class="author_name text--is-bold">–Taylor Kujawa, CableTV.com Sports Editor</div> 
-</div>
-</div></div>Not sure where you should purchase a Paramount Pictures title? Click on Movies Anywhere’s “See Retailers” button to compare prices. It also provides links to traditional TV providers’ storefronts, like Comcast and DIRECTV.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>Who we are</h2><p>
-At CableTV.com, we’re not just entertainment experts — we’re also fans just like you. So while our first priority is reporting the best and most accurate information about TV providers and streaming services, we also love talking about our favorite shows, movies, and sporting events. You can count on us to share our honest opinions and unbridled enthusiasm. For more on our process, check out our <a href="/how-we-rank">Editorial Policy</a>.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>More entertaining coverage from CableTV.com</h2><p>
-<div class="row margin--top-15"><div class="columns small-12 medium-24 large-4">
-<div class="post-block">
-<div class="post-block--featured-image">
-<a href="https://www.cabletv.com/entertainment/what-is-video-on-demand"><img alt='A screenshot of the Prime Video VOD page with text asking, "What Is Video On Demand?"' class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/08/What-Is-VOD-3.webp" srcset="https://www.cabletv.com/app/uploads/2026/08/What-Is-VOD-3.webp 1200w, https://www.cabletv.com/app/uploads/2026/08/What-Is-VOD-3-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/08/What-Is-VOD-3-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/08/What-Is-VOD-3-300x158.webp 300w"/></a> </div>
-<div class="post-block--title">
-<h4><a href="https://www.cabletv.com/entertainment/what-is-video-on-demand">What Is Video on Demand (VOD)? The Complete Streaming Guide</a></h4>
-</div>
-<div class="post-block--author-area">
-<div class="author-area--image-link">
-<a href="https://www.cabletv.com/author/peter-holslin">
-<img alt="Peter Holslin's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/0aefae9c28caf603b193c19a57a7b82aebfe631cc67436a96a3e8eff17a196e5?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/0aefae9c28caf603b193c19a57a7b82aebfe631cc67436a96a3e8eff17a196e5?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
-</div>
-<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/peter-holslin" rel="author" title="Posts by Peter Holslin">Peter Holslin</a></div>
-<div class="author-area--date">Aug 6, 2026</div>
-</div>
-<p class="post-block--excerpt">
-          What is video on demand? Our experts break down TVOD, SVOD, and AVOD, compare costs across top platforms, and reveal the best places to stream or rent.        </p>
-</div>
-</div><div class="columns small-12 medium-24 large-4">
-<div class="post-block">
-<div class="post-block--featured-image">
-<a href="https://www.cabletv.com/news/tv-viewing-experience-survey"><img alt='"The 2026 TV Fan Survey" from CableTV.com' class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/FanSurvey1200x630.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/FanSurvey1200x630.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/FanSurvey1200x630-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/FanSurvey1200x630-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/FanSurvey1200x630-300x158.webp 300w"/></a> </div>
-<div class="post-block--title">
-<h4><a href="https://www.cabletv.com/news/tv-viewing-experience-survey">TV Viewing Is Changing, and Fans Have a Lot to Say About It</a></h4>
-</div>
-<div class="post-block--author-area">
-<div class="author-area--image-link">
-<a href="https://www.cabletv.com/author/olivia-bono">
-<img alt="Olivia Bono's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
-</div>
-<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/olivia-bono" rel="author" title="Posts by Olivia Bono">Olivia Bono</a></div>
-<div class="author-area--date">Dec 14, 2026</div>
-</div>
-<p class="post-block--excerpt">
-          It's not just you. According to CableTV.com's recent fan survey, the TV viewing experience is getting worse. Here's everything fans had to say.        </p>
-</div>
-</div><div class="columns small-12 medium-24 large-4">
-<div class="post-block">
-<div class="post-block--featured-image">
-<a href="https://www.cabletv.com/news/star-trek-on-hbo-max"><img alt="An old man (Bill Nighy) sits at a piano emblazoned with the Star Trek Starfleet Insignia." class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/StarFleetAcademy1200x630-300x158.webp 300w"/></a> </div>
-<div class="post-block--title">
-<h4><a href="https://www.cabletv.com/news/star-trek-on-hbo-max">Skydance Pulls ‘Star Trek’ Plans From Paramount+, Brings The Sci-Fi Titan Over to HBO Max</a></h4>
-</div>
-<div class="post-block--author-area">
-<div class="author-area--image-link">
-<a href="https://www.cabletv.com/author/olivia-bono">
-<img alt="Olivia Bono's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/0f7461cfbe59dcb211d0936fa81280e4ee151334191ea54ef1be74d0f9934255?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
-</div>
-<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/olivia-bono" rel="author" title="Posts by Olivia Bono">Olivia Bono</a></div>
-<div class="author-area--date">Dec 15, 2026</div>
-</div>
-<p class="post-block--excerpt">
-          It's time for 'Star Trek' to boldly go towards a new streaming service. But what does this mean for its old home, Paramount+?        </p>
-</div>
-</div></div></p></div></div>
-]]></content:encoded>
-      <media:thumbnail url="https://www.cabletv.com/app/uploads/2026/12/MoviesAnywhere1200x630.webp"/>
-    </item>
-    <item>
-      <title>Xfinity’s Last-Minute Holiday Internet Deal Includes Up to $200 Cash Back — But It Ends Dec. 21</title>
-      <link>https://www.cabletv.com/news/xfinity-holiday-internet-deals-december-2026</link>
-      <pubDate>Wed, 16 Dec 2026 11:00:23 +0000</pubDate>
-      <dc:creator><![CDATA[CableTV.com]]></dc:creator>
-      <guid isPermaLink="false">https://www.cabletv.com/news/xfinity-holiday-internet-deals-december-2026</guid>
-      <description><![CDATA[<p>Need fast Wi-Fi before Christmas? Xfinity is offering up to a $200 Visa Prepaid Card and 5-year price locks on internet through December 21.</p>]]></description>
-      <content:encoded><![CDATA[<div style="margin:20px 0;text-align:center;"><img src="https://www.cabletv.com/app/uploads/2026/12/Xfinity-gift-card-Deals-Featured-1.webp" alt="" style="max-width:100%;height:auto;border-radius:8px;"/></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>Last-minute shoppers can score extra cash with Xfinity</h2><p>
-With Christmas right around the corner, the last thing anyone wants is buffering <a href="/entertainment/underrated-christmas-movies">holiday movies</a> or spotty Wi-Fi when the whole fam comes to visit. If your internet needs an upgrade before guests arrive, <a href="/xfinity">Xfinity</a> just rolled out a limited-edition holiday deal that I think’s worth checking out.
-
-From now until Monday, December 21, new residential customers who order eligible <a href="/xfinity/internet">Xfinity internet plans</a> can snag a Visa gift card worth up to $200.
-
-This promo wraps up in just a few days, so the window to claim this extra holiday cash is tight. Keep reading to see which Xfinity internet plans qualify for the cash — and how you can pair it with a five-year price lock and free <a href="/peacock">Peacock</a>.</p></div></div><div class="row section--padding-bottom-30"><div class="columns small-12 medium-12 large-12">
-<div class="row align-center vc-email-subscribe__wrapper">
-<div class="columns small-12 large-6">
-<div class="callout-area">
-
-<div class="callout-text">
-<h3>Hook it up with the hottest in TV and internet</h3> <p>Stay tuned for the latest deals, show premieres, and more by signing up for our newsletter.</p> </div>
-</div>
-</div>
-<div class="columns small-12 large-6">
-<div class="vc-email-subscribe">
-<div class="vc-email-subscribe__inline-form">
-<form action="https://cabletv.activehosted.com/proc.php" class="_form _form_19 _inline-form" id="_form_19_" method="POST">
-<input name="u" type="hidden" value="19"/>
-<input name="f" type="hidden" value="19"/>
-<input name="s" type="hidden"/>
-<input name="c" type="hidden" value="0"/>
-<input name="m" type="hidden" value="0"/>
-<input name="act" type="hidden" value="sub"/>
-<input name="v" type="hidden" value="2"/>
-<input name="or" type="hidden" value="8b2db1a6b150094e4ac73dc0ec08c9b4"/>
-<input id="ls" name="ls" type="hidden" value="1"/>
-<input id="nlbox_2" name="nlbox[]" type="hidden" value="2"/><input id="nlbox_3" name="nlbox[]" type="hidden" value="3"/><input id="nlbox_5" name="nlbox[]" type="hidden" value="5"/><input id="nlbox_16" name="nlbox[]" type="hidden" value="16"/><input id="nlbox_17" name="nlbox[]" type="hidden" value="17"/> <div class="_form-content">
-<div class="_field-wrapper">
-<input class="field-email" id="email" name="email" placeholder="Email Address" required="" type="text"/>
-<label class="show-for-sr" for="email">Email*</label>
-</div>
-<div class="_field-wrapper">
-<input class="field-zip" id="field[1]" maxlength="5" minlength="5" name="field[1]" pattern="[0-9]{5}" placeholder="Zip Code" required="" type="text"/>
-<label class="show-for-sr" for="field[1]">Zip code*</label>
-</div>
-<div class="_button-wrapper _inline-style">
-<button class="button button--generic" id="_form_19_submit" type="submit">
-        Sign Up
-      </button>
-</div>
-
-</div>
-
-</form>
-<script type="text/javascript">
-window.cfields = {"1":"zip_code"};
-window._show_thank_you = function(id, message, trackcmp_url, email) {
-  var form = document.getElementById('_form_' + id + '_'), thank_you = form.querySelector('._form-thank-you');
-  form.querySelector('._form-content').style.display = 'none';
-  thank_you.innerHTML = message;
-  thank_you.style.display = 'block';
-  const vgoAlias = typeof visitorGlobalObjectAlias === 'undefined' ? 'vgo' : visitorGlobalObjectAlias;
-  var visitorObject = window;
-  if (email && typeof visitorObject !== 'undefined') {
-    visitorObject('setEmail', email);
-    visitorObject('update');
-  } else if (typeof(trackcmp_url) != 'undefined' && trackcmp_url) {
-    // Site tracking URL to use after inline form submission.
-    _load_script(trackcmp_url);
-  }
-  if (typeof window._form_callback !== 'undefined') window._form_callback(id);
-};
-window._show_error = function(id, message, html) {
-  var form = document.getElementById('_form_' + id + '_'),
-    err = document.createElement('div'),
-    button = form.querySelector('button'),
-    old_error = form.querySelector('._form_error');
-  if (old_error) old_error.parentNode.removeChild(old_error);
-  err.innerHTML = message;
-  err.className = '_error-inner _form_error _no_arrow';
-  var wrapper = document.createElement('div');
-  wrapper.className = '_form-inner';
-  wrapper.appendChild(err);
-  button.parentNode.insertBefore(wrapper, button);
-  var submitButton = form.querySelector('');
-  submitButton.disabled = false;
-  submitButton.classList.remove('processing');
-  if (html) {
-    var div = document.createElement('div');
-    div.className = '_error-html';
-    div.innerHTML = html;
-    err.appendChild(div);
-  }
-};
-window._load_script = function(url, callback, isSubmit) {
-  var head = document.querySelector('head'), script = document.createElement('script'), r = false;
-  var submitButton = document.querySelector('#_form_19_submit');
-  script.type = 'text/javascript';
-  script.charset = 'utf-8';
-  script.src = url;
-  if (callback) {
-    script.onload = script.onreadystatechange = function() {
-      if (!r && (!this.readyState || this.readyState == 'complete')) {
-        r = true;
-        callback();
-      }
-    };
-  }
-  script.onerror = function() {
-    if (isSubmit) {
-      if (script.src.length > 10000) {
-        _show_error("19", "Sorry, your submission failed. Please shorten your responses and try again.");
-      } else {
-        _show_error("19", "Sorry, your submission failed. Please try again.");
-      }
-      submitButton.disabled = false;
-      submitButton.classList.remove('processing');
-    }
-  }
-  head.appendChild(script);
-};
-(function() {
-  if (window.location.search.search("excludeform") !== -1) return false;
-  var getCookie = function(name) {
-    var match = document.cookie.match(new RegExp('(^|; )' + name + '=([^;]+)'));
-    return match ? match[2] : null;
-  }
-  var setCookie = function(name, value) {
-    var now = new Date();
-    var time = now.getTime();
-    var expireTime = time + 1000 * 60 * 60 * 24 * 365;
-    now.setTime(expireTime);
-    document.cookie = name + '=' + value + '; expires=' + now + ';path=/; Secure; SameSite=Lax;';
-  }
-      var addEvent = function(element, event, func) {
-    if (element.addEventListener) {
-      element.addEventListener(event, func);
-    } else {
-      var oldFunc = element['on' + event];
-      element['on' + event] = function() {
-        oldFunc.apply(this, arguments);
-        func.apply(this, arguments);
-      };
-    }
-  }
-  var _removed = false;
-    var form_to_submit = document.getElementById('_form_19_');
-  var allInputs = form_to_submit.querySelectorAll('input, select, textarea'), tooltips = [], submitted = false;
-  var getUrlParam = function(name) {
-    var params = new URLSearchParams(window.location.search);
-    return params.get(name) || false;
-  };
-  var acctDateFormat = "%m/%d/%Y";
-  var getNormalizedDate = function(date, acctFormat) {
-    var decodedDate = decodeURIComponent(date);
-    if (acctFormat && acctFormat.match(/(%d|%e).*%m/gi) !== null) {
-      return decodedDate.replace(/(\d{2}).*(\d{2}).*(\d{4})/g, '$3-$2-$1');
-    } else if (Date.parse(decodedDate)) {
-      var dateObj = new Date(decodedDate);
-      var year = dateObj.getFullYear();
-      var month = dateObj.getMonth() + 1;
-      var day = dateObj.getDate();
-      return `${year}-${month < 10 ? `0${month}` : month}-${day < 10 ? `0${day}` : day}`;
-    }
-    return false;
-  };
-  var getNormalizedTime = function(time) {
-    var hour, minutes;
-    var decodedTime = decodeURIComponent(time);
-    var timeParts = Array.from(decodedTime.matchAll(/(\d{1,2}):(\d{1,2})\W*()?/gm))[0];
-    if (timeParts[3]) { // 12 hour format
-      var isPM = timeParts[3].toLowerCase() === 'pm';
-      if (isPM) {
-        hour = parseInt(timeParts[1]) === 12 ? '12' : `${parseInt(timeParts[1]) + 12}`;
-      } else {
-        hour = parseInt(timeParts[1]) === 12 ? '0' : timeParts[1];
-      }
-    } else { // 24 hour format
-      hour = timeParts[1];
-    }
-    var normalizedHour = parseInt(hour) < 10 ? `0${parseInt(hour)}` : hour;
-    var minutes = timeParts[2];
-    return `${normalizedHour}:${minutes}`;
-  };
-  for (var i = 0; i < allInputs.length; i++) {
-    var regexStr = "field\\[(\\d+)\\]";
-    var results = new RegExp(regexStr).exec(allInputs.name);
-    if (results != undefined) {
-      allInputs.dataset.name = allInputs.name.match(/\$/)
-        ? `${window.cfields]}_time`
-        : window.cfields];
-    } else {
-      allInputs.dataset.name = allInputs.name;
-    }
-    var fieldVal = getUrlParam(allInputs.dataset.name);
-    if (fieldVal) {
-      if (allInputs.dataset.autofill === "false") {
-        continue;
-      }
-      if (allInputs.type == "radio" || allInputs.type == "checkbox") {
-        if (allInputs.value == fieldVal) {
-          allInputs.checked = true;
-        }
-      } else if (allInputs.type == "date") {
-        allInputs.value = getNormalizedDate(fieldVal, acctDateFormat);
-      } else if (allInputs.type == "time") {
-        allInputs.value = getNormalizedTime(fieldVal);
-      } else {
-        allInputs.value = fieldVal;
-      }
-    }
-  }
-  var remove_tooltips = function() {
-    for (var i = 0; i < tooltips.length; i++) {
-      tooltips.tip.parentNode.removeChild(tooltips.tip);
-    }
-    tooltips = [];
-  };
-  var remove_tooltip = function(elem) {
-    for (var i = 0; i < tooltips.length; i++) {
-      if (tooltips.elem === elem) {
-        tooltips.tip.parentNode.removeChild(tooltips.tip);
-        tooltips.splice(i, 1);
-        return;
-      }
-    }
-  };
-  var create_tooltip = function(elem, text) {
-    var tooltip = document.createElement('div'),
-      arrow = document.createElement('div'),
-      inner = document.createElement('div'), new_tooltip = {};
-    if (elem.type != 'radio' && elem.type != 'checkbox') {
-      tooltip.className = '_error';
-      arrow.className = '_error-arrow';
-      inner.className = '_error-inner';
-      inner.innerHTML = text;
-      tooltip.appendChild(arrow);
-      tooltip.appendChild(inner);
-      elem.parentNode.appendChild(tooltip);
-    } else {
-      tooltip.className = '_error-inner _no_arrow';
-      tooltip.innerHTML = text;
-      elem.parentNode.insertBefore(tooltip, elem);
-      new_tooltip.no_arrow = true;
-    }
-    new_tooltip.tip = tooltip;
-    new_tooltip.elem = elem;
-    tooltips.push(new_tooltip);
-    return new_tooltip;
-  };
-  var resize_tooltip = function(tooltip) {
-    var rect = tooltip.elem.getBoundingClientRect();
-    var doc = document.documentElement,
-      scrollPosition = rect.top - ((window.pageYOffset || doc.scrollTop) - (doc.clientTop || 0));
-    if (scrollPosition < 40) {
-      tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _below';
-    } else {
-      tooltip.tip.className = tooltip.tip.className.replace(/ ?(_above|_below) ?/g, '') + ' _above';
-    }
-  };
-  var resize_tooltips = function() {
-    if (_removed) return;
-    for (var i = 0; i < tooltips.length; i++) {
-      if (!tooltips.no_arrow) resize_tooltip(tooltips);
-    }
-  };
-  var validate_field = function(elem, remove) {
-    var tooltip = null, value = elem.value, no_error = true;
-    remove ? remove_tooltip(elem) : false;
-    if (elem.type != 'checkbox') elem.className = elem.className.replace(/ ?_has_error ?/g, '');
-    if (elem.getAttribute('required') !== null) {
-      if (elem.type == 'radio' || (elem.type == 'checkbox' && /any/.test(elem.className))) {
-        var elems = form_to_submit.elements;
-        if (!(elems instanceof NodeList || elems instanceof HTMLCollection) || elems.length <= 1) {
-          no_error = elem.checked;
-        }
-        else {
-          no_error = false;
-          for (var i = 0; i < elems.length; i++) {
-            if (elems.checked) no_error = true;
-          }
-        }
-        if (!no_error) {
-          tooltip = create_tooltip(elem, "Please select an option.");
-        }
-      } else if (elem.type =='checkbox') {
-        var elems = form_to_submit.elements, found = false, err = [];
-        no_error = true;
-        for (var i = 0; i < elems.length; i++) {
-          if (elems.getAttribute('required') === null) continue;
-          if (!found && elems !== elem) return true;
-          found = true;
-          elems.className = elems.className.replace(/ ?_has_error ?/g, '');
-          if (!elems.checked) {
-            no_error = false;
-            elems.className = elems.className + ' _has_error';
-            err.push("Checking %s is required".replace("%s", elems.value));
-          }
-        }
-        if (!no_error) {
-          tooltip = create_tooltip(elem, err.join('<br/>'));
-        }
-      } else if (elem.tagName == 'SELECT') {
-        var selected = true;
-        if (elem.multiple) {
-          selected = false;
-          for (var i = 0; i < elem.options.length; i++) {
-            if (elem.options.selected) {
-              selected = true;
-              break;
-            }
-          }
-        } else {
-          for (var i = 0; i < elem.options.length; i++) {
-            if (elem.options.selected
-              && (!elem.options.value
-              || (elem.options.value.match(/\n/g)))
-            ) {
-              selected = false;
-            }
-          }
-        }
-        if (!selected) {
-          elem.className = elem.className + ' _has_error';
-          no_error = false;
-          tooltip = create_tooltip(elem, "Please select an option.");
-        }
-      } else if (value === undefined || value === null || value === '') {
-        elem.className = elem.className + ' _has_error';
-        no_error = false;
-        tooltip = create_tooltip(elem, "This field is required.");
-      }
-    }
-    if (no_error && (elem.id == 'field[]' || elem.id == 'ca[11]')) {
-      if (elem.className.includes('phone-input-error')) {
-        elem.className = elem.className + ' _has_error';
-        no_error = false;
-      }
-    }
-    if (no_error && elem.name == 'email') {
-      if (!value.match(/^[\+_a-z0-9-'&=]+(\.[\+_a-z0-9-']+)*@+(\.+)*(\.{2,})$/i)) {
-        elem.className = elem.className + ' _has_error';
-        no_error = false;
-        tooltip = create_tooltip(elem, "Enter a valid email address.");
-      }
-    }
-    if (no_error && /date_field/.test(elem.className)) {
-      if (!value.match(/^\d\d\d\d-\d\d-\d\d$/)) {
-        elem.className = elem.className + ' _has_error';
-        no_error = false;
-        tooltip = create_tooltip(elem, "Enter a valid date.");
-      }
-    }
-    tooltip ? resize_tooltip(tooltip) : false;
-    return no_error;
-  };
-  var needs_validate = function(el) {
-    if(el.getAttribute('required') !== null){
-      return true
-    }
-    if(el.name === 'email' && el.value !== ""){
-      return true
-    }
-    if((el.id == 'field[]' || el.id == 'ca[11]') && el.className.includes('phone-input-error')){
-      return true
-    }
-    return false
-  };
-  var validate_form = function(e) {
-    var err = form_to_submit.querySelector('._form_error'), no_error = true;
-    if (!submitted) {
-      submitted = true;
-      for (var i = 0, len = allInputs.length; i < len; i++) {
-        var input = allInputs;
-        if (needs_validate(input)) {
-          if (input.type == 'tel') {
-            addEvent(input, 'blur', function() {
-              this.value = this.value.trim();
-              validate_field(this, true);
-            });
-          }
-          if (input.type == 'text' || input.type == 'number' || input.type == 'time') {
-            addEvent(input, 'blur', function() {
-              this.value = this.value.trim();
-              validate_field(this, true);
-            });
-            addEvent(input, 'input', function() {
-              validate_field(this, true);
-            });
-          } else if (input.type == 'radio' || input.type == 'checkbox') {
-            (function(el) {
-              var radios = form_to_submit.elements;
-              for (var i = 0; i < radios.length; i++) {
-                addEvent(radios, 'click', function() {
-                  validate_field(el, true);
-                });
-              }
-            })(input);
-          } else if (input.tagName == 'SELECT') {
-            addEvent(input, 'change', function() {
-              validate_field(this, true);
-            });
-          } else if (input.type == 'textarea'){
-            addEvent(input, 'input', function() {
-              validate_field(this, true);
-            });
-          }
-        }
-      }
-    }
-    remove_tooltips();
-    for (var i = 0, len = allInputs.length; i < len; i++) {
-      var elem = allInputs;
-      if (needs_validate(elem)) {
-        if (elem.tagName.toLowerCase() !== "select") {
-          elem.value = elem.value.trim();
-        }
-        validate_field(elem) ? true : no_error = false;
-      }
-    }
-    if (!no_error && e) {
-      e.preventDefault();
-    }
-    resize_tooltips();
-    return no_error;
-  };
-  addEvent(window, 'resize', resize_tooltips);
-  addEvent(window, 'scroll', resize_tooltips);
-  var hidePhoneInputError = function(inputId) {
-    var errorMessage = document.getElementById("error-msg-" + inputId);
-    var input = document.getElementById(inputId);
-    errorMessage.classList.remove("phone-error");
-    errorMessage.classList.add("phone-error-hidden");
-    input.classList.remove("phone-input-error");
-  };
-  var initializePhoneInput = function(input, defaultCountry) {
-    return window.intlTelInput(input, {
-      utilsScript: "https://unpkg.com/intl-tel-input@17.0.18/build/js/utils.js",
-      autoHideDialCode: false,
-      separateDialCode: true,
-      initialCountry: defaultCountry,
-      preferredCountries: []
-    });
-  }
-  var setPhoneInputEventListeners = function(inputId, input, iti) {
-    input.addEventListener('blur', function() {
-      var errorMessage = document.getElementById("error-msg-" + inputId);
-      if (input.value.trim()) {
-        if (iti.isValidNumber()) {
-          iti.setNumber(iti.getNumber());
-          if (errorMessage.classList.contains("phone-error")){
-            hidePhoneInputError(inputId);
-          }
-        } else {
-          showPhoneInputError(inputId)
-        }
-      } else {
-        if (errorMessage.classList.contains("phone-error")){
-          hidePhoneInputError(inputId);
-        }
-      }
-    });
-    input.addEventListener("countrychange", function() {
-      iti.setNumber('');
-    });
-    input.addEventListener("keydown", function(e) {
-      var charCode = (e.which) ? e.which : e.keyCode;
-      if (charCode > 31 && (charCode < 48 || charCode > 57) && charCode !== 8) {
-        e.preventDefault();
-      }
-    });
-  };
-  var showPhoneInputError = function(inputId) {
-    var errorMessage = document.getElementById("error-msg-" + inputId);
-    var input = document.getElementById(inputId);
-    errorMessage.classList.add("phone-error");
-    errorMessage.classList.remove("phone-error-hidden");
-    input.classList.add("phone-input-error");
-  };
-  var _form_serialize = function(form){if(!form||form.nodeName!=="FORM"){return }var i,j,q=[];for(i=0;i<form.elements.length;i++){if(form.elements.name===""){continue}switch(form.elements.nodeName){case"INPUT":switch(form.elements.type){case"tel":q.push(form.elements.name+"="+encodeURIComponent(form.elements.previousSibling.querySelector('div.iti__selected-dial-code').innerText)+encodeURIComponent(" ")+encodeURIComponent(form.elements.value));break;case"text":case"number":case"date":case"time":case"hidden":case"password":case"button":case"reset":case"submit":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"checkbox":case"radio":if(form.elements.checked){q.push(form.elements.name+"="+encodeURIComponent(form.elements.value))}break;case"file":break}break;case"TEXTAREA":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"SELECT":switch(form.elements.type){case"select-one":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break;case"select-multiple":for(j=0;j<form.elements.options.length;j++){if(form.elements.options.selected){q.push(form.elements.name+"="+encodeURIComponent(form.elements.options.value))}}break}break;case"BUTTON":switch(form.elements.type){case"reset":case"submit":case"button":q.push(form.elements.name+"="+encodeURIComponent(form.elements.value));break}break}}return q.join("&")};
-  const formSupportsPost = false;
-  var form_submit = function(e) {
-    e.preventDefault();
-    if (validate_form()) {
-      // use this trick to get the submit button & disable it using plain javascript
-      var submitButton = e.target.querySelector('#_form_19_submit');
-      submitButton.disabled = true;
-      submitButton.classList.add('processing');
-            var serialized = _form_serialize(
-        document.getElementById('_form_19_')
-      ).replace(/%0A/g, '\\n');
-      var err = form_to_submit.querySelector('._form_error');
-      err ? err.parentNode.removeChild(err) : false;
-      async function submitForm() {
-       var formData = new FormData();
-       const searchParams = new URLSearchParams(serialized);
-       searchParams.forEach((value, key) => {
-        formData.append(key, value);
-       });
-       const response = await fetch('https://cabletv.activehosted.com/proc.php?jsonp=true', {
-        headers: {
-         "Accept": "application/json"
-        },
-        body: formData,
-        method: "POST"
-       });
-       return response.json();
-      }
-      if (formSupportsPost) {
-       submitForm().then((data) => {
-        eval(data.js);
-       });
-      } else {
-       _load_script('https://cabletv.activehosted.com/proc.php?' + serialized + '&jsonp=true', null, true);
-      }
-    }
-    return false;
-  };
-  addEvent(form_to_submit, 'submit', form_submit);
-})();
-</script>
-<p class="vc-email-subscribe__disclaimer">
-          By signing up, you agree to our <a href="/privacy-policy-terms-and-conditions">Privacy Policy &amp; Terms and Conditions</a>.
-        </p>
-</div>
-</div>
-</div>
-</div>
-</div></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>How to claim your $200 Visa gift card</h2><p>
-The amount of your Visa gift card depends on which Xfinity internet plan you choose when signing up online:
-</p><ul>
-<li><strong>Xfinity <a href="/xfinity/internet/300-mbps-internet">300 Mbps</a> or <a href="/xfinity/internet/500-mbps-internet">500 Mbps</a> plans</strong>: $100 Visa Prepaid Card</li>
-<li><strong>Xfinity <a href="/xfinity/internet/gig-internet-plan">1 Gig</a>+ plans</strong>: $200 Visa Prepaid Card</li>
-</ul><p>
-The cherry on top is that you can stack your gift card with Xfinity’s existing five-year price guarantee. That means you can get 300 Mbps internet for $45/mo. for five years (plus the $100 gift card), or upgrade to Gig Wi-Fi for $60/mo. for five years. The 1 Gig plan gets you the $200 gift card <em>and</em> two years of Peacock Premium (a $12.99/mo. value) at no extra cost.
-
-I’ve been keeping an eye on holiday promos since the first Black Friday deals <a href="/news/xfinity-early-black-friday-internet-deals">rolled out in late October</a>, and I gotta say — between the free cash and half-a-decade-long price locks, this is one of the strongest year-end <a href="/internet/best-internet-deals">internet promos</a> out there. Just don’t get lost in the holiday shuffle and forget to order by December 21 before the Visa offer disappears.
-
-For more details on this deal (and more!), pop over to our <a href="/xfinity/promotions">Xfinity promotions guide</a>.<strong>Still checking off your holiday list? </strong>From 4K TV deals to streaming promos and editor-approved tech picks, check out our <a href="/holiday/gift-guide">2026 Holiday Gift Guide</a>.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>In this article</h2><h3><a href="/xfinity">Xfinity</a></h3><p>
-Xfinity — our pick for the <a href="/ranking/best-internet-providers">best cable internet provider</a> — offers internet speeds ranging from 300 to 2,200 Mbps, customizable TV packages, streaming bundles, and mobile plans.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>Who we are</h2><p>
-At CableTV.com, we’re not just entertainment experts — we’re also fans just like you. So while our first priority is reporting the best and most accurate information about TV providers and streaming services, we also love talking about our favorite shows and movies. So you can count on us to share our honest opinions and unbridled enthusiasm.
-
-For more on our process, check out our <a href="/how-we-rank">Editorial Policy</a>.</p></div></div><div class="row"><div class="columns small-12 medium-12 large-12">
-<h2>More deals from CableTV.com</h2><p>
-<div class="row margin--top-15"><div class="columns small-12 medium-24 large-4">
-<div class="post-block">
-<div class="post-block--featured-image">
-<a href="https://www.cabletv.com/holiday/tv-deals"><img alt="" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1201px) 100vw, 1201px" src="https://www.cabletv.com/app/uploads/2026/12/CTV_Holiday_TV_Deals_Featured_Image.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/CTV_Holiday_TV_Deals_Featured_Image.webp 1201w, https://www.cabletv.com/app/uploads/2026/12/CTV_Holiday_TV_Deals_Featured_Image-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/CTV_Holiday_TV_Deals_Featured_Image-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/CTV_Holiday_TV_Deals_Featured_Image-300x158.webp 300w"/></a> </div>
-<div class="post-block--title">
-<h4><a href="https://www.cabletv.com/holiday/tv-deals">Holiday TV Deals: Save on 4K, OLED Sets</a></h4>
-</div>
-<div class="post-block--author-area">
-<div class="author-area--image-link">
-<a href="https://www.cabletv.com/author/eric-chiu">
-<img alt="Eric Chiu's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/12d5c08b1dc79e90149a6ce76238abf753e5974a4179a149905391a0b83d6546?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/12d5c08b1dc79e90149a6ce76238abf753e5974a4179a149905391a0b83d6546?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
-</div>
-<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/eric-chiu" rel="author" title="Posts by Eric Chiu">Eric Chiu</a></div>
-<div class="author-area--date">Dec 15, 2026</div>
-</div>
-<p class="post-block--excerpt">
-          Find amazing Christmas TV deals and upgrade your viewing experience with great prices on 4K, budget, and OLED TVs this holiday season.        </p>
-</div>
-</div><div class="columns small-12 medium-24 large-4">
-<div class="post-block">
-<div class="post-block--featured-image">
-<a href="https://www.cabletv.com/news/starlink-holiday-deal-2026"><img alt='Image of a Starlink-branded satellite dish with the text "Get 50% off Starlink internet for six months" to its left.' class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1200px) 100vw, 1200px" src="https://www.cabletv.com/app/uploads/2026/12/Starlink-holiday-deals-featured-featured-1.webp" srcset="https://www.cabletv.com/app/uploads/2026/12/Starlink-holiday-deals-featured-featured-1.webp 1200w, https://www.cabletv.com/app/uploads/2026/12/Starlink-holiday-deals-featured-featured-1-600x315.webp 600w, https://www.cabletv.com/app/uploads/2026/12/Starlink-holiday-deals-featured-featured-1-900x473.webp 900w, https://www.cabletv.com/app/uploads/2026/12/Starlink-holiday-deals-featured-featured-1-300x158.webp 300w"/></a> </div>
-<div class="post-block--title">
-<h4><a href="https://www.cabletv.com/news/starlink-holiday-deal-2026">Starlink Cuts Rates in Half Through Christmas — Just Watch Out for Surge Pricing After 6 Months</a></h4>
-</div>
-<div class="post-block--author-area">
-<div class="author-area--image-link">
-<a href="https://www.cabletv.com/author/logan-jones">
-<img alt="Logan Jones's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/4ee10b7357f408ed164643de5faf48ba104b7f523a5c2b57434dc4d523cfae36?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/4ee10b7357f408ed164643de5faf48ba104b7f523a5c2b57434dc4d523cfae36?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
-</div>
-<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/logan-jones" rel="author" title="Posts by Logan Jones">Logan Jones</a></div>
-<div class="author-area--date">Dec 11, 2026</div>
-</div>
-<p class="post-block--excerpt">
-          Get 50% off Starlink Residential service for 6 months through Dec. 26. Here's how the holiday deal stacks up against Starlink's new dynamic pricing.        </p>
-</div>
-</div><div class="columns small-12 medium-24 large-4">
-<div class="post-block">
-<div class="post-block--featured-image">
-<a href="https://www.cabletv.com/holiday/how-to-give-streaming-services-as-gifts"><img alt="See how to purchase Netflix and other streaming gift cards" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" decoding="async" loading="lazy" sizes="auto, (max-width: 1201px) 100vw, 1201px" src="https://www.cabletv.com/app/uploads/2022/12/ctv-featured-Streaming-Gifts.jpg" srcset="https://www.cabletv.com/app/uploads/2022/12/ctv-featured-Streaming-Gifts.jpg 1201w, https://www.cabletv.com/app/uploads/2022/12/ctv-featured-Streaming-Gifts-1115x586.jpg 1115w"/></a> </div>
-<div class="post-block--title">
-<h4><a href="https://www.cabletv.com/holiday/how-to-give-streaming-services-as-gifts">How to Give Netflix, Hulu, and Other Streaming Services as Gifts</a></h4>
-</div>
-<div class="post-block--author-area">
-<div class="author-area--image-link">
-<a href="https://www.cabletv.com/author/bill-frost">
-<img alt="Bill Frost's Author Page" class="avatar avatar-28 photo" data-src="https://secure.gravatar.com/avatar/30b5951a29afe542808262729a9f6e1e36dbdd73857d21be3f4f9ab53805f876?s=28&amp;d=mm&amp;r=g" height="28" loading="lazy" srcset="https://secure.gravatar.com/avatar/30b5951a29afe542808262729a9f6e1e36dbdd73857d21be3f4f9ab53805f876?s=56&amp;d=mm&amp;r=g 2x" width="28"/> </a>
-</div>
-<div class="author-area--name">By <a class="author url fn" href="https://www.cabletv.com/author/bill-frost" rel="author" title="Posts by Bill Frost">Bill Frost</a></div>
-<div class="author-area--date">Nov 12, 2026</div>
-</div>
-<p class="post-block--excerpt">
-          Looking to give the gift of streaming TV to your favorite people this holiday season? Aw, you shouldn’t have—really, we’re good on subscriptions at CableTV.com. If you’re thinking of a special somebody else, we’ve gathered up the best streaming service subscriptions you can gift away right now.        </p>
-</div>
-</div></div></p></div></div>
-]]></content:encoded>
-      <media:thumbnail url="https://www.cabletv.com/app/uploads/2026/12/Xfinity-gift-card-Deals-Featured-1.webp"/>
     </item>
   </channel>
 </rss>
