@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-24T02:03:45.743Z",
+  "built": "2026-12-24T02:10:42.377Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -1392,6 +1392,18 @@
       "feed": "https://watchctv.github.io/SmartNews/hsi.xml",
       "items": [
         {
+          "title": "How Many Starlink Satellites Are in Orbit as of December 18?",
+          "link": "https://www.highspeedinternet.com/resources/how-many-starlink-satellites-are-in-orbit-december-18-2026",
+          "date": "2026-12-18T22:21:25",
+          "issues": []
+        },
+        {
+          "title": "When Will Amazon Leo Be Available?",
+          "link": "https://www.highspeedinternet.com/resources/when-will-project-kuiper-be-available",
+          "date": "2026-12-14T16:01:45",
+          "issues": []
+        },
+        {
           "title": "Hosting Gigawatts While Waiting on Fiber: The Connectivity Debt of America’s Data Center Boom",
           "link": "https://www.highspeedinternet.com/resources/connectivity-debt-report",
           "date": "2026-11-19T23:52:04",
@@ -1401,6 +1413,12 @@
           "title": "2026 State of Online Privacy",
           "link": "https://www.highspeedinternet.com/resources/state-of-online-privacy-2026",
           "date": "2026-11-17T15:27:26",
+          "issues": []
+        },
+        {
+          "title": "7 Ways Free VPNs Put You at Risk",
+          "link": "https://www.highspeedinternet.com/resources/how-free-vpns-are-risky",
+          "date": "2026-11-06T17:59:19",
           "issues": []
         },
         {
@@ -1416,9 +1434,63 @@
           "issues": []
         },
         {
+          "title": "AI Will Always Make Mistakes",
+          "link": "https://www.highspeedinternet.com/resources/ai-makes-mistakes",
+          "date": "2026-10-07T16:18:14",
+          "issues": []
+        },
+        {
+          "title": "AI Is a Privacy Nightmare",
+          "link": "https://www.highspeedinternet.com/resources/ai-is-a-privacy-nightmare",
+          "date": "2026-10-07T15:34:11",
+          "issues": []
+        },
+        {
+          "title": "The Mental Health Risks of AI Use",
+          "link": "https://www.highspeedinternet.com/resources/mental-health-risks-of-ai",
+          "date": "2026-10-02T14:37:19",
+          "issues": []
+        },
+        {
+          "title": "AI Can’t Read",
+          "link": "https://www.highspeedinternet.com/resources/ai-cant-read",
+          "date": "2026-10-02T14:33:25",
+          "issues": []
+        },
+        {
+          "title": "AI Safety for Internet Users",
+          "link": "https://www.highspeedinternet.com/resources/ai-safety-overview",
+          "date": "2026-10-02T14:27:12",
+          "issues": []
+        },
+        {
+          "title": "How Much Will Amazon Leo Cost?",
+          "link": "https://www.highspeedinternet.com/resources/amazon-leo-cost",
+          "date": "2026-09-30T15:07:53",
+          "issues": []
+        },
+        {
+          "title": "Do You Need a 20 Gig gFiber Plan?",
+          "link": "https://www.highspeedinternet.com/resources/do-you-need-google-fiber-20gig",
+          "date": "2026-09-28T15:00:31",
+          "issues": []
+        },
+        {
+          "title": "Teaching Kids AI Safety",
+          "link": "https://www.highspeedinternet.com/resources/teaching-kids-ai-safety",
+          "date": "2026-09-25T14:08:59",
+          "issues": []
+        },
+        {
           "title": "Cox Is Now Spectrum—Here Is What You Need to Know",
           "link": "https://www.highspeedinternet.com/resources/cox-spectrum-merger-clears-final-hurdle",
           "date": "2026-09-16T13:54:44",
+          "issues": []
+        },
+        {
+          "title": "Teaching Kids Online Safety",
+          "link": "https://www.highspeedinternet.com/resources/teaching-kids-online-safety",
+          "date": "2026-09-11T13:00:09",
           "issues": []
         },
         {
@@ -1428,15 +1500,51 @@
           "issues": []
         },
         {
+          "title": "The Impact of Google Fiber",
+          "link": "https://www.highspeedinternet.com/resources/impact-of-google-fiber",
+          "date": "2026-09-09T11:17:07",
+          "issues": []
+        },
+        {
           "title": "Public Wi-Fi Statistics: How Do We Use It, and Is It Safe?",
           "link": "https://www.highspeedinternet.com/resources/public-wi-fi-statistics",
           "date": "2026-09-03T16:16:46",
           "issues": []
         },
         {
+          "title": "What Counts as Fiber Internet?",
+          "link": "https://www.highspeedinternet.com/resources/what-counts-as-fiber",
+          "date": "2026-09-01T21:29:50",
+          "issues": []
+        },
+        {
+          "title": "What Is the Deep Web?",
+          "link": "https://www.highspeedinternet.com/resources/what-is-the-deep-web",
+          "date": "2026-09-01T21:09:34",
+          "issues": []
+        },
+        {
+          "title": "How Many Satellites Are Around the Earth?",
+          "link": "https://www.highspeedinternet.com/resources/how-many-satellites-are-in-orbit",
+          "date": "2026-09-01T20:52:15",
+          "issues": []
+        },
+        {
           "title": "Spectrum Offers Amazon Prime to Low-Income Subscribers",
           "link": "https://www.highspeedinternet.com/resources/spectrum-offers-free-amazon-prime",
           "date": "2026-08-28T20:37:22",
+          "issues": []
+        },
+        {
+          "title": "Is It Your Wi-Fi or Your Laptop?",
+          "link": "https://www.highspeedinternet.com/resources/is-a-slowdown-your-wifi-or-your-laptop",
+          "date": "2026-08-25T19:46:47",
+          "issues": []
+        },
+        {
+          "title": "Is Your Internet Router Acting as a Hotspot?",
+          "link": "https://www.highspeedinternet.com/resources/is-your-router-a-hotspot",
+          "date": "2026-08-21T15:04:52",
           "issues": []
         },
         {
@@ -1452,9 +1560,27 @@
           "issues": []
         },
         {
+          "title": "How To Use a VPN",
+          "link": "https://www.highspeedinternet.com/resources/how-to-use-a-vpn",
+          "date": "2026-08-03T14:16:39",
+          "issues": []
+        },
+        {
+          "title": "What Is a VPN?",
+          "link": "https://www.highspeedinternet.com/resources/what-is-a-vpn",
+          "date": "2026-08-03T14:03:41",
+          "issues": []
+        },
+        {
           "title": "Verizon Offers Residential 5Gbps",
           "link": "https://www.highspeedinternet.com/resources/verizon-offers-5-gig-residential-internet",
           "date": "2026-07-21T17:09:37",
+          "issues": []
+        },
+        {
+          "title": "What Happens to Your Internet When the Power Goes Out?",
+          "link": "https://www.highspeedinternet.com/resources/what-happens-internet-power-outage",
+          "date": "2026-07-15T13:56:54",
           "issues": []
         },
         {
@@ -1464,28 +1590,348 @@
           "issues": []
         },
         {
+          "title": "Wildfire Power Shutoffs Can Kill Your Cell Signal",
+          "link": "https://www.highspeedinternet.com/resources/evacuation-communication-plan",
+          "date": "2026-07-08T17:04:46",
+          "issues": []
+        },
+        {
+          "title": "How To Stay Connected in a Natural Disaster",
+          "link": "https://www.highspeedinternet.com/resources/stay-connected-natural-disaster",
+          "date": "2026-07-07T15:44:05",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
           "title": "Rocket Lab to Acquire Iridium Satellite Network",
           "link": "https://www.highspeedinternet.com/resources/rocket-lab-to-acquire-iridium",
           "date": "2026-07-06T17:39:04",
+          "issues": []
+        },
+        {
+          "title": "What Is the Digital Divide?",
+          "link": "https://www.highspeedinternet.com/resources/what-is-the-digital-divide",
+          "date": "2026-06-29T13:16:39",
           "issues": []
         }
       ],
       "skipped": [
         {
+          "title": "How Many Starlink Satellites Are in Orbit as of December 11?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of December 4?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of November 13?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of October 30?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of October 23?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of October 16?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of October 9?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of October 2?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of September 25?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of September 18?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of September 11?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of September 3?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of August 28?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of August 21?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of August 14?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of August 7?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of July 31?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of July 23?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of July 17?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of July 10?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of July 2?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of June 26?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of June 18?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of June 12?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of June 5?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of May 22?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of May 15?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of May 8?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of May 1?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of April 24?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of March 20?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of March 13?",
+          "why": "older entry in a weekly series"
+        },
+        {
+          "title": "IPVanish vs. CyberGhost: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Norton VPN vs. CyberGhost: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Surfshark vs. CyberGhost: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Surfshark vs. Private Internet Access: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Private Internet Access vs. CyberGhost: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Private Internet Access vs. Norton VPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Private Internet Access vs. IPVanish: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "ExpressVPN vs. IPVanish: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Proton VPN vs. IPVanish: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "NordVPN vs. IPVanish: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "ExpressVPN vs. Norton VPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "ExpressVPN vs. CyberGhost: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Norton VPN vs. IPVanish: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "NordVPN vs. CyberGhost: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Proton VPN vs. Surfshark: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Surfshark vs. Norton VPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Surfshark vs. IPVanish: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Proton VPN vs. Private Internet Access: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Private Internet Access vs. ExpressVPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "NordVPN vs. Private Internet Access: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "NordVPN vs. Surfshark: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "NordVPN vs. Norton VPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Our Favorite VPNs for Windows",
+          "why": "title: ^our favorite"
+        },
+        {
+          "title": "Proton VPN vs. CyberGhost: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Proton VPN vs. Norton VPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Surfshark vs. ExpressVPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Get Low-Income Internet Through T-Mobile",
+          "why": "excluded category; title: ^how to get low-income"
+        },
+        {
+          "title": "Fiber vs. 5G Home Internet: Which Is Better?",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "NordVPN vs. ExpressVPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "ExpressVPN vs. Proton VPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "NordVPN vs. Proton VPN: Which VPN Is Better?",
+          "why": "excluded category; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Get Low-Income Internet Through Spectrum",
+          "why": "excluded category; title: ^how to get low-income"
+        },
+        {
+          "title": "How To Get Low-Income Internet Through gFiber",
+          "why": "excluded category; title: ^how to get low-income"
+        },
+        {
+          "title": "How to Cancel Your Internet Service",
+          "why": "excluded category; title: ^how to (set up|cancel|video call)\\b"
+        },
+        {
+          "title": "Best Gaming Wi-Fi Routers Tested and Reviewed 2027",
+          "why": "excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Internet Speed vs. Bandwidth: What’s the Difference?",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Does Xfinity Still Have Data Caps?",
+          "why": "excluded category"
+        },
+        {
+          "title": "Get a Mobile Line Included With Your Internet Plan",
+          "why": "excluded category; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Quantum Fiber: ACP Customers Should Apply for the Lifeline Program",
+          "why": "excluded category"
+        },
+        {
           "title": "What Is Xfinity Shield?",
-          "why": "title: ^what is\\b"
+          "why": "title: ^what is (the )?(xfinity|spectrum|verizon|at&t|t-mobile|cox|starlink|frontier|optimum)\\b"
+        },
+        {
+          "title": "Moving Off Campus? Get Internet First",
+          "why": "title: ^moving off campus"
         },
         {
           "title": "Get Gigabit Internet From Xfinity for as Low as $50 per Month",
           "why": "title: ^(get|save|celebrate)\\b"
         },
         {
+          "title": "Are You Missing Out on Xfinity’s WiFi PowerBoost?",
+          "why": "excluded category"
+        },
+        {
           "title": "Astound Offers 1Gbps Speeds for Just $30/mo.",
           "why": "title: \\$\\d+(\\.\\d+)?\\s*(/mo|per month)"
         },
         {
+          "title": "How To Video Call From a Laptop",
+          "why": "title: ^how to (set up|cancel|video call)\\b"
+        },
+        {
           "title": "Get a Starlink Mini for Just $16 per Month",
           "why": "excluded category; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "How To Teach Video Calling When You Can’t Be There",
+          "why": "excluded category"
         },
         {
           "title": "Best Fiber Internet Provider of 2027: GFiber",
@@ -1496,8 +1942,68 @@
           "why": "excluded category; title: ^best\\b"
         },
         {
+          "title": "The Hidden Math of ‘Up To’ Speeds on Fixed Wireless",
+          "why": "excluded category"
+        },
+        {
+          "title": "How To Get Low-Income Internet Through Xfinity",
+          "why": "excluded category; title: ^how to get low-income"
+        },
+        {
+          "title": "What’s the Cheapest Way To Stay Connected in a Natural Disaster?",
+          "why": "excluded category"
+        },
+        {
+          "title": "How To Get Low-Income Internet Through Mediacom",
+          "why": "excluded category; title: ^how to get low-income"
+        },
+        {
           "title": "What Is the Spectrum One Bundle?",
-          "why": "title: ^what is\\b"
+          "why": "title: ^what is (the )?(xfinity|spectrum|verizon|at&t|t-mobile|cox|starlink|frontier|optimum)\\b"
+        },
+        {
+          "title": "How To Get Low-Income Internet through Kinetic",
+          "why": "too old; excluded category; title: ^how to get low-income"
+        },
+        {
+          "title": "Is 5G Good for Gaming?",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "5G Fixed Wireless Internet: Why You Should Try It",
+          "why": "too old"
+        },
+        {
+          "title": "What Is 5G Home Internet? Here Is Everything You Need To Know",
+          "why": "too old"
+        },
+        {
+          "title": "How Fast Is 5G Home Internet?",
+          "why": "too old"
+        },
+        {
+          "title": "People Love 5G Home Internet. Is It the Best Internet for You?",
+          "why": "too old"
+        },
+        {
+          "title": "5 Ways To Stay Safe Online in 2027",
+          "why": "too old"
+        },
+        {
+          "title": "Is League of Legends Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Valorant Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Understanding Age Verification",
+          "why": "too old"
+        },
+        {
+          "title": "5 Ways To Get Wi-Fi in Your Car",
+          "why": "too old; excluded category"
         },
         {
           "title": "Get Xfinity Internet Delivered With Same-Day Wi-Fi",
@@ -1508,6 +2014,34 @@
           "why": "too old; title: ^how good is\\b"
         },
         {
+          "title": "What Is the BEAD Program?",
+          "why": "too old"
+        },
+        {
+          "title": "How To Prepare Your Tech for a Natural Disaster",
+          "why": "too old"
+        },
+        {
+          "title": "How To Use Your TV For Video Calls",
+          "why": "too old"
+        },
+        {
+          "title": "Can You Call 911 on an iPad?",
+          "why": "too old"
+        },
+        {
+          "title": "Are Data Caps Necessary in 2027?",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "How Much Data Does a Home Typically Use?",
+          "why": "too old"
+        },
+        {
+          "title": "What Is a Data Cap?",
+          "why": "too old"
+        },
+        {
           "title": "AT&T’s New Fiber Plans Arrive June 7",
           "why": "too old"
         },
@@ -1516,15 +2050,43 @@
           "why": "too old; excluded category; title: ^(get|save|celebrate)\\b"
         },
         {
+          "title": "What Is the Dark Web?",
+          "why": "too old"
+        },
+        {
+          "title": "How To Get Low-Income Internet Through Ziply Fiber",
+          "why": "too old; excluded category; title: ^how to get low-income"
+        },
+        {
           "title": "TP-Link Improves Wi-Fi Reliability and Long-Range Speeds With the Archer 8",
           "why": "too old"
         },
         {
           "title": "9 Reasons To Get Fiber Internet Installed (While It’s Still Free)",
-          "why": "too old"
+          "why": "too old; excluded category"
         },
         {
           "title": "Spectrum Rolls Out New Ultra-Low Latency Internet",
+          "why": "too old"
+        },
+        {
+          "title": "Is ChatGPT Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Destiny 2 Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Why is My Hotspot Not Working?",
+          "why": "too old"
+        },
+        {
+          "title": "How Do I Get Elon Musk’s Starlink Internet?",
+          "why": "too old"
+        },
+        {
+          "title": "Can You Use a VPN While Streaming?",
           "why": "too old"
         },
         {
@@ -1542,6 +2104,14 @@
         {
           "title": "Why T-Satellite May Not Be Worth Your Time",
           "why": "too old"
+        },
+        {
+          "title": "How Much Data a Hotspot Uses",
+          "why": "too old"
+        },
+        {
+          "title": "How to Set Up a Router or Mesh System",
+          "why": "too old; excluded category; title: ^how to (set up|cancel|video call)\\b"
         },
         {
           "title": "What Does Verizon’s New Hurricane Response Tech Mean for You?",
@@ -1564,11 +2134,95 @@
           "why": "too old; title: \\$\\d+(\\.\\d+)?\\s*(/mo|per month)"
         },
         {
+          "title": "Is Battle.net Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Paramount+ Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Overwatch 2 Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "How To Use Parental Controls with Google Assistant",
+          "why": "too old"
+        },
+        {
+          "title": "Is the McDonald’s App Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Disney+ Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Yahoo Mail Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
           "title": "AT&T Adds $25 Low-Income Discount to 5G",
           "why": "too old"
         },
         {
+          "title": "Is Zoom Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Capital One Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is USPS Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Navy Federal Credit Union Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Venmo Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Bank of America Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is iMessage Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Microsoft Azure Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is 4chan Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "50% of Current Spectrum Networks Go Multi-Gig by Q4 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum Advanced WiFi vs. INVINCIBLE WiFi™: What’s Best for You?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
           "title": "Optimum Promo Challenges Verizon and AT&T",
+          "why": "too old"
+        },
+        {
+          "title": "Amazon Leo Satellite Technology",
+          "why": "too old"
+        },
+        {
+          "title": "Is HBO Max Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Amazon Leo Equipment: What You Need to Know",
           "why": "too old"
         },
         {
@@ -1576,36 +2230,216 @@
           "why": "too old; excluded category"
         },
         {
+          "title": "Is Spotify Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "What is Symmetrical Internet and How Do You Get It?",
+          "why": "too old"
+        },
+        {
+          "title": "Is WhatsApp Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Why Can I Only Get a Few Internet Providers?",
+          "why": "too old"
+        },
+        {
+          "title": "Is Amazon Web Services (AWS) Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is the Walmart Mobile App Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is DoorDash Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is UPS Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Can You Trust Home Internet From a Budget Mobile Carrier?",
+          "why": "too old; excluded category"
+        },
+        {
           "title": "US Mobile Takes Orbit with Starlink Bundles",
           "why": "too old"
+        },
+        {
+          "title": "Do You Get More Spam Texts and Robocalls on MVNO Networks?",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Is Charles Schwab Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
         },
         {
           "title": "How Good Is Mint Mobile’s Offer to “Unf*!” Your Internet Bill?",
           "why": "too old; title: ^how good is\\b"
         },
         {
+          "title": "Is Archive of Our Own Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Facebook Messenger Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Snapchat Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "How to buy a router or mesh system",
+          "why": "too old"
+        },
+        {
+          "title": "How To Get High-Speed Wi-Fi While Traveling",
+          "why": "too old"
+        },
+        {
           "title": "Annual Internet Service Provider Review 2026",
-          "why": "too old; excluded category"
+          "why": "too old; excluded category; title: \\breview\\b"
+        },
+        {
+          "title": "Is Fortnite Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Call of Duty Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Roblox Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
         },
         {
           "title": "Annual Internet Service Provider Review 2026: Methodology",
-          "why": "too old; excluded category"
+          "why": "too old; excluded category; title: \\breview\\b"
+        },
+        {
+          "title": "Is Microsoft Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Rainbow Six Siege Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Chase Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "How To Get Low-Income Internet Through Rise Internet",
+          "why": "too old; excluded category; title: ^how to get low-income"
+        },
+        {
+          "title": "Best Long-Range Routers Tested and Reviewed 2027",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "How To Use Amazon Prime’s Parental Controls",
+          "why": "too old"
+        },
+        {
+          "title": "Is Character AI Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
         },
         {
           "title": "T-Mobile’s Free MLB Subscription Knocks Perks Out of the Park",
           "why": "too old"
         },
         {
+          "title": "Is YouTube Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Microsoft Teams Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
           "title": "New Customers Can Get a Starlink Mini for $199",
           "why": "too old"
+        },
+        {
+          "title": "Is Microsoft 365 Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
         },
         {
           "title": "Get T-Mobile 5G Home Internet for as Low as $20 a Month",
           "why": "too old; excluded category; title: ^(get|save|celebrate)\\b"
         },
         {
+          "title": "Best Private Video Calling Apps",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Is Netflix Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is TikTok Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Facebook Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Outlook Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
           "title": "Google Fiber to Merge with Astound",
           "why": "too old; excluded category"
+        },
+        {
+          "title": "How Does Starlink Internet Work?",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Is Gmail Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is X (Twitter) Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Instagram Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Hulu Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Reddit Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is PlayStation Network Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "Is Xbox Live Down?",
+          "why": "too old; excluded category; title: ^is .* down\\??$"
+        },
+        {
+          "title": "How To Get Started With Family Video Calls",
+          "why": "too old"
+        },
+        {
+          "title": "Best Video Calling Apps for Families",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "How To Use YouTube’s Parental Controls",
+          "why": "too old"
         },
         {
           "title": "FCC Could Tighten Rules for Lifeline Broadband Subsidy",
@@ -1613,6 +2447,30 @@
         },
         {
           "title": "AT&T Expands National Guarantee to 5G customers",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Family Video Call Not Working? Simple Steps To Fix It",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Can a Local Deal Get You a Better Price From a Bigger Internet Provider?",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit?",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "How Does Satellite Internet Work?",
+          "why": "too old"
+        },
+        {
+          "title": "Don’t Lose Your Local News",
+          "why": "too old"
+        },
+        {
+          "title": "Just Got Hit With an Internet Price Hike—Now What?",
           "why": "too old; excluded category"
         },
         {
@@ -1628,12 +2486,44 @@
           "why": "too old"
         },
         {
+          "title": "Best Wi-Fi 7 Routers Tested and Reviewed 2027",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
           "title": "79% of Americans Say the Internet Is Now Their Primary Classroom for Black History",
           "why": "too old"
         },
         {
+          "title": "How To Get Backup Internet for Your Cable or Fiber Connection",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "How To Actually Find Internet Deals in Your Area",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Do You Need Fast Internet to Stream Disney+?",
+          "why": "too old; excluded category"
+        },
+        {
           "title": "Bezos Announces Another Starlink Competitor",
           "why": "too old"
+        },
+        {
+          "title": "Why 5G Is Finally Fast Enough for Home Internet",
+          "why": "too old"
+        },
+        {
+          "title": "How Does the Internet Work?",
+          "why": "too old"
+        },
+        {
+          "title": "How To Find Old Websites",
+          "why": "too old"
+        },
+        {
+          "title": "Should You Rent or Buy Your Modem and Router?",
+          "why": "too old; excluded category"
         },
         {
           "title": "Is AT&T Really Offering Internet Service Nationwide?",
@@ -1644,690 +2534,171 @@
           "why": "too old"
         },
         {
+          "title": "What Are the Best Ways To Get Portable Satellite Internet?",
+          "why": "too old"
+        },
+        {
           "title": "Verizon Offers Free Gig Speed Internet to Wireless Customers",
           "why": "too old"
+        },
+        {
+          "title": "Don’t Bother Using a Hotspot for Home Internet (Except in Certain Cases)",
+          "why": "too old"
+        },
+        {
+          "title": "Brightspeed Covers $30 Subsidy for ACP Recipients",
+          "why": "too old; excluded category"
         },
         {
           "title": "Starlink Kicks Off the New Year with a New Plan Lineup",
           "why": "too old; excluded category"
         },
         {
+          "title": "How To Stop Your VPN From Slowing Down Your Internet",
+          "why": "too old"
+        },
+        {
           "title": "Get Starlink’s Cheapest Roam Plan Now With Double the Monthly Data",
           "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Megabytes, Megabits, Gbps & TB: What you need to know",
+          "why": "too old"
+        },
+        {
+          "title": "Mobile Hotspot vs. Phone Tethering: What’s the Difference?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Where Is the Best Place to Set Up Your Router?",
+          "why": "too old"
+        },
+        {
+          "title": "How to Move Your Router to Another Room",
+          "why": "too old"
+        },
+        {
+          "title": "How Often Should You Reboot Your Router?",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Best Routers with Parental Controls for 2027",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Best Routers for Security 2027",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "7 Signs of a Hacked Router and How to Fix It",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "What Is Mi-Fi? Here’s What You Need to Know About Portable Internet",
+          "why": "too old"
+        },
+        {
+          "title": "Why Is My Hotspot So Slow?",
+          "why": "too old"
+        },
+        {
+          "title": "Are Ethernet Cables Slowing Your Connection?",
+          "why": "too old"
+        },
+        {
+          "title": "The Best RV Internet Options for 2027",
+          "why": "too old"
+        },
+        {
+          "title": "How To Get Internet in Every Room",
+          "why": "too old"
         },
         {
           "title": "FBI Cybercrime Data Reveals Unique Challenges for D.C., Alaska, and Wyoming",
           "why": "too old"
         },
         {
-          "title": "Get Starlink’s New Residential Internet for $40 per Month",
-          "why": "too old; title: ^(get|save|celebrate)\\b"
-        },
-        {
-          "title": "Project Kuiper Is Now Amazon Leo",
-          "why": "too old"
-        },
-        {
-          "title": "Starlink Hardware Just Got $349 Cheaper",
-          "why": "too old"
-        },
-        {
-          "title": "Internet Service Provider Review of New York City",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "2026 City Internet Review: Methodology",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Update Inactive Starlink Devices Now or Risk Malfunctions",
-          "why": "too old"
-        },
-        {
-          "title": "Internet Service Provider Review of Austin",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Service Provider Review of Dallas",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Service Provider Review of Chicago",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Service Provider Review of Los Angeles",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Service Provider Review of San Diego",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Service Provider Review of Phoenix",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Service Provider Review of Denver",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Service Provider Review of Salt Lake City",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Service Provider Review of Miami",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Annual City Internet Provider Review 2026",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "The Internet Enthusiasts Awards of 2025",
-          "why": "too old"
-        },
-        {
-          "title": "Internet Access for Students in America",
-          "why": "too old"
-        },
-        {
-          "title": "What Is 6G and Will It Replace 5G?",
-          "why": "too old; excluded category; title: ^what is\\b"
-        },
-        {
-          "title": "Internet Access for Students in Utah",
-          "why": "too old"
-        },
-        {
-          "title": "Best 5G Home Internet Provider 2025: T-Mobile",
-          "why": "too old; excluded category; title: ^best\\b"
-        },
-        {
-          "title": "Best Fiber Internet Plan: Quantum Fiber 500 Mbps",
-          "why": "too old; excluded category; title: ^best\\b"
-        },
-        {
-          "title": "T-Satellite by T-Mobile and Starlink is now available for all mobile carriers",
-          "why": "too old"
-        },
-        {
-          "title": "What to Expect When T-Mobile Takes Over",
-          "why": "too old"
-        },
-        {
-          "title": "T-Mobile’s Project 10Million is Connecting Students Across the Country With Free Internet",
-          "why": "too old"
-        },
-        {
-          "title": "Internet Facts and Statistics 2025",
-          "why": "too old"
-        },
-        {
-          "title": "FTC’s “Click-to-Cancel” Rule Dead in the Water",
-          "why": "too old"
-        },
-        {
-          "title": "Supreme Court Upholds Universal Service Fund",
-          "why": "too old"
-        },
-        {
-          "title": "Broadband Association Urges Congress to Protect Wi-Fi Airwaves",
-          "why": "too old"
-        },
-        {
-          "title": "Spectrum To Offer Free Hulu Access to TV Subscribers",
-          "why": "too old"
-        },
-        {
-          "title": "Easiest Internet Switch: T-Mobile 5G Home Internet",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Get a Free Starlink Standard Kit and Save $349",
-          "why": "too old; title: ^(get|save|celebrate)\\b"
-        },
-        {
-          "title": "T-Mobile Officially Launches Fiber Home Internet",
-          "why": "too old"
-        },
-        {
-          "title": "Get Ready for a Summer Full of Perks and Prizes with T-Mobile’s Thankiversary!",
-          "why": "too old; title: ^(get|save|celebrate)\\b"
-        },
-        {
-          "title": "Save Big on Your Internet Bill With Total Wireless",
-          "why": "too old; title: ^(get|save|celebrate)\\b"
-        },
-        {
-          "title": "FCC approves Verizon Merger with Frontier",
-          "why": "too old"
-        },
-        {
-          "title": "Best Customer Service of 2025: Google Fiber",
-          "why": "too old; excluded category; title: ^best\\b"
-        },
-        {
-          "title": "Would the merger between Spectrum and Cox save you money?",
-          "why": "too old"
-        },
-        {
-          "title": "Optimum Offers Deals on Mesh Extenders, Tech Support, and Streaming Services",
-          "why": "too old; title: \\bdeals?\\b"
-        },
-        {
-          "title": "Utah’s Best (and Worst) Cities for Internet in 2025",
-          "why": "too old"
-        },
-        {
-          "title": "First Batch of Project Kuiper Satellites Launch",
-          "why": "too old"
-        },
-        {
-          "title": "Best Value Internet Provider of 2025: Astound",
-          "why": "too old; excluded category; title: ^best\\b"
-        },
-        {
-          "title": "Optimum Offers Price Locks, Cheap Mobile Bundles",
-          "why": "too old"
-        },
-        {
-          "title": "Could You Qualify for $1,000+ From T-Mobile?",
-          "why": "too old"
-        },
-        {
-          "title": "TikTok Hangs on in the US",
-          "why": "too old"
-        },
-        {
-          "title": "Is Verizon’s Three-Year Price Guarantee All Hype?",
-          "why": "too old"
-        },
-        {
-          "title": "T-Mobile Buys New Fiber Internet Infrastructure",
-          "why": "too old"
-        },
-        {
-          "title": "1 in 4 Americans Say Slow Internet Is Their Biggest Daily Annoyance",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Fastest Internet Provider 2025: Brightspeed",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Best Internet Provider of 2025: Google Fiber",
-          "why": "too old; excluded category; title: ^best\\b"
-        },
-        {
-          "title": "Best Fiber Internet Provider of 2025: Google Fiber",
-          "why": "too old; excluded category; title: ^best\\b"
-        },
-        {
-          "title": "Password Security in 2025: Americans Aren’t as Tech-Savvy as They Think",
-          "why": "too old"
-        },
-        {
-          "title": "Xfinity Rolls Out Free Speed Boost for Mobile and Internet Customers",
-          "why": "too old"
-        },
-        {
-          "title": "Get a Free TV or VR Headset When You Switch to Verizon Home Internet",
-          "why": "too old; title: ^(get|save|celebrate)\\b"
-        },
-        {
-          "title": "Starlink Standard Receivers Go On Sale for $149",
-          "why": "too old"
-        },
-        {
-          "title": "Starlink Mini on Sale for $499",
-          "why": "too old"
-        },
-        {
-          "title": "Taking T-Mobile’s direct-to-device satellite texting for a spin",
-          "why": "too old"
-        },
-        {
-          "title": "New York Requires Internet Providers to Offer $15 or $20 Plans to Low-Income Residents",
-          "why": "too old; title: \\boffers?\\b.*\\$"
-        },
-        {
-          "title": "Google Fiber Rolls Out New Plans",
-          "why": "too old"
-        },
-        {
-          "title": "Comparing 3 TikTok Alternatives: Pros and Cons",
-          "why": "too old"
-        },
-        {
-          "title": "Annual Internet Service Provider Review 2025: Methodology",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Annual Internet Service Provider Review 2025",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Verizon Achieves 5.5 Gig Download Speeds on 5G",
-          "why": "too old"
-        },
-        {
-          "title": "Is New Customer Guarantee a Reason To Choose AT&T?",
-          "why": "too old"
-        },
-        {
-          "title": "Musk Solves the Starlink Mini Power Problem",
-          "why": "too old"
-        },
-        {
-          "title": "Same Starlink Service, Different Starlink Price?",
-          "why": "too old"
-        },
-        {
-          "title": "European Commission Awards Contract for IRIS² Satellite Constellation",
-          "why": "too old"
-        },
-        {
-          "title": "Xfinity and Amazon Join Forces To Make Mobile Service Faster and More Secure",
-          "why": "too old"
-        },
-        {
-          "title": "More Sabotaged Cables in the Baltic Sea Raise Concerns",
-          "why": "too old"
-        },
-        {
-          "title": "MSI’s Refreshed Claw Gaming Handheld Works Best With Fiber Internet",
-          "why": "too old"
-        },
-        {
-          "title": "Upgrade to AT&T Fiber and Get an iPhone 16 Pro Max",
-          "why": "too old"
-        },
-        {
-          "title": "Optimum Celebrates 500,000 Fiber Internet Customers",
-          "why": "too old"
-        },
-        {
-          "title": "AT&T Launches Wireless Backup for Fiber Customers",
-          "why": "too old"
-        },
-        {
-          "title": "Here’s What You Need to Know About Fiber Coming to Rural New York",
-          "why": "too old"
-        },
-        {
-          "title": "Do Starlink Waiting Lists Mean Slowdowns Are on the Way?",
-          "why": "too old"
-        },
-        {
-          "title": "Scientists Demand FCC Regulate SpaceX",
-          "why": "too old"
-        },
-        {
-          "title": "How Much Could You Save With Pay-As-You-Go Internet From Sparklight?",
-          "why": "too old"
-        },
-        {
-          "title": "Xfinity’s NOW Internet Fills the Gap the ACP Leaves Behind",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "What To Expect When Verizon Takes Over Frontier",
+          "title": "How to Find Free Public Wi-Fi Hotspots",
           "why": "too old"
         },
         {
-          "title": "Is T-Mobile Really Giving Away TVs for the Holidays?",
+          "title": "The 6 Best Apps for Making Internet Calls in 2027",
           "why": "too old"
         },
         {
-          "title": "Get up to $400 from Optimum Internet with Black Friday 2024",
-          "why": "too old; title: ^(get|save|celebrate)\\b"
-        },
-        {
-          "title": "AST SpaceMobile Deploys Direct-to-Smartphone Satellites",
-          "why": "too old"
-        },
-        {
-          "title": "Logos Space to Build Low-Earth Orbit Constellation",
-          "why": "too old"
-        },
-        {
-          "title": "How Much Can You Save On AT&T’s Holiday Deals?",
-          "why": "too old; title: \\bdeals?\\b"
-        },
-        {
-          "title": "Get Three Months of Free Internet With This Holiday Deal From Brightspeed",
-          "why": "too old; title: ^(get|save|celebrate)\\b"
-        },
-        {
-          "title": "T-Mobile Just Achieved the World’s Fastest 5G Upload Speeds",
-          "why": "too old"
-        },
-        {
-          "title": "Verizon Offers Xbox Series S for Black Friday 2024",
-          "why": "too old"
-        },
-        {
-          "title": "Ziply Fiber To Keep Prices Low Even After Foreign Acquisition",
-          "why": "too old"
-        },
-        {
-          "title": "Oral Arguments Presented on the Future of Net Neutrality",
-          "why": "too old"
-        },
-        {
-          "title": "AT&T to Hike Fiber Internet Prices in November",
-          "why": "too old"
-        },
-        {
-          "title": "AT&T is Spending $1B to Speed Up Fiber Construction",
-          "why": "too old"
-        },
-        {
-          "title": "Verizon Releases Free Family Tracking App for Mobile Phones",
-          "why": "too old"
-        },
-        {
-          "title": "Spectrum and NRG Esports expand partnership",
-          "why": "too old"
-        },
-        {
-          "title": "AT&T Fiber Offers Discounted Meta Quest 3S for New Customers",
-          "why": "too old"
-        },
-        {
-          "title": "Kinetic Now Offers 100Mbps Fiber Internet",
-          "why": "too old"
-        },
-        {
-          "title": "Could You Get Internet Service for Your Apartment On Move-In Day?",
-          "why": "too old"
-        },
-        {
-          "title": "Google says businesses can trust Frontier internet",
-          "why": "too old"
-        },
-        {
-          "title": "Industry Groups Sue to Block Click-to-Cancel Rule",
-          "why": "too old"
-        },
-        {
-          "title": "Maine is Giving Away 9,000 Starlink Kits, but Affordability is Still an Issue",
-          "why": "too old"
-        },
-        {
-          "title": "Is Meta’s AI Fast Enough?",
-          "why": "too old"
-        },
-        {
-          "title": "Is fixed wireless internet the wave of the future?",
-          "why": "too old"
-        },
-        {
-          "title": "Will Verizon’s Purchase of Frontier be Good for Customers?",
-          "why": "too old"
-        },
-        {
-          "title": "Cancel Anytime: FTC Announces Click-to-Cancel Rule",
-          "why": "too old"
-        },
-        {
-          "title": "SpaceX caught its rocket booster, but can it make Starlink internet 10 times faster?",
-          "why": "too old"
-        },
-        {
-          "title": "Internet Archive Back Online After Hack",
-          "why": "too old"
-        },
-        {
-          "title": "Is Uncle Sam coming for your internet data cap?",
-          "why": "too old"
-        },
-        {
-          "title": "Best Value Internet Providers 2024: Frontier",
-          "why": "too old; excluded category; title: ^best\\b"
-        },
-        {
-          "title": "Broadband Labels Now on All Internet Plans",
-          "why": "too old"
-        },
-        {
-          "title": "T-Mobile Announces 5G On Demand Internet for Commercial Industries",
-          "why": "too old"
-        },
-        {
-          "title": "T-Mobile Customers in Hurricane Zones Get Early Access to Starlink Satellite Texting",
-          "why": "too old"
-        },
-        {
-          "title": "US Wiretap Systems Allegedly Hit by Chinese Hackers",
-          "why": "too old"
-        },
-        {
-          "title": "Starlink Standard Kit Priced at $349, Down From $599",
-          "why": "too old"
-        },
-        {
-          "title": "Phone and Internet Providers Work To Restore Connectivity After Hurricane Helene",
-          "why": "too old"
-        },
-        {
-          "title": "Starlink Offers Free Service to Victims of Hurricane Helene",
-          "why": "too old"
-        },
-        {
-          "title": "Satellite Internet Connects Communities after Hurricane Helene",
-          "why": "too old"
-        },
-        {
-          "title": "Could DIRECTV–Dish Network Merger Mean Cheaper TV Service?",
+          "title": "5 Reasons Why Your Internet Keeps Disconnecting and How You Can Fix It",
           "why": "too old"
         },
         {
-          "title": "AT&T Mobile Customers Can Get Six Months of Free Fiber Internet",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Will New Low Pricing from Starlink Boost Subscriber Numbers?",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "MSI’s New Mesh System Targets Affordable Wi-Fi 7 Connectivity",
-          "why": "too old"
-        },
-        {
-          "title": "Court Rules TikTok Not Protected by Section 230",
-          "why": "too old"
-        },
-        {
-          "title": "NETGEAR Launches Three New Wi-Fi 7 Routers",
-          "why": "too old"
-        },
-        {
-          "title": "T-Mobile Plans AI Customer Service, Wi-Fi 7 Gear, and More Fiber Internet",
-          "why": "too old"
-        },
-        {
-          "title": "The TikTok Ban Goes to Court",
-          "why": "too old"
-        },
-        {
-          "title": "Viasat Buys Inmarsat and Its Plans for a LEO Constellation",
-          "why": "too old"
-        },
-        {
-          "title": "What is Telesat’s Lightspeed Constellation?",
-          "why": "too old; title: ^what is\\b"
-        },
-        {
-          "title": "Spectrum Reshuffles its Plan Lineup with a New Premier Offering",
-          "why": "too old"
-        },
-        {
-          "title": "Starlink Offers $50, 50GB Plan to All",
-          "why": "too old; title: \\boffers?\\b.*\\$"
-        },
-        {
-          "title": "Court Blocks Net Neutrality Protections",
-          "why": "too old"
-        },
-        {
-          "title": "Xfinity Signs Up More Than 7 Million Mobile Customers",
-          "why": "too old"
-        },
-        {
-          "title": "Verizon to Buy Frontier Communications for $20 Billion",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Verizon May Acquire Fiber Internet Competitor Frontier",
-          "why": "too old"
-        },
-        {
-          "title": "Musk Offers His Starlink Roam 50GB Dish to the General Public",
-          "why": "too old"
-        },
-        {
-          "title": "Frontier Offers 7 Gig Internet",
-          "why": "too old"
-        },
-        {
-          "title": "What Happened to Viasat’s New Satellite?",
-          "why": "too old"
-        },
-        {
-          "title": "Hands-on Testing: Spectrum Internet vs. Tropical Storm Debby",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Gamer’s Dream Job: Get paid $1,200 to play video games all day",
-          "why": "too old"
-        },
-        {
-          "title": "Libraries and Public Schools May Offer More Free Mobile Hotspots",
-          "why": "too old"
-        },
-        {
-          "title": "T-Mobile’s ‘Flashdance’ Super Bowl Commercial Sings of Wins Over Cable",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Usage Report 2024",
-          "why": "too old"
-        },
-        {
-          "title": "Brightspeed brings fiber internet to 1M+ homes in 20 states",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Internet Bills Increase as Congress lets ACP Funding Run Out",
-          "why": "too old"
-        },
-        {
-          "title": "New York Law Mandates $15 Broadband",
-          "why": "too old"
-        },
-        {
-          "title": "FCC Restores Net Neutrality Protections",
-          "why": "too old"
-        },
-        {
-          "title": "Annual Internet Service Provider Review 2024",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Annual Internet Service Provider Review 2024: Methodology",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Annual Internet Service Provider Review 2024: State Awards",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "What the Jupiter-3 Satellite Means for the Satellite Industry",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "The Fastest Internet Providers in 2024",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Why the ACP Ending is Bad for Consumers",
-          "why": "too old"
-        },
-        {
-          "title": "How fast should your internet be? The FCC now says 100Mbps",
-          "why": "too old"
-        },
-        {
-          "title": "Three Fiber-Optic Cables Were Cut in the Red Sea. Will It Slow down Your Internet?",
-          "why": "too old"
-        },
-        {
-          "title": "What Is Brightspeed and Why Did It Take Over My CenturyLink Internet Plan?",
-          "why": "too old; excluded category; title: ^what is\\b"
-        },
-        {
-          "title": "The Fastest and Slowest Metros for Internet in 2024",
+          "title": "5 Fast Fixes for T-Mobile 5G Home Internet",
           "why": "too old"
         },
         {
-          "title": "First AI-Powered DOCSIS 4.0 Gateway with W-Fi 7 Coming to Xfinity",
+          "title": "How to Get Wi-Fi While Camping",
           "why": "too old"
         },
         {
-          "title": "Report: 1 in 6 Americans would use AI to vote",
-          "why": "too old"
+          "title": "Wi-Fi 7 Is the Best Yet, and Here’s Why",
+          "why": "too commercial (19 affiliate links, 26 CTAs)"
         },
         {
-          "title": "State of the Internet in 2023: As Internet Speeds Rise, People Are More Online",
-          "why": "too old"
+          "title": "The 10G Platform is Improving Multi-gig Cable Internet Speeds",
+          "why": "too commercial (13 affiliate links, 0 CTAs)"
         },
         {
-          "title": "AT&T Internet Air Has Arrived Nationwide—Here’s How To Get It",
-          "why": "too old; excluded category"
+          "title": "Why Fiber Internet Is the Best",
+          "why": "too commercial (32 affiliate links, 0 CTAs)"
         },
         {
-          "title": "2 in 3 Americans Say Digital Files Lead To Stress or Anxiety",
-          "why": "too old"
+          "title": "Is Your Home Internet Ready?",
+          "why": "too commercial (44 affiliate links, 3 CTAs)"
         },
         {
-          "title": "80% of Americans Can’t Live without Wi-Fi on Vacation",
-          "why": "too old"
+          "title": "When Will gFiber Be Available in Your City?",
+          "why": "too commercial (9 affiliate links, 11 CTAs)"
         },
         {
-          "title": "Americans Say the Perfect Internet Plan is Fiber, $50 a Month, and 610 Mbps",
-          "why": "too old"
+          "title": "How Much Internet Data Do You Need?",
+          "why": "too commercial (41 affiliate links, 5 CTAs)"
         },
         {
-          "title": "Survey: 80% of Americans Don’t Know How the Internet Works",
-          "why": "too old"
+          "title": "Spectrum’s Commitment to Wi-Fi 7 Takes an ‘Invincible’ Turn",
+          "why": "too commercial (10 affiliate links, 0 CTAs)"
         },
         {
-          "title": "Do You Love Disney+? 98% of Americans Do",
-          "why": "too old"
+          "title": "What is Unlimited Internet Data?",
+          "why": "too commercial (9 affiliate links, 18 CTAs)"
         }
       ],
       "validation": {
         "errs": [],
         "warns": [
           "item 1 thumbnail is WebP",
-          "item 2 thumbnail is WebP",
           "item 3 thumbnail is WebP",
           "item 4 thumbnail is WebP",
-          "item 5 thumbnail is WebP",
           "item 6 thumbnail is WebP",
           "item 7 thumbnail is WebP",
-          "item 8 thumbnail is WebP",
           "item 9 thumbnail is WebP",
-          "item 10 body mentions a CTA phrase in prose (review)",
-          "item 10 thumbnail is WebP",
-          "item 11 thumbnail is WebP",
-          "item 12 thumbnail is WebP",
-          "item 13 thumbnail is WebP"
+          "item 13 thumbnail is WebP",
+          "item 15 thumbnail is WebP",
+          "item 16 thumbnail is WebP",
+          "item 18 thumbnail is WebP",
+          "item 19 thumbnail is WebP",
+          "item 20 thumbnail is WebP",
+          "item 21 thumbnail is WebP",
+          "item 23 thumbnail is WebP",
+          "item 24 thumbnail is WebP",
+          "item 26 thumbnail is WebP",
+          "item 27 thumbnail is WebP",
+          "item 28 body mentions a CTA phrase in prose (review)",
+          "item 28 thumbnail is WebP",
+          "item 31 thumbnail is WebP",
+          "item 33 thumbnail is WebP",
+          "item 35 thumbnail is WebP",
+          "item 36 thumbnail is WebP"
         ],
-        "bytes": 165581,
-        "items": 13
+        "bytes": 435797,
+        "items": 37
       }
     },
     "si": {
@@ -2433,14 +2804,6 @@
           "title": "SpaceX Offers Louisiana Neighbors Discounted Starlink Internet",
           "link": "https://www.satelliteinternet.com/resources/starlink-louisiana-discount/",
           "date": "2026-08-26T21:28:05",
-          "issues": [
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "Hughesnet Enters Bankruptcy: What Customers Need to Know About Their Internet",
-          "link": "https://www.satelliteinternet.com/resources/hughesnet-enters-bankruptcy/",
-          "date": "2026-08-04T22:29:46",
           "issues": [
             "webp-inline-image"
           ]
@@ -3614,6 +3977,10 @@
         {
           "title": "How Much Data Does Netflix Use?",
           "why": "too old"
+        },
+        {
+          "title": "Hughesnet Enters Bankruptcy: What Customers Need to Know About Their Internet",
+          "why": "too commercial (16 affiliate links, 4 CTAs)"
         }
       ],
       "validation": {
@@ -3635,11 +4002,10 @@
           "item 14 thumbnail is WebP",
           "item 15 thumbnail is WebP",
           "item 16 thumbnail is WebP",
-          "item 17 thumbnail is WebP",
-          "item 18 thumbnail is WebP"
+          "item 17 thumbnail is WebP"
         ],
-        "bytes": 108347,
-        "items": 18
+        "bytes": 102633,
+        "items": 17
       }
     }
   }
