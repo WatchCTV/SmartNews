@@ -6,7 +6,7 @@ SmartFormat 2.2 feeds for SmartNews, built from each site's WordPress REST API a
 |---|---|---|
 | CableTV.com (live) | https://watchctv.github.io/SmartNews/feed.xml | **Ingested by SmartNews since Dec 2025.** Built by `fetch-feed.yml` (every 6h). |
 | CableTV.com (refreshed) | https://watchctv.github.io/SmartNews/ctv.xml | Preview. Swap in after review (see below). |
-| HighSpeedInternet.com | https://watchctv.github.io/SmartNews/hsi.xml | New — not yet submitted. |
+| HighSpeedInternet.com | https://watchctv.github.io/SmartNews/hsi.xml | New — not yet submitted. Internet + tech news: data reports, news, AI/security/networking explainers. |
 | SatelliteInternet.com | https://watchctv.github.io/SmartNews/si.xml | New — not yet submitted. |
 
 Build status and every kept/skipped article with the reason: https://watchctv.github.io/SmartNews/ (and `report.json`).
@@ -31,6 +31,8 @@ Logos for HSI and SI are rendered from each site's header SVG to 700×100 transp
 - Pull one article out: add its slug to that site's `blockSlugs`.
 - Force one in: add its slug to `allowSlugs`.
 - Tune the rules: `excludeTitlePatterns` (case-insensitive regex), `includeCategories` / `excludeCategories` (WP category IDs), `maxAgeDays`.
+- Commercial gate: `maxAffiliateLinks` / `maxCtas` drop any post whose raw body is a sales page, even under a news or tech category (counted before cleaning).
+- Recurring trackers: `allowSlugPatterns` lets a slug pattern in regardless of category; `seriesKeepLatest` keeps only the newest entry (HSI uses both for the weekly Starlink satellite count).
 
 Push the change to `main`; the workflow rebuilds immediately.
 

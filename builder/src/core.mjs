@@ -127,6 +127,24 @@ export function cleanBody(doc, opts = {}) {
   return { html, leadCaption, issues };
 }
 
+// How commercial is a raw body? Counted before cleaning so the cleaner can't hide a sales page.
+export function commercialScore(rawHtml) {
+  const aff = (rawHtml.match(/href="[^"]*(\/aff_c\b|[?&](amp;)?offer_id=|go\.(highspeedinternet|satelliteinternet)\.com)/gi) || []).length;
+  const cta = (rawHtml.replace(/<[^>]+>/g, ' ').match(/\b(view plans|check availability|order (now|online)|call now|shop now|get (this )?deal)\b/gi) || []).length;
+  return { aff, cta };
+}
+
+// Among posts matching a series pattern (e.g. a weekly tracker), keep only the newest.
+export function keepLatestOfSeries(posts, patterns = []) {
+  const seen = new Set();
+  return posts.filter(p => {
+    const pat = patterns.find(x => new RegExp(x, 'i').test(p.slug || ''));
+    if (!pat) return true;
+    if (seen.has(pat)) { p._seriesDropped = true; return false; }
+    seen.add(pat); return true;
+  });
+}
+
 // Decide whether a post belongs in the SmartNews feed.
 export function selectPost(post, site, now = Date.now()) {
   const title = post._title || '';
@@ -136,10 +154,11 @@ export function selectPost(post, site, now = Date.now()) {
   const ageDays = (now - Date.parse(post.date_gmt + 'Z')) / 864e5;
   if (site.requireTagId && !(post.tags || []).includes(site.requireTagId)) why.push('missing curation tag');
   if (site.allowSlugs?.includes(post.slug)) return { ok: true, why: ['allowlisted'] };
+  const allowedByPattern = (site.allowSlugPatterns || []).some(p => new RegExp(p, 'i').test(post.slug || ''));
   if (site.blockSlugs?.includes(post.slug)) why.push('blocklisted');
   if (ageDays > (site.maxAgeDays ?? 120)) why.push('too old');
-  if (site.includeCategories?.length && !cats.some(c => site.includeCategories.includes(c))) why.push('not in news/data categories');
-  if (cats.some(c => (site.excludeCategories || []).includes(c))) why.push('excluded category');
+  if (!allowedByPattern && site.includeCategories?.length && !cats.some(c => site.includeCategories.includes(c))) why.push('not in news/data categories');
+  if (!allowedByPattern && cats.some(c => (site.excludeCategories || []).includes(c))) why.push('excluded category');
   for (const p of site.excludeTitlePatterns || []) if (new RegExp(p, 'i').test(title)) { why.push('title: ' + p); break; }
   for (const p of site.excludeLinkPatterns || []) if (new RegExp(p, 'i').test(link)) { why.push('link: ' + p); break; }
   return { ok: why.length === 0, why };

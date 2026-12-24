@@ -15,14 +15,36 @@
       "ttl": 30,
       "maxAgeDays": 30,
       "maxItems": 50,
-      "includeCategories": [3557],
-      "excludeCategories": [29516, 29546, 29583, 25558],
-      "excludeTitlePatterns": [
-        "^how to watch", "^where to watch", "\\bdeals?\\b", "gift cards?", "\\bsave\\b", "\\$\\d+ (in )?savings", "reward card", "\\bpromo\\b", "% off", "^(get|keep) your\\b", "fiber-powered", "\\bholiday season with\\b"
+      "includeCategories": [
+        3557
       ],
-      "excludeLinkPatterns": ["/lp/"],
+      "excludeCategories": [
+        29516,
+        29546,
+        29583,
+        25558
+      ],
+      "excludeTitlePatterns": [
+        "^how to watch",
+        "^where to watch",
+        "\\bdeals?\\b",
+        "gift cards?",
+        "\\bsave\\b",
+        "\\$\\d+ (in )?savings",
+        "reward card",
+        "\\bpromo\\b",
+        "% off",
+        "^(get|keep) your\\b",
+        "fiber-powered",
+        "\\bholiday season with\\b"
+      ],
+      "excludeLinkPatterns": [
+        "/lp/"
+      ],
       "allowSlugs": [],
-      "blockSlugs": []
+      "blockSlugs": [],
+      "maxAffiliateLinks": 10,
+      "maxCtas": 4
     },
     {
       "key": "hsi",
@@ -30,21 +52,85 @@
       "base": "https://www.highspeedinternet.com",
       "title": "HighSpeedInternet.com",
       "link": "https://www.highspeedinternet.com/resources",
-      "description": "Internet data and news",
+      "description": "Internet and tech news",
       "copyright": "© Clearlink. All rights reserved.",
       "defaultAuthor": "HighSpeedInternet.com Staff",
-      "logoFromHomepage": { "selector": "header svg, svg", "minAspect": 3 },
+      "logoFromHomepage": {
+        "selector": "header svg, svg",
+        "minAspect": 3
+      },
       "ttl": 60,
       "maxAgeDays": 180,
       "maxItems": 50,
-      "includeCategories": [20783, 20803, 20647],
-      "excludeCategories": [20767, 21068, 20925, 20853, 7631, 20655, 20799, 20801, 20742, 20744, 7633],
-      "excludeTitlePatterns": [
-        "^(get|save|celebrate)\\b", "\\$\\d+(\\.\\d+)?\\s*(/mo|per month)", "\\bdeals?\\b", "^is .* down\\??$", "^what is\\b", "^best\\b", "^how good is\\b", "\\boffers?\\b.*\\$"
+      "includeCategories": [
+        20647,
+        20783,
+        20803,
+        6675,
+        20690,
+        20808,
+        20684,
+        19913
       ],
-      "excludeLinkPatterns": ["/es/", "/recursos/"],
-      "allowSlugs": [],
-      "blockSlugs": []
+      "excludeCategories": [
+        20767,
+        21068,
+        20925,
+        20853,
+        7631,
+        20655,
+        20799,
+        20801,
+        20742,
+        20744,
+        7633,
+        20984,
+        20978,
+        20961,
+        20686,
+        20112,
+        20651,
+        7669,
+        7632,
+        20609,
+        20162,
+        20206
+      ],
+      "excludeTitlePatterns": [
+        "^(get|save|celebrate)\\b",
+        "\\$\\d+(\\.\\d+)?\\s*(/mo|per month)",
+        "\\bdeals?\\b",
+        "^is .* down\\??$",
+        "^what is (the )?(xfinity|spectrum|verizon|at&t|t-mobile|cox|starlink|frontier|optimum)\\b",
+        "^best\\b",
+        "^our favorite",
+        "^how good is\\b",
+        "\\boffers?\\b.*\\$",
+        "\\bvs\\.?\\s",
+        "\\breview\\b",
+        "internet speed (do you need|for)\\b",
+        "speed (do you need|you need)\\b",
+        "^get the (right|best) internet speed",
+        "^how to get low-income",
+        "^how to (set up|cancel|video call)\\b",
+        "^moving off campus"
+      ],
+      "excludeLinkPatterns": [
+        "/es/",
+        "/recursos/"
+      ],
+      "allowSlugs": [
+        "when-will-project-kuiper-be-available"
+      ],
+      "blockSlugs": [],
+      "allowSlugPatterns": [
+        "^how-many-starlink-satellites-are-in-orbit-"
+      ],
+      "seriesKeepLatest": [
+        "^how-many-starlink-satellites-are-in-orbit-"
+      ],
+      "maxAffiliateLinks": 8,
+      "maxCtas": 3
     },
     {
       "key": "si",
@@ -60,13 +146,35 @@
       "maxAgeDays": 180,
       "maxItems": 50,
       "includeCategories": [],
-      "excludeCategories": [9713],
-      "excludeTitlePatterns": [
-        "^how to\\b", "^best\\b", "^can (you|i)\\b", "\\bvs\\.?\\s", "^cheapest\\b", "^what to consider\\b", "^is .* worth\\b", "speed test$", "\\breview$", "\\bguide\\b", "% off", "\\bpromos?\\b", "\\brefer", "^earn\\b"
+      "excludeCategories": [
+        9713
       ],
-      "excludeLinkPatterns": ["/providers/", "/lp/"],
+      "excludeTitlePatterns": [
+        "^how to\\b",
+        "^best\\b",
+        "^can (you|i)\\b",
+        "\\bvs\\.?\\s",
+        "^cheapest\\b",
+        "^what to consider\\b",
+        "^is .* worth\\b",
+        "speed test$",
+        "\\breview$",
+        "\\bguide\\b",
+        "% off",
+        "\\bpromos?\\b",
+        "\\brefer",
+        "^earn\\b"
+      ],
+      "excludeLinkPatterns": [
+        "/providers/",
+        "/lp/"
+      ],
       "allowSlugs": [],
-      "blockSlugs": ["viasat-support-doesnt-stop-after-installation"]
+      "blockSlugs": [
+        "viasat-support-doesnt-stop-after-installation"
+      ],
+      "maxAffiliateLinks": 10,
+      "maxCtas": 4
     }
   ]
 }

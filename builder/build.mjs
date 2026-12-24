@@ -6,7 +6,7 @@ import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { parseHTML, DOMParser as LDOMParser } from 'linkedom';
 import { DOMParser as XMLParser } from '@xmldom/xmldom';
 import { Resvg } from '@resvg/resvg-js';
-import { stripShortcodes, cleanBody, selectPost, buildItem, buildFeed, validateFeed, rfc822, decode } from './src/core.mjs';
+import { stripShortcodes, cleanBody, selectPost, buildItem, buildFeed, validateFeed, rfc822, decode, commercialScore, keepLatestOfSeries } from './src/core.mjs';
 
 const cfg = JSON.parse(await readFile(new URL('./config.json', import.meta.url)));
 const only = process.argv.slice(2);
@@ -67,12 +67,14 @@ for (let site of cfg.sites) {
       list.push(...batch); if (batch.length < 100) break;
     }
 
-    // 2) Select.
-    const picked = [], skipped = [];
-    for (const p of list) {
+    // 2) Select. Over-select (x2) because the commercial gate below can still drop posts.
+    list.sort((a, b) => b.date_gmt.localeCompare(a.date_gmt));
+    const series = keepLatestOfSeries(list, site.seriesKeepLatest);
+    const picked = [], skipped = list.filter(p => p._seriesDropped).map(p => ({ title: decode(d0, p.title.rendered).trim(), why: 'older entry in a weekly series' }));
+    for (const p of series) {
       p._title = decode(d0, p.title.rendered).trim();
       const s = selectPost(p, site);
-      if (s.ok && picked.length < (site.maxItems || 50)) picked.push(p.id);
+      if (s.ok && picked.length < (site.maxItems || 50) * 2) picked.push(p.id);
       else if (!s.ok) skipped.push({ title: p._title, why: s.why.join('; ') });
     }
 
@@ -89,6 +91,9 @@ for (let site of cfg.sites) {
     const kept = [];
     for (const p of full) {
       p._title = decode(d0, p.title.rendered).trim();
+      const cs = commercialScore(p.content.rendered);
+      if (cs.aff > (site.maxAffiliateLinks ?? Infinity) || cs.cta > (site.maxCtas ?? Infinity)) { skipped.push({ title: p._title, why: `too commercial (${cs.aff} affiliate links, ${cs.cta} CTAs)` }); continue; }
+      if (kept.length >= (site.maxItems || 50)) break;
       p._excerpt = decode(d0, p.excerpt?.rendered?.replace(/<[^>]+>/g, '') || '').replace(/\s*\[…\]|\s*\[&hellip;\]/g, '…').trim();
       p._catNames = (p.categories || []).map(c => cats[c]).filter(Boolean);
       const { document } = parseHTML(`<html><body>${stripShortcodes(p.content.rendered)}</body></html>`);
