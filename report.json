@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-24T02:02:16.572Z",
+  "built": "2026-12-24T02:03:45.743Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -2326,7 +2326,7 @@
           "item 12 thumbnail is WebP",
           "item 13 thumbnail is WebP"
         ],
-        "bytes": 167139,
+        "bytes": 165581,
         "items": 13
       }
     },
@@ -3638,7 +3638,7 @@
           "item 17 thumbnail is WebP",
           "item 18 thumbnail is WebP"
         ],
-        "bytes": 108348,
+        "bytes": 108347,
         "items": 18
       }
     }
