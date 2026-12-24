@@ -52,6 +52,14 @@ export function cleanBody(doc, opts = {}) {
   // 2) Drop chrome, scripts, forms, lead-gen widgets.
   root.querySelectorAll(DROP).forEach(e => e.remove());
   root.querySelectorAll('h1').forEach(e => e.remove()); // title is already <title>
+  // In-page jump menus ("On this page:") are dead text once anchor links are stripped.
+  root.querySelectorAll('p,div,strong,b,h2,h3,h4').forEach(e => {
+    if (!e.isConnected || !/^on this page:?$/i.test(e.textContent.trim())) return;
+    let host = e; while (host.parentNode && host.parentNode !== root && host.parentNode.textContent.trim() === e.textContent.trim()) host = host.parentNode;
+    const next = host.nextElementSibling;
+    if (next && /^(ul|ol|p)$/i.test(next.tagName) && next.textContent.length < 400) next.remove();
+    host.remove();
+  });
 
   // 3) Affiliate / CTA links: unwrap affiliate links to plain text; remove pure-CTA links.
   root.querySelectorAll('a').forEach(a => {
@@ -114,7 +122,7 @@ export function cleanBody(doc, opts = {}) {
   const empty = () => root.querySelectorAll('p,h2,h3,h4,li,figure,blockquote,strong,em,b,i').forEach(e => { if (!e.textContent.trim() && !e.querySelector('img')) e.remove(); });
   empty(); empty();
 
-  let html = root.innerHTML.replace(/\s*\n\s*/g, '\n').replace(/[ \t]{2,}/g, ' ').trim();
+  let html = root.innerHTML.replace(/\s*\n\s*/g, '\n').replace(/[ \t]{2,}/g, ' ').replace(/ +([,.;:!?])/g, '$1').trim();
   if (/\[\/?vc_|\[\w+ [^\]]*[”"]\]/.test(html)) issues.push('shortcode-leak');
   return { html, leadCaption, issues };
 }
