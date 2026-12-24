@@ -1,0 +1,3646 @@
+{
+  "built": "2026-12-24T02:02:16.572Z",
+  "sites": {
+    "ctv": {
+      "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
+      "items": [
+        {
+          "title": "MyFree DIRECTV Adds More Free Channels In Time for the Holidays",
+          "link": "https://www.cabletv.com/news/myfree-directv-new-channels",
+          "date": "2026-12-23T20:49:55",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "It Pains Me to Say It, But The Live-Action Zelda Movie Looks Good, Actually",
+          "link": "https://www.cabletv.com/news/the-legend-of-zelda-movie-direct-recap",
+          "date": "2026-12-22T18:01:28",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "January 2027 Brings a Host of New Anime Titles for the Winter Simulcast Season: Our Picks",
+          "link": "https://www.cabletv.com/news/anime-to-watch-winter-2027",
+          "date": "2026-12-22T01:20:55",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Cyberattack Disrupts Bill Pay — What Internet and TV Customers Need to Know",
+          "link": "https://www.cabletv.com/news/csg-cyberattack-bill-pay",
+          "date": "2026-12-21T19:23:11",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "FCC Eases Local TV Ownership Rules — What It Means for TV Fans",
+          "link": "https://www.cabletv.com/news/fcc-local-tv-ownership-rules",
+          "date": "2026-12-18T18:04:18",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "This NWSL Team Will Broadcast Nearly 10 Games for Free Over the Air in 2027",
+          "link": "https://www.cabletv.com/news/gotham-fc-signs-deal-with-fox-5-ny",
+          "date": "2026-12-18T15:53:51",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "YouTube TV Adds More Movies to Select Plans",
+          "link": "https://www.cabletv.com/news/youtube-tv-sony-movies",
+          "date": "2026-12-17T21:49:15",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Optimum Officially Files For Chapter 11 Bankruptcy: What It Means For Customers and Your Service",
+          "link": "https://www.cabletv.com/news/optimum-files-bankruptcy",
+          "date": "2026-12-17T13:25:13",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Skydance Brings Paramount Pictures Titles to Movies Anywhere, Opening Up Easier Movie Ownership",
+          "link": "https://www.cabletv.com/news/paramount-movies-on-movies-anywhere",
+          "date": "2026-12-16T21:32:50",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Skydance Pulls ‘Star Trek’ Plans From Paramount+, Brings The Sci-Fi Titan Over to HBO Max",
+          "link": "https://www.cabletv.com/news/star-trek-on-hbo-max",
+          "date": "2026-12-15T23:53:22",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Another Regional Sports Network Could Bite the Dust – And It’s A Huge One",
+          "link": "https://www.cabletv.com/news/spectrum-sportsnet-to-shut-down",
+          "date": "2026-12-15T21:52:38",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Is ‘Crystal Lake’ Returning for Season 2 After Big Streaming Numbers?",
+          "link": "https://www.cabletv.com/news/crystal-lake-season-2",
+          "date": "2026-12-15T19:59:58",
+          "issues": []
+        },
+        {
+          "title": "TV Viewing Is Changing, and Fans Have a Lot to Say About It",
+          "link": "https://www.cabletv.com/news/tv-viewing-experience-survey",
+          "date": "2026-12-15T00:43:56",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Will Netflix Winning Rights to the Men’s World Cup Cost TV Fans More?",
+          "link": "https://www.cabletv.com/news/netflix-world-cup-rights",
+          "date": "2026-12-14T20:03:51",
+          "issues": []
+        },
+        {
+          "title": "Starlink Cuts Rates in Half Through Christmas — Just Watch Out for Surge Pricing After 6 Months",
+          "link": "https://www.cabletv.com/news/starlink-holiday-deal-2026",
+          "date": "2026-12-11T21:54:27",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "WISH-TV and MyINDY-TV 23 Return to DIRECTV After Nearly 7 Years",
+          "link": "https://www.cabletv.com/news/wish-tv-back-on-directv",
+          "date": "2026-12-11T21:17:30",
+          "issues": []
+        },
+        {
+          "title": "Nickelodeon’s “Garfield” Reboot Is A Colorful Trip for New and Old Fans: Our Review",
+          "link": "https://www.cabletv.com/news/garfield-2026-review",
+          "date": "2026-12-11T14:00:56",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Comcast Stops Selling Xfinity NOW Prepaid Internet and TV to New Customers",
+          "link": "https://www.cabletv.com/news/comcast-xfinity-now-prepaid",
+          "date": "2026-12-11T00:47:51",
+          "issues": []
+        },
+        {
+          "title": "MyFree DIRECTV Adds Premium Streaming Add-Ons, no TV Package Needed",
+          "link": "https://www.cabletv.com/news/myfree-directv-add-ons",
+          "date": "2026-12-10T01:36:42",
+          "issues": []
+        },
+        {
+          "title": "Will MLB.TV Subscribers Be Charged for 2027 During the Lockout?",
+          "link": "https://www.cabletv.com/news/mlb-tv-billing-delay-mlb-lockout",
+          "date": "2026-12-09T18:06:51",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Verizon Acquires Fiber ISP Fidium: What You Need To Know",
+          "link": "https://www.cabletv.com/news/verizon-fidium-merger-announced",
+          "date": "2026-12-09T16:47:23",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "The MLB Lockout Is Here. How Many Games Could Fans Miss on TV?",
+          "link": "https://www.cabletv.com/news/mlb-lockout-games-missed",
+          "date": "2026-12-04T16:52:22",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "What the Hulu–Disney+ App Merger Means for TV Fans so Far",
+          "link": "https://www.cabletv.com/news/disney-plus-hulu-app-merger",
+          "date": "2026-12-03T22:26:57",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "The Disney+/Hulu “Merger” is Here, But It’s Not What Subscribers Expected.",
+          "link": "https://www.cabletv.com/news/disney-plus-live-tv-rollout",
+          "date": "2026-12-02T22:06:39",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Xfinity Announces Bill Increases for TV, Phone Customers",
+          "link": "https://www.cabletv.com/news/xfinity-price-increase-december-2026",
+          "date": "2026-12-01T23:50:23",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "EuroLeague Basketball Finds US Broadcast Replacement After FanDuel TV Phaseout",
+          "link": "https://www.cabletv.com/news/euroleague-broadcast-rights-yahoo-sports",
+          "date": "2026-12-01T19:05:56",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Are Media Mergers Good for TV Fans? The Hidden Truth Behind Modern Streaming.",
+          "link": "https://www.cabletv.com/news/streaming-mergers-report",
+          "date": "2026-11-25T19:13:32",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How One California Bar Is Preparing For The First-Ever NFL Thanksgiving Eve Game",
+          "link": "https://www.cabletv.com/news/nfl-thanksgiving-eve-game-bars-restaurants",
+          "date": "2026-11-24T22:43:53",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "title": "Need a Last-Minute Christmas Gift? Here Are 14 Streaming Gift Cards You Can Send Instantly",
+          "why": "title: gift cards?"
+        },
+        {
+          "title": "AT&T Data Breach Settlement: $90 Million FCC Deal Over 2024 Hack",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Give Yourself the Gift of a Lower Internet Bill: Brightspeed Just Paired $120 in Savings With a $250 Reward Card",
+          "why": "title: \\$\\d+ (in )?savings"
+        },
+        {
+          "title": "Hallmark Movies Now Streaming on Disney+ and Hulu in New Deal",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Xfinity’s Last-Minute Holiday Internet Deal Includes Up to $200 Cash Back — But It Ends Dec. 21",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Keep Your Family Connected This Holiday Season With Xfinity Fiber-Powered Internet and Xfinity Mobile",
+          "why": "title: ^(get|keep) your\\b"
+        },
+        {
+          "title": "Last Chance: Score Up to a $200 Amazon Gift Card With Select Verizon Internet Plans",
+          "why": "title: gift cards?"
+        },
+        {
+          "title": "Get Your Home Ready For The Holidays With Fiber-Powered Internet",
+          "why": "title: ^(get|keep) your\\b"
+        },
+        {
+          "title": "Missed Black Friday? Optimum Just Extended Its Biggest Holiday Deals Into Cyber Week (Including $600 Gift Cards)",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Best Black Friday Streaming Deals for 2026: Save on Disney+, HBO Max, Paramount+, and More",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Save $1,000+ On TVs, Internet, And More With These Black Friday 2026 Deals",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Peacock’s $2.99 Black Friday Deal Sounds Great — Until You See What’s Missing",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Despite 2026 Price Hikes, Disney+ and Hulu Just Dropped a $5 Black Friday Deal",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Look Out, the Best Black Friday Streaming Deal of the Year Just Dropped",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "This Year’s Macy’s Thanksgiving Day Parade Will Look a Lot Different for Broadway Fans",
+          "why": "too old"
+        },
+        {
+          "title": "Black Friday 2026 Deals: Save $300+ On This Slim Designer 4K Art TV",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Major League Volleyball Lands ESPN, NBC Sports in Landmark Media Deal",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Fubo is Becoming More Similar to Hulu + Live TV as Disney Consolidates Its Streaming Services",
+          "why": "too old"
+        },
+        {
+          "title": "Amazon’s Kicked Off Black Friday With Up to 80% Off Streaming Services — Plus One Better Deal Elsewhere",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "DIRECTV’s Early Black Friday Deal Slashes Live TV to $50 (Plus Two Free Streaming Perks)",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "T-Mobile Is Giving Away Free iPhone 18 Pros for Black Friday — Even If You Don’t Have a Phone to Trade In",
+          "why": "too old"
+        },
+        {
+          "title": "Black Friday 2026 Deals: Save More Than $1,500 On This Huge TCL TV",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "The James Gunn Era is Over, Says Newly Merged Skydance: What Does This Mean for DC Fans?",
+          "why": "too old"
+        },
+        {
+          "title": "Veterans Day Is Tomorrow: How Military Families Can Score Big Bill Credits and 50% Off Streaming Today",
+          "why": "too old; excluded category; title: % off"
+        },
+        {
+          "title": "Black Friday 2026 Deals: Save $50 on Apple AirPods Pro 3",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Want a Free TV for the Holidays? Verizon’s Early Black Friday Deal Has You Covered.",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "You Can Watch About 475 NBA G League Games for Free This Season — Here’s How",
+          "why": "too old"
+        },
+        {
+          "title": "Where To Watch ‘Yellowjackets’: Is Season 4 on Streaming?",
+          "why": "too old; excluded category; title: ^where to watch"
+        },
+        {
+          "title": "“If You Think It Was Made Up, It Probably Was.” “MP3” Cast Interview Reveals a Behind-the-Scenes Look at Dropout’s Musical Comedy",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile’s New Plan Solves the Worst Part of Home Internet",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Optimum Prepares to File for Bankruptcy — What It Means for Customers",
+          "why": "too old"
+        },
+        {
+          "title": "Has ‘Avatar: Seven Havens’ Been Renewed for Season 2? All the Details We Know Right Now.",
+          "why": "too old"
+        },
+        {
+          "title": "The 8 Spiciest Episodes of ‘House of the Dragon’: From the Cursed Wedding to That Impromptu Kiss",
+          "why": "too old"
+        },
+        {
+          "title": "Apple’s $2,000 iPhone Duo Is Out: Here Are the Deals That Cut the Price in Half",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Tired of TV Ad Tracking? Why People Are Using AI To Dumb Down Smart TVs",
+          "why": "too old"
+        },
+        {
+          "title": "Don’t Wait for Late November — Xfinity Just Quietly Dropped Its Best Deal of the Year",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "How To Watch the 2026 Midterm Elections",
+          "why": "too old; title: ^how to watch"
+        },
+        {
+          "title": "9 Channels Will Air Super Bowl LXI, and Star Wars Is Involved",
+          "why": "too old"
+        },
+        {
+          "title": "Fubo Adds Seven NBA Regional Sports Networks In These Markets",
+          "why": "too old"
+        },
+        {
+          "title": "“Glee” is Coming Back With a Reboot at Disney+/Hulu, Lea Michele Returning",
+          "why": "too old"
+        },
+        {
+          "title": "Amazon Prime Video and DIRECTV Offer the Best Cheap NBA Deals This Season",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Where NBA and NHL Teams Went After FanDuel Sports Network Closed",
+          "why": "too old"
+        },
+        {
+          "title": "DIRECTV Takes a Page From YouTube TV With This Expanded Sports Feature",
+          "why": "too old"
+        },
+        {
+          "title": "Where To Watch Every Dexter Series Ahead of “Dexter: Resurrection” Season 2 on Streaming and Cable",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "How a Home Internet Connection Actually Reaches Your House",
+          "why": "too old"
+        },
+        {
+          "title": "Toys, Monsters, Feelings: All 31 Pixar Movies, Ranked",
+          "why": "too old"
+        },
+        {
+          "title": "Where To Watch ‘Crystal Lake’: The Writer Who Created Jason’s Mom Is Back",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "‘Bridgerton’ Prequel in the Works at Netflix: The Untitled Lady Violet Project",
+          "why": "too old"
+        },
+        {
+          "title": "Where To Watch ‘I Saw the TV Glow’: The Cult Horror Film Emma Stone Helped Produce",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "Will There Be a Season 5 of ‘Ted Lasso’? Execs and Fans Weigh In.",
+          "why": "too old"
+        },
+        {
+          "title": "Last-Minute Prime Day Streaming Deals — How to Lock In Discounts Before Time Runs Out",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Paramount and Warner Bros. Officially Merge: What’s Next for Skydance",
+          "why": "too old"
+        },
+        {
+          "title": "Top Sports Streaming Services for NFL, NBA, MLB, and Soccer Fans",
+          "why": "too old"
+        },
+        {
+          "title": "The Combined HBO Max/Paramount+ Streaming Service May Be Too Expensive For Consumers",
+          "why": "too old"
+        },
+        {
+          "title": "Where To Watch ‘Evil Dead Burn’: The Deadite Outbreak That Skips the Necronomicon",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "Disney’s Monstober Schedule 2026: Is the Spooky Tradition Back for Another Year?",
+          "why": "too old"
+        },
+        {
+          "title": "Fubo Adds New NHL Regional Sports Networks in These Four Markets",
+          "why": "too old"
+        },
+        {
+          "title": "Best Home Internet Services Across the US in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "5 Tips to Up Your Internet Game and Ditch Buffering Ahead of Football Season",
+          "why": "too old"
+        },
+        {
+          "title": "Every Netflix, HBO Max, and Hulu Price Increase: The History of Streaming Service Prices",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum-Cox Merger: TV Channels, Price Hikes, And Other Questions Answered",
+          "why": "too old"
+        },
+        {
+          "title": "Why Your WiFi Router Matters More Than Your Plan Tier",
+          "why": "too old"
+        },
+        {
+          "title": "A New Era of NHL Broadcasting in Canada Is Around the Corner, And Fans Hate It",
+          "why": "too old"
+        },
+        {
+          "title": "How Real Customers Rated gFiber in Our 2026 Customer Satisfaction Survey",
+          "why": "too old"
+        },
+        {
+          "title": "2 in 5 Sports Fans Skipped Subscriptions in Favor of These Hacks",
+          "why": "too old"
+        },
+        {
+          "title": "Don’t Overpay for Hockey: Stream the NHL Season with DIRECTV’s MySports Deal",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "California Attorney General Reaches Settlement With Paramount Skydance",
+          "why": "too old"
+        },
+        {
+          "title": "How to Get Cheap Internet (Including Free & Low-Income Options)",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "‘Saturday Night Live’ Season 52, Revealed: New Cast Members, Hosts, Premiere Date, and More",
+          "why": "too old"
+        },
+        {
+          "title": "Snag $300 in Amazon Credit Before This Verizon Offer Vanishes — Just 12 Days Left",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "‘Oh, Mary!’ Becomes the Latest Broadway Show to Hit Streaming",
+          "why": "too old"
+        },
+        {
+          "title": "Fan Poll: The 16 Greatest Family Films, Ranked",
+          "why": "too old"
+        },
+        {
+          "title": "44% of Sports Fans Follow a Second Game on Their Phones. Here Are the Best Multiview Options.",
+          "why": "too old"
+        },
+        {
+          "title": "Short Cuts: The 18 Best Movies Under 90 Minutes",
+          "why": "too old"
+        },
+        {
+          "title": "Nearly Half of Sports Fans Have a Subscription Problem",
+          "why": "too old"
+        },
+        {
+          "title": "Stream NFL Games for Less: Score the Best Peacock Deal Ahead of Kickoff",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Better Late Than Never: YouTube TV Fully Integrates ESPN Unlimited Into Its Platform",
+          "why": "too old"
+        },
+        {
+          "title": "YouTube TV and DIRECTV Subscribers, Here’s How to Claim Your Settlement Money",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum-Cox Merger Update: Will Your Bill And Service Change?",
+          "why": "too old"
+        },
+        {
+          "title": "You Can Score NFL Sunday Ticket for Just $30 on YouTube TV Right Now — Here’s How",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Apple TV, Once An Affordable Option, Just Got Another Price Increase",
+          "why": "too old"
+        },
+        {
+          "title": "Hulu’s Best Comedy Is Coming Back This Winter, So Now’s The Time to Resubscribe",
+          "why": "too old"
+        },
+        {
+          "title": "Live Sports Playbook: What US Fans Pay to Watch in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Disney+ Adds Free Live College Football — Here’s How to Watch for Less",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "RedZone During US Open a ‘Major Step Forward’ for Tennis Fans, McEnroe Says",
+          "why": "too old"
+        },
+        {
+          "title": "ESPN Unlimited Will Get Its First Price Increase, Alongside ESPN Select and Disney Bundle",
+          "why": "too old"
+        },
+        {
+          "title": "Li’l Death: Where to Watch ‘Teenage Sex and Death at Camp Miasma’",
+          "why": "too old"
+        },
+        {
+          "title": "It’s Time for Peacock’s Annual Price Increase. Here’s What You Need to Know.",
+          "why": "too old"
+        },
+        {
+          "title": "Back-to-School Wireless Savings: T-Mobile Drops $30 Student Rates",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "New ‘Bluey,’ ‘Frozen’ Three-quel, and Live-Action Rapunzel: Everything You Missed at D23",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum-Cox Merger Finalized: What Happens Next to Your Cable Plan",
+          "why": "too old"
+        },
+        {
+          "title": "The Best Student Discounts for Streaming: Pay Less With These Deals for College Students",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "The 2026-2027 NBA Schedule Is Out: Which Teams Have the Most and Fewest National TV Games?",
+          "why": "too old"
+        },
+        {
+          "title": "Score a Free Season of NFL Sunday Ticket with Verizon’s Big Fall Deal",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "New ‘Dimension 20’ Main Cast Season Revealed: Toylight",
+          "why": "too old"
+        },
+        {
+          "title": "The Jonas Brothers Return to Disney With New Video Podcast Ahead of ‘Camp Rock 3’",
+          "why": "too old"
+        },
+        {
+          "title": "Disney+ Will Simulcast More College Football as Disney Bets on Sports to Drive Bundle Upgrades",
+          "why": "too old"
+        },
+        {
+          "title": "Broadcast Monopolies Just Became More Powerful, Thanks to Controversial FCC Vote",
+          "why": "too old"
+        },
+        {
+          "title": "Switch to AT&T and Score a Free iPhone 17 Pro, Plus Up to $1,000 in Savings",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Netflix Theft Leads to $105 Million Lawsuit Over Missing Nicolas Cage Movie Screener",
+          "why": "too old"
+        },
+        {
+          "title": "Paramount Delays Merger With Warner Bros. — Here’s Why",
+          "why": "too old"
+        },
+        {
+          "title": "Your YouTube Premium Subscription Just Got a Lot More Valuable, Thanks to Peacock",
+          "why": "too old"
+        },
+        {
+          "title": "US Judge Pauses Paramount-Warner Bros. Merger — For Now",
+          "why": "too old"
+        },
+        {
+          "title": "Back-to-School Savings: Xfinity Unveils Exclusive Student Deals with $200 Gift Cards and Free Peacock",
+          "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Sophie Thatcher’s 8 Best Performances: ‘Yellowjackets,’ Star Wars, and More",
+          "why": "too old"
+        },
+        {
+          "title": "We Need a Bigger Boat! Where To Watch Shark Week 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Fubo is Raising Prices By $15—Here’s How It Justifies the Increase",
+          "why": "too old"
+        },
+        {
+          "title": "Bundesliga Moves to USA Network and Fandango in New U.S. Rights Deal",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Catty, Cringey, Lusty! 8 New Reality Series Streaming in July",
+          "why": "too old"
+        },
+        {
+          "title": "DIRECTV Slashes Sports Prices Just in Time for the World Cup Final",
+          "why": "too old"
+        },
+        {
+          "title": "California Leads 12-State Effort to Block Paramount/Warner Bros. Deal",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "World Cup Viewership Hits Record Highs: Will Casual Soccer Viewing Continue?",
+          "why": "too old"
+        },
+        {
+          "title": "If You’re a PAW Patrol Fan, There’s Only One Streaming Service You NEED to Have",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "How Much Does a Movie Ticket Cost in 2026? State-by-State Prices and Date Night Totals.",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "No Refunds: Playstation Takes Movies Away From Customers Who Purchased VOD",
+          "why": "too old"
+        },
+        {
+          "title": "New Streaming This Week (July 6, 2026): ‘Ghost in the Shell,’ ‘The Westies,’ and ‘Backrooms’ Top the List",
+          "why": "too old"
+        },
+        {
+          "title": "Apple TV is Giving Out Free 4K Upgrades to Its Customers",
+          "why": "too old"
+        },
+        {
+          "title": "‘Apothecary Diaries’ Movie, ‘Delicious in Dungeon’ Season 2, and More From Anime Expo 2026",
+          "why": "too old"
+        },
+        {
+          "title": "24 Best Fourth of July Movies (and Where To Stream Them in 2026)",
+          "why": "too old"
+        },
+        {
+          "title": "America 250 Deals for July 4th: Discounted iPhones, $250 off TV, and More",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Visión de Campo: Peacock Unveils New Feature for Select World Cup Knockout Matches",
+          "why": "too old"
+        },
+        {
+          "title": "Sick of Loud Ads on Streaming Services? New Law Goes Into Effect July 1.",
+          "why": "too old"
+        },
+        {
+          "title": "Comcast Says Goodbye to NBCUniversal—Is It Thinking of Selling?",
+          "why": "too old"
+        },
+        {
+          "title": "17 Best Returning Shows of 2026: Your Ultimate Premiere Guide",
+          "why": "too old"
+        },
+        {
+          "title": "Jalen Brunson, Messi, Shohei Ohtani Highlight 2026 ESPYs Nominations",
+          "why": "too old"
+        },
+        {
+          "title": "Premier League Fixtures Released: 2026-2027 Opening Weekend Schedule and Broadcast Changes",
+          "why": "too old"
+        },
+        {
+          "title": "Sharing Your Netflix Account Just Got Easier (But Not Any Cheaper)",
+          "why": "too old"
+        },
+        {
+          "title": "DIRECTV Adds AMC+, Shudder, Fanatiz to Genre Packs",
+          "why": "too old"
+        },
+        {
+          "title": "‘The Amazing Digital Circus’ Is Over. Here’s What to Watch Next.",
+          "why": "too old"
+        },
+        {
+          "title": "Streaming This Week: Some Sweetness, Some Spice, and Some Secrets",
+          "why": "too old"
+        },
+        {
+          "title": "Caitlin Clark, Trinity Rodman, and More to Highlight New ESPN Sunday Showcase",
+          "why": "too old"
+        },
+        {
+          "title": "Fox Corporation is Expanding Past Sports and News, Buying Roku For $22 Billion",
+          "why": "too old"
+        },
+        {
+          "title": "From Messi’s Farewell to Haaland’s Debut: 7 Players To Watch at the 2026 FIFA World Cup",
+          "why": "too old"
+        },
+        {
+          "title": "The 10 Best TV and Movie Dads of All Time, Ranked",
+          "why": "too old"
+        },
+        {
+          "title": "2026 World Cup Deals Broken Down: Which Ones Are Worth Your Money?",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "More Soccer Fans Choose DIRECTV Than Any Other Streamer",
+          "why": "too old"
+        },
+        {
+          "title": "DIRECTV Expands Telemundo Reach to 98% of Hispanic TV Homes Ahead of World Cup",
+          "why": "too old"
+        },
+        {
+          "title": "No ‘Doctor Who’ Christmas Special This Year, As Russell T. Davies Exits Production",
+          "why": "too old"
+        },
+        {
+          "title": "Fubo and NBCU Resolved Their Dispute. Here Are the Details of the New Deal",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Is ‘Game of Thrones’ Good? The Haters Get Our Pound of Flesh and Then Some.",
+          "why": "too old"
+        },
+        {
+          "title": "BET+ is Shutting Down This Month: Everything Subscribers Need To Know",
+          "why": "too old"
+        },
+        {
+          "title": "The 10 Best Scary Movie Quotes, Ranked, Ahead of ‘Scary Movie 6’",
+          "why": "too old"
+        },
+        {
+          "title": "Remembering Anthony Stewart Head: Three of His Best Roles",
+          "why": "too old"
+        },
+        {
+          "title": "The Cost of the World Cup: What Americans Will Spend To Watch the 2026 Tournament",
+          "why": "too old"
+        },
+        {
+          "title": "Say Goodbye To Microtransactions: Find Out Which Kodansha and K-Manga Titles Are Coming to Crunchyroll",
+          "why": "too old"
+        },
+        {
+          "title": "The Secret’s Out: Disney Is Planning to Kill Hulu, And It Doesn’t Want You To Know.",
+          "why": "too old"
+        },
+        {
+          "title": "Millions of NBA, NHL, and Golf Fans Won’t Be Able To Watch High-Stakes Matchups Due to Carriage Dispute",
+          "why": "too old"
+        },
+        {
+          "title": "Can’t Wait for Crunchyroll’s Summer Anime Season? Head to Your Local Theater for a Sneak Peek",
+          "why": "too old"
+        },
+        {
+          "title": "Classic Barbie Movies Are Back: Here’s How You Can Stream ’12 Dancing Princesses’ and More",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum Streaming: Watch It All Without Breaking Your Budget",
+          "why": "too old"
+        },
+        {
+          "title": "Watch It Before It’s Gone: One of the Best Netflix Originals Is Leaving the Platform Forever",
+          "why": "too old"
+        },
+        {
+          "title": "10 Shows Like ‘Game of Thrones’ That Might Surprise You",
+          "why": "too old"
+        },
+        {
+          "title": "If You Were a Tumblr Kid, Your Favorite ‘Doctor Who’ Episodes Are Getting a New Paywall",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Every Taylor Sheridan TV Show",
+          "why": "too old; title: ^how to watch"
+        },
+        {
+          "title": "Taking It to the Street: ‘Sesame Street’ Comes to the World Cup",
+          "why": "too old"
+        },
+        {
+          "title": "Shows Like ‘Yellowstone’ for Your Next Binge-Watch",
+          "why": "too old"
+        },
+        {
+          "title": "Late Night Hosts Strike Back With Special Video Podcast Episode: ‘Strike Force Five’",
+          "why": "too old"
+        },
+        {
+          "title": "Here’s What Real GFiber Customers Think About Their Internet",
+          "why": "too old"
+        },
+        {
+          "title": "2025’s Best Musical Revival Wasn’t Nominated for a Tony—But It Is Getting a Proshot",
+          "why": "too old"
+        },
+        {
+          "title": "Farewell, FanDuel Sports Network: What Comes Next For Sports Viewers?",
+          "why": "too old"
+        },
+        {
+          "title": "The New Animated Pilot From ‘The Amazing Digital Circus’ Production Company: ‘Gameoverse’",
+          "why": "too old"
+        },
+        {
+          "title": "Just Announced: The 2026 Tony Nominations Are Here Ahead of June Ceremony",
+          "why": "too old"
+        },
+        {
+          "title": "Are You Getting Ripped Off by Your Monthly Streaming Bill?",
+          "why": "too old"
+        },
+        {
+          "title": "Cattle Drivers: How to Watch the Yellowstone Spinoffs, Including the Upcoming ‘Dutton Ranch’",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Missing Out On The CW? Here’s How To Stream Live Sports and Next-Day Shows",
+          "why": "too old"
+        },
+        {
+          "title": "‘Ted Lasso’ Returns From The Dead With Season 4 Teaser Trailer, Release Date",
+          "why": "too old"
+        },
+        {
+          "title": "From Snatching Wigs to Penis Pumps: Reality TV’s Unapologetic Mainstream Takeover",
+          "why": "too old"
+        },
+        {
+          "title": "Disney Re-Animates Iconic Songs in Sign Language for Deaf History Month",
+          "why": "too old"
+        },
+        {
+          "title": "New Dungeons & Dragons Show Begins in Baldur’s Gate, Then Gets Spookier",
+          "why": "too old"
+        },
+        {
+          "title": "52.7% of Americans Predict TV Mergers Will Raise Costs—And 54% Are Ready to Jump Ship",
+          "why": "too old"
+        },
+        {
+          "title": "‘Coyote vs. ACME’ Trailer: The Movie David Zaslav Doesn’t Want You To See",
+          "why": "too old"
+        },
+        {
+          "title": "Apple TV’s Sci-Fi Series ‘Silo’ Comes Back For a Third Season This Summer",
+          "why": "too old"
+        },
+        {
+          "title": "YouTube Leads Talks To Stream More 2026 NFL Games: Report",
+          "why": "too old"
+        },
+        {
+          "title": "When Will A24’s ‘Elden Ring’ Movie Come Out? New Details Revealed.",
+          "why": "too old"
+        },
+        {
+          "title": "‘Avengers: Endgame’ Comes Back to Theaters as Doomsday Clock Ticks",
+          "why": "too old"
+        },
+        {
+          "title": "Where To Watch the Real Housewives: What’s Happening With Every Franchise in 2026?",
+          "why": "too old; excluded category; title: ^where to watch"
+        },
+        {
+          "title": "Check Out the New ‘Street Fighter’ Movie Trailer, Fresh Out of CinemaCon",
+          "why": "too old"
+        },
+        {
+          "title": "‘The Lord of the Rings’ Prequel Film Debuts Cast List and Recasts Aragorn",
+          "why": "too old"
+        },
+        {
+          "title": "‘Beef’ Season 2 Cast: Here’s Where You Know Them From",
+          "why": "too old"
+        },
+        {
+          "title": "Why Internet Provider Mergers Are More Popular Than Ever",
+          "why": "too old"
+        },
+        {
+          "title": "Sony Teases New ‘Spider-Man: Beyond the Spider-Verse’ Images, Release Date",
+          "why": "too old"
+        },
+        {
+          "title": "YouTube Premium is Getting More Expensive",
+          "why": "too old"
+        },
+        {
+          "title": "2026 BAFTA TV Awards: Full Nominee List and How to Watch",
+          "why": "too old"
+        },
+        {
+          "title": "‘The Amazing Digital Circus’ Is Ending Earlier Than June 19—Here’s How to Avoid Spoilers",
+          "why": "too old"
+        },
+        {
+          "title": "‘Good Omens’ Season 3 Finally Gets a Release Date—But It’s Not What You Think",
+          "why": "too old"
+        },
+        {
+          "title": "Where to Watch ‘Laguna Beach’: Stream the Original Series and the 2026 Reunion",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "NASCAR Driver Takes a Break From Racing to Star in the ‘Malcolm in the Middle’ Reboot",
+          "why": "too old"
+        },
+        {
+          "title": "13 Best Movies Coming to Netflix in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch ‘Survivor 50’ Live on CBS and Stream on Paramount+",
+          "why": "too old; excluded category; title: ^how to watch"
+        },
+        {
+          "title": "Here Comes ‘The Bride!’—Watch Her On VOD",
+          "why": "too old"
+        },
+        {
+          "title": "7 Best Movies Coming to Netflix in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Bored? Tired of Blah TV? Here Are 5 New Shows and Movies You Might’ve Missed Last Week.",
+          "why": "too old"
+        },
+        {
+          "title": "Prime Anime Is Back! Check Out Curated Shows Being Simulcast This Spring.",
+          "why": "too old"
+        },
+        {
+          "title": "Italian Court Rules Netflix Must Refund Customers. Will It Happen in the US Next?",
+          "why": "too old"
+        },
+        {
+          "title": "Crunchyroll Unveils Anime Awards Nominees: Cast Your Vote Before It’s Too Late",
+          "why": "too old"
+        },
+        {
+          "title": "Love the ‘XO, Kitty’ Cast? Here’s Where You Can Stream Their Past Work",
+          "why": "too old"
+        },
+        {
+          "title": "Don’t Miss These 5 New Shows and Movies on Netflix This April",
+          "why": "too old"
+        },
+        {
+          "title": "CableTV.com Recs: Don’t Miss These New Shows and Movies on Hulu This April",
+          "why": "too old"
+        },
+        {
+          "title": "Classic ‘Sesame Street’ Episodes Find Another Home, and You Can Watch Them for Free",
+          "why": "too old"
+        },
+        {
+          "title": "Sesame Street Isn’t Gone—Here’s How to Get There",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "9 Best Zendaya Movies and TV Shows: Ranking Her Most Memorable Roles",
+          "why": "too old"
+        },
+        {
+          "title": "What Paramount+ and CBS Shows Are Canceled? March 2026 Renewal Recap.",
+          "why": "too old"
+        },
+        {
+          "title": "Savannah Bananas Returning to Major TV Channels This Summer",
+          "why": "too old"
+        },
+        {
+          "title": "These 10 New Shows Are Must-See Hits (But #6 Is The Pits)",
+          "why": "too old"
+        },
+        {
+          "title": "Vizio TVs To Require Walmart Account: Report",
+          "why": "too old"
+        },
+        {
+          "title": "Another Trip to Hawkins: ‘Tales From ’85’ Hits Theaters This April",
+          "why": "too old"
+        },
+        {
+          "title": "Beyond ‘Agatha’: Kathryn Hahn Is Disney’s New Mother Gothel",
+          "why": "too old"
+        },
+        {
+          "title": "Watching NFL Games at Bars or Restaurants Could Feel Different Starting in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Fubo Lands Channel for Championship MLB Team",
+          "why": "too old"
+        },
+        {
+          "title": "Netflix’s Latest Price Increase: Everything You Need to Know",
+          "why": "too old"
+        },
+        {
+          "title": "Crunchyroll Finally Announced Its Spring 2026 Anime Lineup, and It’s a Doozy",
+          "why": "too old"
+        },
+        {
+          "title": "This Fantasy Series Is Finally Getting an Anime, and You Can Watch It Early",
+          "why": "too old"
+        },
+        {
+          "title": "‘Bridgerton’ Season 2 Cast: Where Are They Now?",
+          "why": "too old"
+        },
+        {
+          "title": "Dropout Has a New Animated Series, and You Can Watch the First Episode Right Now",
+          "why": "too old"
+        },
+        {
+          "title": "‘Sonic 4’ Just Found Its Amy Rose and a Release Date",
+          "why": "too old"
+        },
+        {
+          "title": "‘Bridgerton’ Breaks the Mold With Season 5 Leading Couple",
+          "why": "too old"
+        },
+        {
+          "title": "You Won’t Believe the Video Game Film Adaptations Coming in 2026 and 2027",
+          "why": "too old"
+        },
+        {
+          "title": "The New ‘Assassin’s Creed’ Has Been Thinking a Lot About the Roman Empire",
+          "why": "too old"
+        },
+        {
+          "title": "Sorry, ‘Deadpool,’ Spidey Just Shattered Your Record for the Biggest Trailer Ever",
+          "why": "too old"
+        },
+        {
+          "title": "Get Me My Money: HBO’s ‘Euphoria’ Season 3 Is Back on April 12",
+          "why": "too old"
+        },
+        {
+          "title": "How the Verizon-Frontier Internet Merger Affects You",
+          "why": "too old"
+        },
+        {
+          "title": "‘The Wheel of Time’ Returns From Cancellation With a New Animated Series and More",
+          "why": "too old"
+        },
+        {
+          "title": "The 29 Best New Shows to Watch in 2026: The Ultimate Premiere Guide",
+          "why": "too old"
+        },
+        {
+          "title": "Finally, a Don’t-Miss Reboot—Except They Cancelled the Pilot",
+          "why": "too old"
+        },
+        {
+          "title": "Hulu Pulled The Plug on a High-Profile Reboot … Does It Hate Me Specifically?",
+          "why": "too old"
+        },
+        {
+          "title": "What Channel Is FX On?",
+          "why": "too old"
+        },
+        {
+          "title": "Don’t Miss These 14 Exclusive Shows and Movies Before This Streamer Shutters",
+          "why": "too old"
+        },
+        {
+          "title": "BET+ is Shutting Down, Merging With Paramount+ … and Probably HBO Max, Too.",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum Unveils Clutch TV Feature for March Madness",
+          "why": "too old"
+        },
+        {
+          "title": "These 16 Scary Puppets Will Ruin Your Dreams—and Maybe Your Life",
+          "why": "too old"
+        },
+        {
+          "title": "4 Clever Hacks to Watch March Madness for Free This Season",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Yep, Amazon Prime Video is Getting Worse. Here’s How.",
+          "why": "too old"
+        },
+        {
+          "title": "Every Comedy Fan Needs to Watch These Underrated Sketch Shows (Except You)",
+          "why": "too old"
+        },
+        {
+          "title": "There’s a New ‘Saturday Night Live’ Spinoff—Here’s How to Watch It",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "This Bizarre British Comedy is Coming to the US— on a Niche Streamer",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Google Fiber Acquired By Astound Broadband: What the Latest ISP Merger Means for You",
+          "why": "too old"
+        },
+        {
+          "title": "This Hollywood Mega Star Was in Some of the Worst Movies of All Time",
+          "why": "too old"
+        },
+        {
+          "title": "It’s Not Just ‘Trash TV’—Here’s Why You’re Addicted to the Drama",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Why Ranking Paul Thomas Anderson Movies Is Impossible (But We Tried Anyway)",
+          "why": "too old"
+        },
+        {
+          "title": "Move Over, ‘The Office’—There’s a New King of Workplace Cringe",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "11 Wagner Moura Movies and TV Shows That Rate at Least a 7",
+          "why": "too old"
+        },
+        {
+          "title": "A Busted March Madness Bracket Can Still Win You $500—Here’s How",
+          "why": "too old"
+        },
+        {
+          "title": "Hannah Montana Makes a Surprising Return With New Disney+ Content",
+          "why": "too old"
+        },
+        {
+          "title": "FCC Proposes Lifeline Program Changes, Could Affect Low-Income Internet Access",
+          "why": "too old"
+        },
+        {
+          "title": "The Latest Nintendo Direct Finally Revealed Yoshi’s Surprising Voice Actor",
+          "why": "too old"
+        },
+        {
+          "title": "TV’s 25 Most Overrated Shows of All Time—and Where to Watch Them",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "12 Leonardo DiCaprio Movies That Don’t Suck (Except One)",
+          "why": "too old"
+        },
+        {
+          "title": "‘Doctor Who’ Star Dazzles In An Iconic Play—Stream Free For A Limited Time",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "This ‘Doctor Who’ Timeline Explains It All Ahead of ‘The War Between the Land and the Sea’",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "All 7 Ryan Coogler Movies, from ‘Fruitvale Station’ to ‘Sinners’",
+          "why": "too old"
+        },
+        {
+          "title": "Disney Just Renewed 4 Shows, but Canceled an Award-Winning Favorite",
+          "why": "too old"
+        },
+        {
+          "title": "Doomscrolling Isn’t Just Social Media—It’s Changing How We Stream TV",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "How You Can Watch the Oscars Live 2026: Broadcast, Streaming, Cable",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Soccer Viewership Is Exploding Ahead of the 2026 World Cup: Is Your TV Setup Ready?",
+          "why": "too old"
+        },
+        {
+          "title": "4 Michael B. Jordan TV Roles That Will Surprise You (#4 Is A Soap Opera)",
+          "why": "too old"
+        },
+        {
+          "title": "14 Stories About Real, Historical Women That Are Better Than Fiction",
+          "why": "too old"
+        },
+        {
+          "title": "This Animated Hit Made Box Office History—And It’s Finally Coming to Disney+",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Les Artistes: How to Watch All the Best Picture Winners of the 2010s",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Watch ‘Marty Supreme’: Trailer and Streaming Guide Before the 2026 Oscars",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "No Coin Toss: How to Watch All the Best Picture Winners of the 2000s",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Beloved Cartoons Leave HBO Max, Resurface on an Unlikely Platform: Tubi",
+          "why": "too old"
+        },
+        {
+          "title": "The Road to the 2026 Oscars: 11 Elle Fanning Movies and TV Shows to Stream Right Now (#7 is Truly Great!)",
+          "why": "too old"
+        },
+        {
+          "title": "A New Major Streaming Service Is On The Way: Say Goodbye to HBO Max (Again)",
+          "why": "too old"
+        },
+        {
+          "title": "Get Ready for the 2026 Oscars: How to Stream Oscar Nominee ‘Hamnet’ on Peacock",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Be Cool, Honey Bunny: How to Watch Every Quentin Tarantino Movie in Order",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Spectrum, Cox Merger Confirmed By FCC: What It Means For Customers",
+          "why": "too old"
+        },
+        {
+          "title": "How Did Sherlock and Moriarty First Meet? New Clip Reimagines Them as Young and Hot.",
+          "why": "too old"
+        },
+        {
+          "title": "Where to Watch Oscar Best Picture Nominees 2026: Full Streaming Guide",
+          "why": "too old; excluded category; title: ^where to watch"
+        },
+        {
+          "title": "10 Best Movies and Shows New to Peacock in March 2026",
+          "why": "too old"
+        },
+        {
+          "title": "11 Best ’90s Goosebumps Episodes Ranked: Slappy, Evil Masks, and More",
+          "why": "too old"
+        },
+        {
+          "title": "The Sith List: How to Watch Every Star Wars Movie and Show in Order",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Kings of the World: How to Watch All the Best Picture Winners of the 1990s",
+          "why": "too old; excluded category"
+        }
+      ],
+      "validation": {
+        "errs": [],
+        "warns": [
+          "item 1 thumbnail is WebP",
+          "item 2 thumbnail is WebP",
+          "item 3 thumbnail is WebP",
+          "item 4 thumbnail is WebP",
+          "item 5 thumbnail is WebP",
+          "item 6 thumbnail is WebP",
+          "item 7 thumbnail is WebP",
+          "item 8 thumbnail is WebP",
+          "item 9 thumbnail is WebP",
+          "item 10 thumbnail is WebP",
+          "item 11 thumbnail is WebP",
+          "item 12 thumbnail is WebP",
+          "item 13 thumbnail is WebP",
+          "item 14 thumbnail is WebP",
+          "item 15 thumbnail is WebP",
+          "item 16 thumbnail is WebP",
+          "item 17 thumbnail is WebP",
+          "item 18 thumbnail is WebP",
+          "item 19 thumbnail is WebP",
+          "item 20 thumbnail is WebP",
+          "item 21 thumbnail is WebP",
+          "item 22 thumbnail is WebP",
+          "item 23 thumbnail is WebP",
+          "item 24 thumbnail is WebP",
+          "item 25 thumbnail is WebP",
+          "item 26 thumbnail is WebP",
+          "item 27 thumbnail is WebP",
+          "item 28 thumbnail is WebP"
+        ],
+        "bytes": 228099,
+        "items": 28
+      }
+    },
+    "hsi": {
+      "feed": "https://watchctv.github.io/SmartNews/hsi.xml",
+      "items": [
+        {
+          "title": "Hosting Gigawatts While Waiting on Fiber: The Connectivity Debt of America’s Data Center Boom",
+          "link": "https://www.highspeedinternet.com/resources/connectivity-debt-report",
+          "date": "2026-11-19T23:52:04",
+          "issues": []
+        },
+        {
+          "title": "2026 State of Online Privacy",
+          "link": "https://www.highspeedinternet.com/resources/state-of-online-privacy-2026",
+          "date": "2026-11-17T15:27:26",
+          "issues": []
+        },
+        {
+          "title": "Cost of Internet by State in 2026",
+          "link": "https://www.highspeedinternet.com/resources/state-cost-of-internet",
+          "date": "2026-10-20T13:50:00",
+          "issues": []
+        },
+        {
+          "title": "The 10 Safest and Most Dangerous States for Cybercrime in 2026",
+          "link": "https://www.highspeedinternet.com/resources/the-safest-and-most-dangerous-states-for-cybercrime-in-2026",
+          "date": "2026-10-13T18:09:43",
+          "issues": []
+        },
+        {
+          "title": "Cox Is Now Spectrum—Here Is What You Need to Know",
+          "link": "https://www.highspeedinternet.com/resources/cox-spectrum-merger-clears-final-hurdle",
+          "date": "2026-09-16T13:54:44",
+          "issues": []
+        },
+        {
+          "title": "Scammers Are Cloning Airport and Coffee Shop Wi-Fi Networks",
+          "link": "https://www.highspeedinternet.com/resources/evil-twin-wifi-attack-safety-tips",
+          "date": "2026-09-11T13:00:06",
+          "issues": []
+        },
+        {
+          "title": "Public Wi-Fi Statistics: How Do We Use It, and Is It Safe?",
+          "link": "https://www.highspeedinternet.com/resources/public-wi-fi-statistics",
+          "date": "2026-09-03T16:16:46",
+          "issues": []
+        },
+        {
+          "title": "Spectrum Offers Amazon Prime to Low-Income Subscribers",
+          "link": "https://www.highspeedinternet.com/resources/spectrum-offers-free-amazon-prime",
+          "date": "2026-08-28T20:37:22",
+          "issues": []
+        },
+        {
+          "title": "Are You Overpaying for Internet Service?",
+          "link": "https://www.highspeedinternet.com/resources/stop-overpaying-for-internet-service",
+          "date": "2026-08-19T15:12:21",
+          "issues": []
+        },
+        {
+          "title": "The 10 Fastest and Slowest States for Internet Speed in 2026",
+          "link": "https://www.highspeedinternet.com/resources/fastest-slowest-internet",
+          "date": "2026-08-07T21:30:18",
+          "issues": []
+        },
+        {
+          "title": "Verizon Offers Residential 5Gbps",
+          "link": "https://www.highspeedinternet.com/resources/verizon-offers-5-gig-residential-internet",
+          "date": "2026-07-21T17:09:37",
+          "issues": []
+        },
+        {
+          "title": "New York City Revives Click-to-Cancel Rule",
+          "link": "https://www.highspeedinternet.com/resources/new-york-revives-click-to-cancel",
+          "date": "2026-07-14T20:19:16",
+          "issues": []
+        },
+        {
+          "title": "Rocket Lab to Acquire Iridium Satellite Network",
+          "link": "https://www.highspeedinternet.com/resources/rocket-lab-to-acquire-iridium",
+          "date": "2026-07-06T17:39:04",
+          "issues": []
+        }
+      ],
+      "skipped": [
+        {
+          "title": "What Is Xfinity Shield?",
+          "why": "title: ^what is\\b"
+        },
+        {
+          "title": "Get Gigabit Internet From Xfinity for as Low as $50 per Month",
+          "why": "title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Astound Offers 1Gbps Speeds for Just $30/mo.",
+          "why": "title: \\$\\d+(\\.\\d+)?\\s*(/mo|per month)"
+        },
+        {
+          "title": "Get a Starlink Mini for Just $16 per Month",
+          "why": "excluded category; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Best Fiber Internet Provider of 2027: GFiber",
+          "why": "excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Best Overall Provider of 2026: GFiber",
+          "why": "excluded category; title: ^best\\b"
+        },
+        {
+          "title": "What Is the Spectrum One Bundle?",
+          "why": "title: ^what is\\b"
+        },
+        {
+          "title": "Get Xfinity Internet Delivered With Same-Day Wi-Fi",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "How Good is Verizon’s New Loyalty Program?",
+          "why": "too old; title: ^how good is\\b"
+        },
+        {
+          "title": "AT&T’s New Fiber Plans Arrive June 7",
+          "why": "too old"
+        },
+        {
+          "title": "Celebrate 10 Years of T-Mobile Tuesdays with Member Month",
+          "why": "too old; excluded category; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "TP-Link Improves Wi-Fi Reliability and Long-Range Speeds With the Archer 8",
+          "why": "too old"
+        },
+        {
+          "title": "9 Reasons To Get Fiber Internet Installed (While It’s Still Free)",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum Rolls Out New Ultra-Low Latency Internet",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Just Dropped A New Roam 300GB Plan",
+          "why": "too old"
+        },
+        {
+          "title": "How Tiny Zip Bomb Files Can Cause Big Damage",
+          "why": "too old"
+        },
+        {
+          "title": "Norway and Iceland To Join Europe’s Starlink Alternative",
+          "why": "too old"
+        },
+        {
+          "title": "Why T-Satellite May Not Be Worth Your Time",
+          "why": "too old"
+        },
+        {
+          "title": "What Does Verizon’s New Hurricane Response Tech Mean for You?",
+          "why": "too old"
+        },
+        {
+          "title": "Get Starlink’s Satellite Internet for as Low as $29 per Month",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Is T-Mobile’s Fiber Founders Club Worth Signing Up For?",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink’s Internet Prices Just Dropped by $15 per Month",
+          "why": "too old; title: \\$\\d+(\\.\\d+)?\\s*(/mo|per month)"
+        },
+        {
+          "title": "Verizon’s Visible Offers Home Internet for $25/mo.",
+          "why": "too old; title: \\$\\d+(\\.\\d+)?\\s*(/mo|per month)"
+        },
+        {
+          "title": "AT&T Adds $25 Low-Income Discount to 5G",
+          "why": "too old"
+        },
+        {
+          "title": "Optimum Promo Challenges Verizon and AT&T",
+          "why": "too old"
+        },
+        {
+          "title": "Fastest Internet Provider 2026: T-Mobile Fiber",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "US Mobile Takes Orbit with Starlink Bundles",
+          "why": "too old"
+        },
+        {
+          "title": "How Good Is Mint Mobile’s Offer to “Unf*!” Your Internet Bill?",
+          "why": "too old; title: ^how good is\\b"
+        },
+        {
+          "title": "Annual Internet Service Provider Review 2026",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Annual Internet Service Provider Review 2026: Methodology",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "T-Mobile’s Free MLB Subscription Knocks Perks Out of the Park",
+          "why": "too old"
+        },
+        {
+          "title": "New Customers Can Get a Starlink Mini for $199",
+          "why": "too old"
+        },
+        {
+          "title": "Get T-Mobile 5G Home Internet for as Low as $20 a Month",
+          "why": "too old; excluded category; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Google Fiber to Merge with Astound",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "FCC Could Tighten Rules for Lifeline Broadband Subsidy",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "AT&T Expands National Guarantee to 5G customers",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "March Madness Survey Reveals Fans Have Almost No Patience for Buffering During Live Sports",
+          "why": "too old"
+        },
+        {
+          "title": "Need Internet ASAP? Get Same-Day Delivery With T-Mobile",
+          "why": "too old"
+        },
+        {
+          "title": "Dividing Up the Internet",
+          "why": "too old"
+        },
+        {
+          "title": "79% of Americans Say the Internet Is Now Their Primary Classroom for Black History",
+          "why": "too old"
+        },
+        {
+          "title": "Bezos Announces Another Starlink Competitor",
+          "why": "too old"
+        },
+        {
+          "title": "Is AT&T Really Offering Internet Service Nationwide?",
+          "why": "too old"
+        },
+        {
+          "title": "Super Bowl Streaming Data Highlights Rising Expectations for Internet Speed",
+          "why": "too old"
+        },
+        {
+          "title": "Verizon Offers Free Gig Speed Internet to Wireless Customers",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Kicks Off the New Year with a New Plan Lineup",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Get Starlink’s Cheapest Roam Plan Now With Double the Monthly Data",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "FBI Cybercrime Data Reveals Unique Challenges for D.C., Alaska, and Wyoming",
+          "why": "too old"
+        },
+        {
+          "title": "Get Starlink’s New Residential Internet for $40 per Month",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Project Kuiper Is Now Amazon Leo",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Hardware Just Got $349 Cheaper",
+          "why": "too old"
+        },
+        {
+          "title": "Internet Service Provider Review of New York City",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "2026 City Internet Review: Methodology",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Update Inactive Starlink Devices Now or Risk Malfunctions",
+          "why": "too old"
+        },
+        {
+          "title": "Internet Service Provider Review of Austin",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Service Provider Review of Dallas",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Service Provider Review of Chicago",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Service Provider Review of Los Angeles",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Service Provider Review of San Diego",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Service Provider Review of Phoenix",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Service Provider Review of Denver",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Service Provider Review of Salt Lake City",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Service Provider Review of Miami",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Annual City Internet Provider Review 2026",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "The Internet Enthusiasts Awards of 2025",
+          "why": "too old"
+        },
+        {
+          "title": "Internet Access for Students in America",
+          "why": "too old"
+        },
+        {
+          "title": "What Is 6G and Will It Replace 5G?",
+          "why": "too old; excluded category; title: ^what is\\b"
+        },
+        {
+          "title": "Internet Access for Students in Utah",
+          "why": "too old"
+        },
+        {
+          "title": "Best 5G Home Internet Provider 2025: T-Mobile",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Best Fiber Internet Plan: Quantum Fiber 500 Mbps",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "T-Satellite by T-Mobile and Starlink is now available for all mobile carriers",
+          "why": "too old"
+        },
+        {
+          "title": "What to Expect When T-Mobile Takes Over",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile’s Project 10Million is Connecting Students Across the Country With Free Internet",
+          "why": "too old"
+        },
+        {
+          "title": "Internet Facts and Statistics 2025",
+          "why": "too old"
+        },
+        {
+          "title": "FTC’s “Click-to-Cancel” Rule Dead in the Water",
+          "why": "too old"
+        },
+        {
+          "title": "Supreme Court Upholds Universal Service Fund",
+          "why": "too old"
+        },
+        {
+          "title": "Broadband Association Urges Congress to Protect Wi-Fi Airwaves",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum To Offer Free Hulu Access to TV Subscribers",
+          "why": "too old"
+        },
+        {
+          "title": "Easiest Internet Switch: T-Mobile 5G Home Internet",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Get a Free Starlink Standard Kit and Save $349",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "T-Mobile Officially Launches Fiber Home Internet",
+          "why": "too old"
+        },
+        {
+          "title": "Get Ready for a Summer Full of Perks and Prizes with T-Mobile’s Thankiversary!",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Save Big on Your Internet Bill With Total Wireless",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "FCC approves Verizon Merger with Frontier",
+          "why": "too old"
+        },
+        {
+          "title": "Best Customer Service of 2025: Google Fiber",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Would the merger between Spectrum and Cox save you money?",
+          "why": "too old"
+        },
+        {
+          "title": "Optimum Offers Deals on Mesh Extenders, Tech Support, and Streaming Services",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Utah’s Best (and Worst) Cities for Internet in 2025",
+          "why": "too old"
+        },
+        {
+          "title": "First Batch of Project Kuiper Satellites Launch",
+          "why": "too old"
+        },
+        {
+          "title": "Best Value Internet Provider of 2025: Astound",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Optimum Offers Price Locks, Cheap Mobile Bundles",
+          "why": "too old"
+        },
+        {
+          "title": "Could You Qualify for $1,000+ From T-Mobile?",
+          "why": "too old"
+        },
+        {
+          "title": "TikTok Hangs on in the US",
+          "why": "too old"
+        },
+        {
+          "title": "Is Verizon’s Three-Year Price Guarantee All Hype?",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile Buys New Fiber Internet Infrastructure",
+          "why": "too old"
+        },
+        {
+          "title": "1 in 4 Americans Say Slow Internet Is Their Biggest Daily Annoyance",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Fastest Internet Provider 2025: Brightspeed",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Best Internet Provider of 2025: Google Fiber",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Best Fiber Internet Provider of 2025: Google Fiber",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Password Security in 2025: Americans Aren’t as Tech-Savvy as They Think",
+          "why": "too old"
+        },
+        {
+          "title": "Xfinity Rolls Out Free Speed Boost for Mobile and Internet Customers",
+          "why": "too old"
+        },
+        {
+          "title": "Get a Free TV or VR Headset When You Switch to Verizon Home Internet",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "Starlink Standard Receivers Go On Sale for $149",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Mini on Sale for $499",
+          "why": "too old"
+        },
+        {
+          "title": "Taking T-Mobile’s direct-to-device satellite texting for a spin",
+          "why": "too old"
+        },
+        {
+          "title": "New York Requires Internet Providers to Offer $15 or $20 Plans to Low-Income Residents",
+          "why": "too old; title: \\boffers?\\b.*\\$"
+        },
+        {
+          "title": "Google Fiber Rolls Out New Plans",
+          "why": "too old"
+        },
+        {
+          "title": "Comparing 3 TikTok Alternatives: Pros and Cons",
+          "why": "too old"
+        },
+        {
+          "title": "Annual Internet Service Provider Review 2025: Methodology",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Annual Internet Service Provider Review 2025",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Verizon Achieves 5.5 Gig Download Speeds on 5G",
+          "why": "too old"
+        },
+        {
+          "title": "Is New Customer Guarantee a Reason To Choose AT&T?",
+          "why": "too old"
+        },
+        {
+          "title": "Musk Solves the Starlink Mini Power Problem",
+          "why": "too old"
+        },
+        {
+          "title": "Same Starlink Service, Different Starlink Price?",
+          "why": "too old"
+        },
+        {
+          "title": "European Commission Awards Contract for IRIS² Satellite Constellation",
+          "why": "too old"
+        },
+        {
+          "title": "Xfinity and Amazon Join Forces To Make Mobile Service Faster and More Secure",
+          "why": "too old"
+        },
+        {
+          "title": "More Sabotaged Cables in the Baltic Sea Raise Concerns",
+          "why": "too old"
+        },
+        {
+          "title": "MSI’s Refreshed Claw Gaming Handheld Works Best With Fiber Internet",
+          "why": "too old"
+        },
+        {
+          "title": "Upgrade to AT&T Fiber and Get an iPhone 16 Pro Max",
+          "why": "too old"
+        },
+        {
+          "title": "Optimum Celebrates 500,000 Fiber Internet Customers",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T Launches Wireless Backup for Fiber Customers",
+          "why": "too old"
+        },
+        {
+          "title": "Here’s What You Need to Know About Fiber Coming to Rural New York",
+          "why": "too old"
+        },
+        {
+          "title": "Do Starlink Waiting Lists Mean Slowdowns Are on the Way?",
+          "why": "too old"
+        },
+        {
+          "title": "Scientists Demand FCC Regulate SpaceX",
+          "why": "too old"
+        },
+        {
+          "title": "How Much Could You Save With Pay-As-You-Go Internet From Sparklight?",
+          "why": "too old"
+        },
+        {
+          "title": "Xfinity’s NOW Internet Fills the Gap the ACP Leaves Behind",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "What To Expect When Verizon Takes Over Frontier",
+          "why": "too old"
+        },
+        {
+          "title": "Is T-Mobile Really Giving Away TVs for the Holidays?",
+          "why": "too old"
+        },
+        {
+          "title": "Get up to $400 from Optimum Internet with Black Friday 2024",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "AST SpaceMobile Deploys Direct-to-Smartphone Satellites",
+          "why": "too old"
+        },
+        {
+          "title": "Logos Space to Build Low-Earth Orbit Constellation",
+          "why": "too old"
+        },
+        {
+          "title": "How Much Can You Save On AT&T’s Holiday Deals?",
+          "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Get Three Months of Free Internet With This Holiday Deal From Brightspeed",
+          "why": "too old; title: ^(get|save|celebrate)\\b"
+        },
+        {
+          "title": "T-Mobile Just Achieved the World’s Fastest 5G Upload Speeds",
+          "why": "too old"
+        },
+        {
+          "title": "Verizon Offers Xbox Series S for Black Friday 2024",
+          "why": "too old"
+        },
+        {
+          "title": "Ziply Fiber To Keep Prices Low Even After Foreign Acquisition",
+          "why": "too old"
+        },
+        {
+          "title": "Oral Arguments Presented on the Future of Net Neutrality",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T to Hike Fiber Internet Prices in November",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T is Spending $1B to Speed Up Fiber Construction",
+          "why": "too old"
+        },
+        {
+          "title": "Verizon Releases Free Family Tracking App for Mobile Phones",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum and NRG Esports expand partnership",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T Fiber Offers Discounted Meta Quest 3S for New Customers",
+          "why": "too old"
+        },
+        {
+          "title": "Kinetic Now Offers 100Mbps Fiber Internet",
+          "why": "too old"
+        },
+        {
+          "title": "Could You Get Internet Service for Your Apartment On Move-In Day?",
+          "why": "too old"
+        },
+        {
+          "title": "Google says businesses can trust Frontier internet",
+          "why": "too old"
+        },
+        {
+          "title": "Industry Groups Sue to Block Click-to-Cancel Rule",
+          "why": "too old"
+        },
+        {
+          "title": "Maine is Giving Away 9,000 Starlink Kits, but Affordability is Still an Issue",
+          "why": "too old"
+        },
+        {
+          "title": "Is Meta’s AI Fast Enough?",
+          "why": "too old"
+        },
+        {
+          "title": "Is fixed wireless internet the wave of the future?",
+          "why": "too old"
+        },
+        {
+          "title": "Will Verizon’s Purchase of Frontier be Good for Customers?",
+          "why": "too old"
+        },
+        {
+          "title": "Cancel Anytime: FTC Announces Click-to-Cancel Rule",
+          "why": "too old"
+        },
+        {
+          "title": "SpaceX caught its rocket booster, but can it make Starlink internet 10 times faster?",
+          "why": "too old"
+        },
+        {
+          "title": "Internet Archive Back Online After Hack",
+          "why": "too old"
+        },
+        {
+          "title": "Is Uncle Sam coming for your internet data cap?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Value Internet Providers 2024: Frontier",
+          "why": "too old; excluded category; title: ^best\\b"
+        },
+        {
+          "title": "Broadband Labels Now on All Internet Plans",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile Announces 5G On Demand Internet for Commercial Industries",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile Customers in Hurricane Zones Get Early Access to Starlink Satellite Texting",
+          "why": "too old"
+        },
+        {
+          "title": "US Wiretap Systems Allegedly Hit by Chinese Hackers",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Standard Kit Priced at $349, Down From $599",
+          "why": "too old"
+        },
+        {
+          "title": "Phone and Internet Providers Work To Restore Connectivity After Hurricane Helene",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Offers Free Service to Victims of Hurricane Helene",
+          "why": "too old"
+        },
+        {
+          "title": "Satellite Internet Connects Communities after Hurricane Helene",
+          "why": "too old"
+        },
+        {
+          "title": "Could DIRECTV–Dish Network Merger Mean Cheaper TV Service?",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T Mobile Customers Can Get Six Months of Free Fiber Internet",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Will New Low Pricing from Starlink Boost Subscriber Numbers?",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "MSI’s New Mesh System Targets Affordable Wi-Fi 7 Connectivity",
+          "why": "too old"
+        },
+        {
+          "title": "Court Rules TikTok Not Protected by Section 230",
+          "why": "too old"
+        },
+        {
+          "title": "NETGEAR Launches Three New Wi-Fi 7 Routers",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile Plans AI Customer Service, Wi-Fi 7 Gear, and More Fiber Internet",
+          "why": "too old"
+        },
+        {
+          "title": "The TikTok Ban Goes to Court",
+          "why": "too old"
+        },
+        {
+          "title": "Viasat Buys Inmarsat and Its Plans for a LEO Constellation",
+          "why": "too old"
+        },
+        {
+          "title": "What is Telesat’s Lightspeed Constellation?",
+          "why": "too old; title: ^what is\\b"
+        },
+        {
+          "title": "Spectrum Reshuffles its Plan Lineup with a New Premier Offering",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Offers $50, 50GB Plan to All",
+          "why": "too old; title: \\boffers?\\b.*\\$"
+        },
+        {
+          "title": "Court Blocks Net Neutrality Protections",
+          "why": "too old"
+        },
+        {
+          "title": "Xfinity Signs Up More Than 7 Million Mobile Customers",
+          "why": "too old"
+        },
+        {
+          "title": "Verizon to Buy Frontier Communications for $20 Billion",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Verizon May Acquire Fiber Internet Competitor Frontier",
+          "why": "too old"
+        },
+        {
+          "title": "Musk Offers His Starlink Roam 50GB Dish to the General Public",
+          "why": "too old"
+        },
+        {
+          "title": "Frontier Offers 7 Gig Internet",
+          "why": "too old"
+        },
+        {
+          "title": "What Happened to Viasat’s New Satellite?",
+          "why": "too old"
+        },
+        {
+          "title": "Hands-on Testing: Spectrum Internet vs. Tropical Storm Debby",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Gamer’s Dream Job: Get paid $1,200 to play video games all day",
+          "why": "too old"
+        },
+        {
+          "title": "Libraries and Public Schools May Offer More Free Mobile Hotspots",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile’s ‘Flashdance’ Super Bowl Commercial Sings of Wins Over Cable",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Usage Report 2024",
+          "why": "too old"
+        },
+        {
+          "title": "Brightspeed brings fiber internet to 1M+ homes in 20 states",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Internet Bills Increase as Congress lets ACP Funding Run Out",
+          "why": "too old"
+        },
+        {
+          "title": "New York Law Mandates $15 Broadband",
+          "why": "too old"
+        },
+        {
+          "title": "FCC Restores Net Neutrality Protections",
+          "why": "too old"
+        },
+        {
+          "title": "Annual Internet Service Provider Review 2024",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Annual Internet Service Provider Review 2024: Methodology",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Annual Internet Service Provider Review 2024: State Awards",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "What the Jupiter-3 Satellite Means for the Satellite Industry",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "The Fastest Internet Providers in 2024",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Why the ACP Ending is Bad for Consumers",
+          "why": "too old"
+        },
+        {
+          "title": "How fast should your internet be? The FCC now says 100Mbps",
+          "why": "too old"
+        },
+        {
+          "title": "Three Fiber-Optic Cables Were Cut in the Red Sea. Will It Slow down Your Internet?",
+          "why": "too old"
+        },
+        {
+          "title": "What Is Brightspeed and Why Did It Take Over My CenturyLink Internet Plan?",
+          "why": "too old; excluded category; title: ^what is\\b"
+        },
+        {
+          "title": "The Fastest and Slowest Metros for Internet in 2024",
+          "why": "too old"
+        },
+        {
+          "title": "First AI-Powered DOCSIS 4.0 Gateway with W-Fi 7 Coming to Xfinity",
+          "why": "too old"
+        },
+        {
+          "title": "Report: 1 in 6 Americans would use AI to vote",
+          "why": "too old"
+        },
+        {
+          "title": "State of the Internet in 2023: As Internet Speeds Rise, People Are More Online",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T Internet Air Has Arrived Nationwide—Here’s How To Get It",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "2 in 3 Americans Say Digital Files Lead To Stress or Anxiety",
+          "why": "too old"
+        },
+        {
+          "title": "80% of Americans Can’t Live without Wi-Fi on Vacation",
+          "why": "too old"
+        },
+        {
+          "title": "Americans Say the Perfect Internet Plan is Fiber, $50 a Month, and 610 Mbps",
+          "why": "too old"
+        },
+        {
+          "title": "Survey: 80% of Americans Don’t Know How the Internet Works",
+          "why": "too old"
+        },
+        {
+          "title": "Do You Love Disney+? 98% of Americans Do",
+          "why": "too old"
+        }
+      ],
+      "validation": {
+        "errs": [],
+        "warns": [
+          "item 1 thumbnail is WebP",
+          "item 2 thumbnail is WebP",
+          "item 3 thumbnail is WebP",
+          "item 4 thumbnail is WebP",
+          "item 5 thumbnail is WebP",
+          "item 6 thumbnail is WebP",
+          "item 7 thumbnail is WebP",
+          "item 8 thumbnail is WebP",
+          "item 9 thumbnail is WebP",
+          "item 10 body mentions a CTA phrase in prose (review)",
+          "item 10 thumbnail is WebP",
+          "item 11 thumbnail is WebP",
+          "item 12 thumbnail is WebP",
+          "item 13 thumbnail is WebP"
+        ],
+        "bytes": 167139,
+        "items": 13
+      }
+    },
+    "si": {
+      "feed": "https://watchctv.github.io/SmartNews/si.xml",
+      "items": [
+        {
+          "title": "How Long Will Alaska Need to Wait for Affordable Starlink?",
+          "link": "https://www.satelliteinternet.com/resources/starlink-alaska-demand-surcharge/",
+          "date": "2026-12-22T22:11:17",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Find Out How Much You’ll Pay With Starlink Dynamic Pricing",
+          "link": "https://www.satelliteinternet.com/resources/what-you-will-pay-with-starlink-dynamic-pricing/",
+          "date": "2026-12-15T21:15:13",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink Mini 2 Revealed. Residential Max Customers Can Preorder for $999",
+          "link": "https://www.satelliteinternet.com/resources/starlink-mini-2-preorders/",
+          "date": "2026-12-03T20:32:52",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink & BEAD: How A New Deal Affects Rural States",
+          "link": "https://www.satelliteinternet.com/resources/starlink-bead-how-a-new-deal-affects-rural-states/",
+          "date": "2026-12-01T18:14:24",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink Customers Hit With Price Changes Based on Location",
+          "link": "https://www.satelliteinternet.com/resources/starlink-introduces-dynamic-pricing/",
+          "date": "2026-10-29T21:55:25",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Viasat Internet Just Got Even Better for Rural Living",
+          "link": "https://www.satelliteinternet.com/resources/viasat-3-f2-unleashed-max/",
+          "date": "2026-10-13T15:00:01",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink Mobile is on Its Way to Be Major Carrier",
+          "link": "https://www.satelliteinternet.com/resources/starlink-mobile-is-on-its-way-to-be-major-carrier/",
+          "date": "2026-10-08T22:29:32",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starship Kicks-Off Next-Generation Starlink",
+          "link": "https://www.satelliteinternet.com/resources/starship-kicks-off-next-generation-starlink/",
+          "date": "2026-09-30T17:31:17",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "The 10 Small Towns with the Fastest and Slowest Rural Internet 2026",
+          "link": "https://www.satelliteinternet.com/resources/10-small-towns-with-the-fastest-and-slowest-rural-internet-2026/",
+          "date": "2026-09-29T19:36:05",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink Quietly Expands Free Mini Rentals Beyond the Max Plan",
+          "link": "https://www.satelliteinternet.com/resources/starlink-mini-free-rental-expansion/",
+          "date": "2026-09-22T17:46:51",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "When Can We Realistically Expect Amazon Leo?",
+          "link": "https://www.satelliteinternet.com/resources/amazon-leo-satellite-internet-timeline/",
+          "date": "2026-09-17T17:15:27",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "SpaceX Offers Louisiana Neighbors Discounted Starlink Internet",
+          "link": "https://www.satelliteinternet.com/resources/starlink-louisiana-discount/",
+          "date": "2026-08-26T21:28:05",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Hughesnet Enters Bankruptcy: What Customers Need to Know About Their Internet",
+          "link": "https://www.satelliteinternet.com/resources/hughesnet-enters-bankruptcy/",
+          "date": "2026-08-04T22:29:46",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink Changes Course With Rentals Going Back to $0",
+          "link": "https://www.satelliteinternet.com/resources/starlink-rental/",
+          "date": "2026-07-20T16:14:17",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink V5 Has Arrived. Here’s How to Get The Newest Dish",
+          "link": "https://www.satelliteinternet.com/resources/starlink-v5-dish/",
+          "date": "2026-07-16T16:45:11",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink Confirms Next-Generation Dishes are Launching Soon",
+          "link": "https://www.satelliteinternet.com/resources/new-starlink-mini/",
+          "date": "2026-07-14T15:29:00",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "SpaceX Brings Huge Starlink Discounts to Memphis Amid Data Center Controversy",
+          "link": "https://www.satelliteinternet.com/resources/starlink-discount-memphis-data-center/",
+          "date": "2026-07-01T22:35:48",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink Mobile: Everything We Know About SpaceX’s Satellite Cell Service",
+          "link": "https://www.satelliteinternet.com/resources/starlink-mobile/",
+          "date": "2026-06-30T22:05:44",
+          "issues": [
+            "webp-inline-image"
+          ]
+        }
+      ],
+      "skipped": [
+        {
+          "title": "How to Set Up Your New Starlink Mini",
+          "why": "title: ^how to\\b"
+        },
+        {
+          "title": "Can You Work Remotely With the Starlink Mini? A Complete Guide",
+          "why": "title: ^can (you|i)\\b"
+        },
+        {
+          "title": "How to Power the Starlink Mini for Ultimate Off the Grid Internet",
+          "why": "title: ^how to\\b"
+        },
+        {
+          "title": "Cheapest Satellite Internet Plans of 2026 (Under $50/Mo.)",
+          "why": "title: ^cheapest\\b"
+        },
+        {
+          "title": "Starlink’s 2026 Holiday Promo Returns With 50% Off",
+          "why": "title: % off"
+        },
+        {
+          "title": "Viasat Support Doesn’t Stop After Installation",
+          "why": "blocklisted"
+        },
+        {
+          "title": "How to Secure Your Rural Property With Satellite and 5G Internet",
+          "why": "title: ^how to\\b"
+        },
+        {
+          "title": "Can You Game on Starlink? A Hands-On Guide for Casual and Competitive Players",
+          "why": "title: ^can (you|i)\\b"
+        },
+        {
+          "title": "Starlink Speed Test",
+          "why": "title: speed test$"
+        },
+        {
+          "title": "Satellite Phone vs. Direct-to-Cell Smartphone: Which Do You Need Off the Grid? (2026)",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Best RV Internet Options (2026): Starlink, T-Mobile, & TravlFi Compared",
+          "why": "title: ^best\\b"
+        },
+        {
+          "title": "Best Satellite Phones for Hiking and Off-Grid Travel (2026)",
+          "why": "title: ^best\\b"
+        },
+        {
+          "title": "Is Starlink Worth It in the City? Urban & Suburban Guide",
+          "why": "title: ^is .* worth\\b"
+        },
+        {
+          "title": "Starlink vs. Fiber: Which is Better for Your Home in 2026?",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "What to Consider When Comparing Satellite Internet Plan Costs",
+          "why": "title: ^what to consider\\b"
+        },
+        {
+          "title": "Starlink vs. Viasat: How Do LEO and GEO Satellite Internet Compare?",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink Mini vs. Standard (2026): Price, Speed & Which to Buy",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Earn Income With Your Starlink With Community Share",
+          "why": "title: ^earn\\b"
+        },
+        {
+          "title": "Best Internet for Boats: Starlink Roam vs. Maritime & 5G Alternatives",
+          "why": "title: ^best\\b"
+        },
+        {
+          "title": "Mint Mobile MINTernet vs. T-Mobile 5G Home Internet: Which Wireless Provider Wins?",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink Is Now Paying Customers Cash to Refer a Friend",
+          "why": "title: \\brefer"
+        },
+        {
+          "title": "How to Get Free Starlink Service After a Natural Disaster",
+          "why": "title: ^how to\\b"
+        },
+        {
+          "title": "Viasat Business Satellite Internet Review",
+          "why": "title: \\breview$; link: /providers/"
+        },
+        {
+          "title": "Starlink Roam vs. Starlink Residential: Which Plan Fits Your Lifestyle?",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink Satellite Dish Guide: What Dish Do I Have?",
+          "why": "title: \\bguide\\b"
+        },
+        {
+          "title": "Can I Travel Internationally With Starlink? Roam’s New 2026 Travel Policy Explained",
+          "why": "title: ^can (you|i)\\b"
+        },
+        {
+          "title": "Can You Use Starlink Mini While Driving? We Tested It",
+          "why": "title: ^can (you|i)\\b"
+        },
+        {
+          "title": "Top 9 States with the Most Bigfoot Sightings",
+          "why": "too old"
+        },
+        {
+          "title": "2026 RV Connectivity Report: Survey Reveals Surprising Mobile Internet Trends on the Road",
+          "why": "too old"
+        },
+        {
+          "title": "Viasat vs. T-Mobile 5G Home Internet",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "SpaceX Has Gone Public. Here’s What It Actually Means for Your Starlink",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Professional Installations: Price and Availability",
+          "why": "too old"
+        },
+        {
+          "title": "The Best Portable Wi-Fi Options",
+          "why": "too old"
+        },
+        {
+          "title": "FCC Grants Amazon Leo a Lifeline on Satellite Rollout",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Roam vs T-Mobile AWAY: Real Off-Grid Tests",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "My T-Mobile AWAY RV Review: Is the $110 Plan Worth It?",
+          "why": "too old"
+        },
+        {
+          "title": "Blue Origin Explosion Upends Launch Strategy for Amazon Leo",
+          "why": "too old"
+        },
+        {
+          "title": "Frontier vs. Spectrum",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Troubleshooting Your Satellite Internet Connection",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink 2026 Price Increase: New Costs for Residential and Roam Customers",
+          "why": "too old"
+        },
+        {
+          "title": "How to Get Cell Service and Internet in National Parks (2026)",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "How to Get Reliable Internet While Backpacking: The Ultimate Starlink Mini Guide",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "T-Mobile RV Internet in 2026: AWAY Plans, Hotspots & T-Satellite",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Unveils an Affordable 300GB Plan for Summer Travel",
+          "why": "too old"
+        },
+        {
+          "title": "Viasat-3 F2 Successfully Deployed: Faster Satellite Internet Speeds Coming in May 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Internet for Seniors",
+          "why": "too old"
+        },
+        {
+          "title": "How to Get Internet at a Cabin: The Ultimate Guide for Rural Getaways",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Best Off-Grid Internet Options",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "How Well Does Zoom Work on Starlink?",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Roadmap 2026: More Changes For More Speed and Capacity",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Drops Prices Further: New $29/Month Promotion Hits Select Residential Areas",
+          "why": "too old"
+        },
+        {
+          "title": "Satellite Internet Statistics 2026: The Space Race to Connect Rural America",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T Expands Access Program to Internet Air: A 5G Lifeline for Rural Homes",
+          "why": "too old"
+        },
+        {
+          "title": "Internet for Low-Income Families",
+          "why": "too old"
+        },
+        {
+          "title": "Can I Use a VPN With Starlink? A Guide for Remote Workers",
+          "why": "too old; title: ^can (you|i)\\b"
+        },
+        {
+          "title": "The Best Rural Internet Providers for Working From Home (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile 5G Home Internet vs. Verizon 5G Home Internet: Which Wireless Provider Wins?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Amazon Leo Acquires Globalstar: What It Means for the Starlink Rival’s Launch Timeline",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T Internet Air vs. T-Mobile Home Internet",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "I Tried Starlink’s New Standby Mode: Back-up Internet for an Insane Price",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile 5G Backup vs. Starlink Standby Mode: Which Backup Plan is Worth the Cost?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "T-Mobile 5G Backup Internet Review: Is the Cost Worth the Peace of Mind?",
+          "why": "too old"
+        },
+        {
+          "title": "Spectrum vs. T-Mobile 5G Home Internet: Which Provider is Right for You?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "The Best Starlink Alternatives for Your Home",
+          "why": "too old"
+        },
+        {
+          "title": "The Best Cheap Internet Plans of 2026",
+          "why": "too old"
+        },
+        {
+          "title": "The Ultimate Guide to Direct-to-Cell Satellite Phone Service: iPhone, T-Satellite, and AST SpaceMobile",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "Rise Internet Review",
+          "why": "too old; title: \\breview$; link: /providers/"
+        },
+        {
+          "title": "Your Complete Guide to iPhone Satellite Features: SOS, Messaging, and Direct-to-Cell (2026)",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "The Importance of Upload Speed for Satellite Internet",
+          "why": "too old"
+        },
+        {
+          "title": "Choosing Your Rural Internet: Starlink vs. High-Speed Wired Connections Like Spectrum",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Unlimited Satellite Internet Has Its Limits",
+          "why": "too old"
+        },
+        {
+          "title": "The Best Rural Internet Providers",
+          "why": "too old"
+        },
+        {
+          "title": "Amazon Leo Doubles Launch Rate In a Race to Get Started in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Can You Game With Starlink? The Ultimate Guide for Rural Players",
+          "why": "too old; title: ^can (you|i)\\b"
+        },
+        {
+          "title": "Understanding Starlink Data Caps: Know Your Internet Usage Limits",
+          "why": "too old"
+        },
+        {
+          "title": "A Guide to Setting Up Guest Wi-Fi on Starlink and T-Mobile",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "SpaceX Drops the Ceiling: How Starlink’s Orbital Shift Will Boost Performance",
+          "why": "too old"
+        },
+        {
+          "title": "How to Transfer Internet Service: Moving Internet Service Guide",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "5 Ways to Boost Your Satellite Internet Speed",
+          "why": "too old"
+        },
+        {
+          "title": "Beyond the Megabit: Why Latency Defines the Rural Internet Experience in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Grounds General Aviation Community with Restrictions and Price Hikes",
+          "why": "too old"
+        },
+        {
+          "title": "Best Internet Speed for Gaming in 2026: Low Latency & High Performance",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "How to Use the Starlink App: Guide to Settings, Features, and Setup",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Starlink Slashes Residential Prices: New $39/Month Promotion Hits Select Areas",
+          "why": "too old"
+        },
+        {
+          "title": "5G from Space: Starlink Mobile Promises Global Broadband for Every Smartphone",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink vs. 5G Home Internet: Which Is Best for You in 2026?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Extend your Satellite Wi-Fi: The Ultimate Guide to Starlink Mesh Networks",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "The Best 5G Home Internet Providers of 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Amazon Leo Nano vs. Starlink Mini: Which Portable Satellite Dish Wins?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "The Best Internet for Truckers: Stay Connected on the Long Haul",
+          "why": "too old"
+        },
+        {
+          "title": "Amazon Leo to Double Network Size, But Needs More Time to Launch",
+          "why": "too old"
+        },
+        {
+          "title": "Viasat vs. Hughesnet: Comparing The Two Legacy Satellite Connections",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Best Internet Providers with No Credit Check",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "How Fast Is Amazon Leo? Speed, Latency, and Starlink Comparison",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Congestion Charge Up to $1,500. When Will Capacity Increase?",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Roadmap 2026: When is Gigabit Speed Arriving?",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Mini Price Slashed to $199",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Starts 2026 With MAX and More New Plans",
+          "why": "too old"
+        },
+        {
+          "title": "What Phone Do I Need To Use T-Satellite?",
+          "why": "too old"
+        },
+        {
+          "title": "How to Sell or Buy a Used Starlink Kit in 2026: A Step-by-Step Guide",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Everything We Know About Amazon Leo’s Mobile Satellite Internet",
+          "why": "too old"
+        },
+        {
+          "title": "The Best Farm Wi-Fi Solutions (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "The Best Satellite Internet Providers of 2026",
+          "why": "too old"
+        },
+        {
+          "title": "How Much Will Amazon Leo Cost?",
+          "why": "too old"
+        },
+        {
+          "title": "What to Know About the Amazon Leo Beta",
+          "why": "too old"
+        },
+        {
+          "title": "Amazon Leo vs. Starlink",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink vs. T-Mobile: What is the Better Rural Internet Solution",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink Mini Black Friday Sale For $229",
+          "why": "too old"
+        },
+        {
+          "title": "Hughesnet to Turn Customers to Starlink. Everything We Know",
+          "why": "too old"
+        },
+        {
+          "title": "What To Know About the Amazon Leo Beta",
+          "why": "too old"
+        },
+        {
+          "title": "What Is Satellite Internet?",
+          "why": "too old"
+        },
+        {
+          "title": "Viasat Internet Review: Reliable Internet for Rural Situations",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink: Download a Critical Update, or Risk Bricking Your Dish",
+          "why": "too old"
+        },
+        {
+          "title": "Your Guide to Gaming with Satellite Internet",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "VoIP Solutions for Rural Living: Clear & Reliable Phone Service Over Satellite Internet",
+          "why": "too old"
+        },
+        {
+          "title": "What is Eutelsat OneWeb Satellite Internet?",
+          "why": "too old"
+        },
+        {
+          "title": "How to Keep Snow Off Your Starlink and Other Satellite Dishes",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Starlink Is Now the Cheapest in U.S. It’s Ever Been",
+          "why": "too old"
+        },
+        {
+          "title": "Project Kuiper: Amazon’s Satellite Internet Provider",
+          "why": "too old; link: /providers/"
+        },
+        {
+          "title": "Spectrum vs. AT&T Fiber: Is Spectrum Internet Better?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink vs. Spectrum: Is Satellite or Cable Better?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Satellite TV and Internet Bundles: Everything You Need To Know",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Dishes Are Half Off Nationwide, Monthly Plans Also Discounted",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Replaces Free Pause Option With $5 Standby Mode",
+          "why": "too old"
+        },
+        {
+          "title": "Viasat Introduces Budget-Friendly Plan For Low Data Users",
+          "why": "too old"
+        },
+        {
+          "title": "AT&T Internet Air (5G Home Internet) Review",
+          "why": "too old; title: \\breview$"
+        },
+        {
+          "title": "New Hughesnet Lite Plan Makes Satellite Internet Economical",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Begins Charging an Extra $500 to $1,000 in High-Demand Areas",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile’s Starlink Satellite Service Launches July 23",
+          "why": "too old"
+        },
+        {
+          "title": "How and Where To Get Starlink for $15 per Month",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Free Dish Program Coming to an End",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink’s New Performance Dish is Faster, Sturdier, and Pricier",
+          "why": "too old"
+        },
+        {
+          "title": "How to Get Wi-Fi for Camping and RV",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "T-Mobile Starlink Gets a Price Drop to Lure Rival’s Customers",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Is Now Offering Free Satellite Dishes in Dozens of States",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink’s Congestion Fee More than Doubles in Several Cities",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Restricts Roam Customers in Congested Areas",
+          "why": "too old"
+        },
+        {
+          "title": "New Starlink Equipment Could Be on the Horizon",
+          "why": "too old"
+        },
+        {
+          "title": "Get Starlink for $149 In These States",
+          "why": "too old"
+        },
+        {
+          "title": "Get Reliable Connectivity with Verizon RV Internet",
+          "why": "too old"
+        },
+        {
+          "title": "What Starlink’s New Pricing, Data Caps Mean for Priority Customers",
+          "why": "too old"
+        },
+        {
+          "title": "Is Starlink’s Newest $10 Satellite Internet Plan Worth It?",
+          "why": "too old; title: ^is .* worth\\b"
+        },
+        {
+          "title": "AT&T, Verizon Customers Can Get Starlink Cell Service For a Year",
+          "why": "too old"
+        },
+        {
+          "title": "When Will Starlink Rival Project Kuiper Be Available?",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Waitlist Expands Again. How Long Before You Can Buy One",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink vs. Hughesnet: Which Satellite Internet Provider Is Best?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "We’ve Tested The T-Mobile Starlink Beta: Here’s What We Found",
+          "why": "too old"
+        },
+        {
+          "title": "Pickup a Starlink Mini for $499 Until April",
+          "why": "too old"
+        },
+        {
+          "title": "Everything We Know About Starlink Direct to Cell: How to Get It",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Direct to Cell Beta Launches on iPhone—How to Sign Up",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Kills Portability—Should Longtime Customers Change Plans or Pay More?",
+          "why": "too old"
+        },
+        {
+          "title": "What to Expect From Your Viasat Installation",
+          "why": "too old"
+        },
+        {
+          "title": "How I Installed Starlink Internet in Under 30 Minutes",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Direct to Cell Beta Just Launched – Who Can Join, and How to Register",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Direct to Cell Available for Free to L.A. Residents",
+          "why": "too old"
+        },
+        {
+          "title": "What Are Starlink Trains and How Do You See Them?",
+          "why": "too old"
+        },
+        {
+          "title": "Free Starlink for Those Affected by L.A. Wildfires",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink vs. Verizon 5G Home Internet: Which is the Better Choice?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink and T-Mobile Direct To Cell Beta Test is Here. Here’s How to Sign Up",
+          "why": "too old"
+        },
+        {
+          "title": "How Much Internet Data Do I Need? A Comprehensive Guide",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "Best 4G LTE Home Internet Providers",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Starlink Direct to Cell Gets the Green Light. Here’s When You Can Use It",
+          "why": "too old"
+        },
+        {
+          "title": "Best Hughesnet Internet Deals, Discounts, Specials, and More",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Starlink vs. Xfinity",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink Finally Has A Support Phone Number, Call Here",
+          "why": "too old"
+        },
+        {
+          "title": "Your Guide to Streaming with Satellite Internet",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "Starlink Sold Out. Waitlist Returns for U.S. Customers in Congested Areas",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Users Targeted By Scams: Here’s How to Protect Your Data",
+          "why": "too old"
+        },
+        {
+          "title": "Satellite vs. 5G Internet",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Best Prepaid Internet Options",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "How to Add Data to Viasat Internet for Faster Speeds",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "How to Set Up Wi-Fi on Satellite Internet",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Best Wireless Internet Providers",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Satellite Internet vs. DSL: Which is Better?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "It’s Easier Than Ever to Try, Buy, and Return Starlink",
+          "why": "too old"
+        },
+        {
+          "title": "How to Return Your Starlink For a Full Refund",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Internet Options for American Indian Lands",
+          "why": "too old"
+        },
+        {
+          "title": "Free Starlink Service in Region Devastated by Hurricanes Helene and Milton",
+          "why": "too old"
+        },
+        {
+          "title": "How to Use Free Starlink Direct to Cell in N. Carolina and Florida",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "How Much Does Starlink Cost?",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Mini is Now Available Everywhere. Here’s How to Get it.",
+          "why": "too old"
+        },
+        {
+          "title": "Is Starlink Available In Your Area?",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Roam Increases in Price But Adds Big Features",
+          "why": "too old"
+        },
+        {
+          "title": "Hughesnet Business Internet Review",
+          "why": "too old; title: \\breview$; link: /providers/"
+        },
+        {
+          "title": "Starlink Cracks Down on Usage in Unauthorized Countries",
+          "why": "too old"
+        },
+        {
+          "title": "How to Get the New Starlink Family Plan",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "How to Use Your Own Router with Starlink Internet",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Eutelsat OneWeb vs. Starlink: Comparing Satellite Internet Providers",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Starlink Mobility: Unleashing Satellite Internet on the Move",
+          "why": "too old"
+        },
+        {
+          "title": "Starlink Just Launched New Enterprise Kits for Better Business Internet",
+          "why": "too old"
+        },
+        {
+          "title": "How Much Internet Speed Do I Need?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Wi-Fi Boosters and Extenders for Your RV",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "T-Mobile AWAY is Finally Available, Here’s How to Get It",
+          "why": "too old"
+        },
+        {
+          "title": "How to Stop Buffering: Learn to Prevent Internet Video Buffering Issues",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Starlink Mini Now Available for All in the U.S.",
+          "why": "too old"
+        },
+        {
+          "title": "How to Use Your Mobile Phone for Home Internet",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Starlink Mini a More Affordable and Portable Satellite Internet",
+          "why": "too old"
+        },
+        {
+          "title": "How to Extend Your Wi-Fi Signal",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Best RV Satellite Dishes for RVs and Tailgating",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Mint Mobile Review: Plans, prices, and customer satisfaction",
+          "why": "too old; link: /providers/"
+        },
+        {
+          "title": "Starlink quietly doubles the price of its Mobile-Global plan",
+          "why": "too old"
+        },
+        {
+          "title": "Hughesnet Troubleshooting: How to Fix Hughesnet Problems and Connection Issues",
+          "why": "too old; link: /providers/"
+        },
+        {
+          "title": "ACP Poised to Expire as Rural Internet Prices Rise",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile Unveils New Internet Plan Every RVer Should Check Out",
+          "why": "too old"
+        },
+        {
+          "title": "How Much Does Satellite Internet Cost?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Satellite Internet for Business",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Verizon 5G Home Internet vs. AT&T Internet Air",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Viasat Unleashed Ditches Contracts and Data Caps",
+          "why": "too old"
+        },
+        {
+          "title": "T-Mobile Home Internet vs. AT&T Internet Air vs. Verizon 5G Home Internet",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Hughesnet vs. T-Mobile Home Internet",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Straight Talk Home Internet Review",
+          "why": "too old; title: \\breview$"
+        },
+        {
+          "title": "Where is T-Mobile 5G Home Internet Available?",
+          "why": "too old"
+        },
+        {
+          "title": "DISH vs. DIRECTV: Compare Your Best Satellite TV Providers",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Best Satellite TV Providers and Plans",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Best Security Cameras That Don’t Need Wi-Fi",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "T-Mobile Home Internet Customer Service",
+          "why": "too old"
+        },
+        {
+          "title": "What is 6G and When is it Coming?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Unlimited Wireless Internet Plans",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "What Is 5G – and How Will It Improve Rural Internet?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Alternatives to Cable TV",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Pros and Cons of Satellite Internet Service",
+          "why": "too old"
+        },
+        {
+          "title": "How Does Weather Affect Internet Service?",
+          "why": "too old"
+        },
+        {
+          "title": "Unlimited Internet for Rural Areas",
+          "why": "too old"
+        },
+        {
+          "title": "Is 5G Dangerous?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Unlimited Hotspot Plans",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "What Is Network Congestion?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Routers and Modems for Satellite Internet",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "The Best Cable Internet Providers for Rural Areas",
+          "why": "too old"
+        },
+        {
+          "title": "How To Get Portable Wi-Fi for Traveling",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "What Is Data Roaming?",
+          "why": "too old"
+        },
+        {
+          "title": "Mint Mobile vs. T-Mobile",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How to Choose a Router",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Mint Mobile vs. Visible",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Ultra Mobile Review",
+          "why": "too old; title: \\breview$"
+        },
+        {
+          "title": "Where Is Verizon 5G Home Internet Available?",
+          "why": "too old"
+        },
+        {
+          "title": "Boost Mobile Review",
+          "why": "too old; title: \\breview$; link: /providers/"
+        },
+        {
+          "title": "Best Outdoor Wi-Fi Extenders",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "The 10 Small Towns with the Most and Least Improved Rural Internet",
+          "why": "too old"
+        },
+        {
+          "title": "How To Get Farm Internet: Farm Wi-Fi Extenders, Asus AiMesh, and More",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "How to Reduce Zoom Data Usage",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "What Are the New Satellite Internet Providers?",
+          "why": "too old"
+        },
+        {
+          "title": "How to Get Wi-Fi for Cars",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "States with the Most UFO Sightings",
+          "why": "too old"
+        },
+        {
+          "title": "What Is the Internet and How Does It Work?",
+          "why": "too old"
+        },
+        {
+          "title": "Belt and Road Initiative: Satellite Internet Review",
+          "why": "too old; title: \\breview$; link: /providers/"
+        },
+        {
+          "title": "What’s a Good Internet Speed?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Satellite Dishes",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Telesat Internet Review: Launch date, prices, and what it means for you",
+          "why": "too old; link: /providers/"
+        },
+        {
+          "title": "How Much Data Does Zoom Use?",
+          "why": "too old"
+        },
+        {
+          "title": "Satellite Phones vs. Cell Phones: Which One Should You Get?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Set Up Internet in Your RV",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "What is a satellite phone?",
+          "why": "too old"
+        },
+        {
+          "title": "The Best Garmin inReach Devices",
+          "why": "too old"
+        },
+        {
+          "title": "What Is the Digital Divide?",
+          "why": "too old"
+        },
+        {
+          "title": "Best Mobile Hotspot Devices and Plans",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Why Is My Viasat Internet Not Working? Viasat Outages, Connection Issues, and More",
+          "why": "too old"
+        },
+        {
+          "title": "Hughesnet Installation Guide",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "Your Guide to Internet Data Caps: How to Stay Within Your Limits",
+          "why": "too old; title: \\bguide\\b"
+        },
+        {
+          "title": "How to Check If Your Internet Is Being Throttled",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Best DSL Internet for Rural Areas",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Best Satellite TV Receivers",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Twigby Mobile Review",
+          "why": "too old; title: \\breview$"
+        },
+        {
+          "title": "DISH Anywhere App Review",
+          "why": "too old; title: \\breview$"
+        },
+        {
+          "title": "Visible Wireless Unlimited Mobile Plan Review",
+          "why": "too old; title: \\breview$; link: /providers/"
+        },
+        {
+          "title": "How much mobile data do I need?",
+          "why": "too old"
+        },
+        {
+          "title": "Low-Earth Orbit Satellites",
+          "why": "too old"
+        },
+        {
+          "title": "How to Get Satellite TV for Your RV",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Best Cell Phone Boosters for Your Home, RV, or Car",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "How to Pause Your DISH or DIRECTV Service",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "Best TV Antennas for Rural Areas",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Best State for Van Lifers",
+          "why": "too old; title: ^best\\b"
+        },
+        {
+          "title": "Mobile Hotspot vs. Satellite Internet: Which One Should You Get?",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "The 10 Small Towns with the Most and Least Improved Rural Internet",
+          "why": "too old"
+        },
+        {
+          "title": "The Most Googled Thanksgiving Recipe by State",
+          "why": "too old"
+        },
+        {
+          "title": "Can I Pause My Internet Service?",
+          "why": "too old; title: ^can (you|i)\\b"
+        },
+        {
+          "title": "DIRECTV Customer Service",
+          "why": "too old; link: /providers/"
+        },
+        {
+          "title": "How to Get Satellite TV on Your Boat",
+          "why": "too old; title: ^how to\\b"
+        },
+        {
+          "title": "2021 Social Media Report: Which Apps Can’t Americans Live Without?",
+          "why": "too old"
+        },
+        {
+          "title": "The Homework Gap Exposed: The 10 Worst and Best States for Remote Learning",
+          "why": "too old"
+        },
+        {
+          "title": "Bridging the Digital Divide: Analyzing FCC Broadband Expansion Funding by State",
+          "why": "too old"
+        },
+        {
+          "title": "The Best 5 Wi-Fi Boosters",
+          "why": "too old"
+        },
+        {
+          "title": "How Much Data Does Netflix Use?",
+          "why": "too old"
+        }
+      ],
+      "validation": {
+        "errs": [],
+        "warns": [
+          "item 1 thumbnail is WebP",
+          "item 2 thumbnail is WebP",
+          "item 3 thumbnail is WebP",
+          "item 4 thumbnail is WebP",
+          "item 5 thumbnail is WebP",
+          "item 6 thumbnail is WebP",
+          "item 7 thumbnail is WebP",
+          "item 8 thumbnail is WebP",
+          "item 9 thumbnail is WebP",
+          "item 10 thumbnail is WebP",
+          "item 11 thumbnail is WebP",
+          "item 12 thumbnail is WebP",
+          "item 13 thumbnail is WebP",
+          "item 14 thumbnail is WebP",
+          "item 15 thumbnail is WebP",
+          "item 16 thumbnail is WebP",
+          "item 17 thumbnail is WebP",
+          "item 18 thumbnail is WebP"
+        ],
+        "bytes": 108348,
+        "items": 18
+      }
+    }
+  }
+}
