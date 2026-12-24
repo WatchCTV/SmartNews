@@ -1,0 +1,12 @@
+{
+  "name": "clearlink-smartnews-feeds",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@xmldom/xmldom": "^0.9.5",
+    "linkedom": "^0.18.5"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "pagesBase": "https://watchctv.github.io/SmartNews",
+  "sites": [
+    {
+      "key": "ctv",
+      "out": "ctv.xml",
+      "note": "Preview of the refreshed CTV feed. The live feed SmartNews ingests is feed.xml (built by fetch-feed.yml). Swap after review.",
+      "base": "https://www.cabletv.com",
+      "title": "CableTV.com",
+      "link": "https://www.cabletv.com/category/news",
+      "description": "Entertainment news",
+      "copyright": "© Clearlink. All rights reserved.",
+      "defaultAuthor": "CableTV.com Staff",
+      "logoUrl": "https://raw.githubusercontent.com/WatchCTV/SmartNews/main/CableTV.com%20RSS%20Logo%20Header.png",
+      "ttl": 30,
+      "maxAgeDays": 30,
+      "maxItems": 50,
+      "includeCategories": [3557],
+      "excludeCategories": [29516, 29546, 29583, 25558],
+      "excludeTitlePatterns": [
+        "^how to watch", "^where to watch", "\\bdeals?\\b", "gift cards?", "\\bsave\\b", "\\$\\d+ (in )?savings", "reward card", "\\bpromo\\b", "% off", "^(get|keep) your\\b", "fiber-powered", "\\bholiday season with\\b"
+      ],
+      "excludeLinkPatterns": ["/lp/"],
+      "allowSlugs": [],
+      "blockSlugs": []
+    },
+    {
+      "key": "hsi",
+      "out": "hsi.xml",
+      "base": "https://www.highspeedinternet.com",
+      "title": "HighSpeedInternet.com",
+      "link": "https://www.highspeedinternet.com/resources",
+      "description": "Internet data and news",
+      "copyright": "© Clearlink. All rights reserved.",
+      "defaultAuthor": "HighSpeedInternet.com Staff",
+      "logoFromHomepage": { "selector": "header svg, svg", "minAspect": 3 },
+      "ttl": 60,
+      "maxAgeDays": 180,
+      "maxItems": 50,
+      "includeCategories": [20783, 20803, 20647],
+      "excludeCategories": [20767, 21068, 20925, 20853, 7631, 20655, 20799, 20801, 20742, 20744, 7633],
+      "excludeTitlePatterns": [
+        "^(get|save|celebrate)\\b", "\\$\\d+(\\.\\d+)?\\s*(/mo|per month)", "\\bdeals?\\b", "^is .* down\\??$", "^what is\\b", "^best\\b", "^how good is\\b", "\\boffers?\\b.*\\$"
+      ],
+      "excludeLinkPatterns": ["/es/", "/recursos/"],
+      "allowSlugs": [],
+      "blockSlugs": []
+    },
+    {
+      "key": "si",
+      "out": "si.xml",
+      "base": "https://www.satelliteinternet.com",
+      "title": "SatelliteInternet.com",
+      "link": "https://www.satelliteinternet.com/resources/",
+      "description": "Satellite internet news",
+      "copyright": "© Clearlink. All rights reserved.",
+      "defaultAuthor": "SatelliteInternet.com Staff",
+      "logoSvgUrl": "https://www.satelliteinternet.com/app/uploads/2021/05/logo-dark.svg",
+      "ttl": 60,
+      "maxAgeDays": 180,
+      "maxItems": 50,
+      "includeCategories": [],
+      "excludeCategories": [9713],
+      "excludeTitlePatterns": [
+        "^how to\\b", "^best\\b", "^can (you|i)\\b", "\\bvs\\.?\\s", "^cheapest\\b", "^what to consider\\b", "^is .* worth\\b", "speed test$", "\\breview$", "\\bguide\\b", "% off", "\\bpromos?\\b", "\\brefer", "^earn\\b"
+      ],
+      "excludeLinkPatterns": ["/providers/", "/lp/"],
+      "allowSlugs": [],
+      "blockSlugs": ["viasat-support-doesnt-stop-after-installation"]
+    }
+  ]
+}

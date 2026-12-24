@@ -1,2 +1,51 @@
-# RSS-Feed
-CableTV.com RSS news feed
+# Clearlink SmartNews feeds
+
+SmartFormat 2.2 feeds for SmartNews, built from each site's WordPress REST API and served by GitHub Pages.
+
+| Brand | Feed URL | Status |
+|---|---|---|
+| CableTV.com (live) | https://watchctv.github.io/SmartNews/feed.xml | **Ingested by SmartNews since Dec 2025.** Built by `fetch-feed.yml` (every 6h). |
+| CableTV.com (refreshed) | https://watchctv.github.io/SmartNews/ctv.xml | Preview. Swap in after review (see below). |
+| HighSpeedInternet.com | https://watchctv.github.io/SmartNews/hsi.xml | New — not yet submitted. |
+| SatelliteInternet.com | https://watchctv.github.io/SmartNews/si.xml | New — not yet submitted. |
+
+Build status and every kept/skipped article with the reason: https://watchctv.github.io/SmartNews/ (and `report.json`).
+
+## How it works
+
+`builder/build.mjs` runs hourly (`.github/workflows/build-feeds.yml`):
+
+1. Lists recent posts per site (lightweight REST call, no bodies).
+2. Keeps only news and data journalism using the rules in `builder/config.json` — category include/exclude, title patterns, link patterns, plus `allowSlugs` / `blockSlugs` for one-off overrides.
+3. Pulls full content for the kept posts and cleans it (`builder/src/core.mjs`):
+   - strips WPBakery shortcodes, zip-finder forms, Elementor chrome (breadcrumbs, author boxes, buttons)
+   - unwraps affiliate links (`go.*/aff_c`, `offer_id=`), removes `tel:`/CTA buttons and "See more"/"View Plans" table columns
+   - makes every link and image absolute, keeps only SmartView-safe tags
+4. Writes SmartFormat 2.2 XML with `snf:logo` / `snf:darkModeLogo`, `dc:creator` (real bylines from Yoast), `media:thumbnail`, full text in `content:encoded`.
+5. Validates against the 2.2 spec. **A feed with errors is not published** — the last good file stays up and the run fails so someone notices.
+
+Logos for HSI and SI are rendered from each site's header SVG to 700×100 transparent PNGs on every build (`logos/`).
+
+## Editing what goes in
+
+- Pull one article out: add its slug to that site's `blockSlugs`.
+- Force one in: add its slug to `allowSlugs`.
+- Tune the rules: `excludeTitlePatterns` (case-insensitive regex), `includeCategories` / `excludeCategories` (WP category IDs), `maxAgeDays`.
+
+Push the change to `main`; the workflow rebuilds immediately.
+
+## Swapping CTV to the refreshed feed
+
+After review, either point SmartNews at `ctv.xml`, or keep the URL SmartNews already has by changing the CTV `out` in `builder/config.json` from `ctv.xml` to `feed.xml` and disabling `fetch-feed.yml`.
+
+## Local run
+
+```
+cd builder && npm ci
+node build.mjs            # all sites -> ./public
+node build.mjs hsi        # one site
+node test/mock-run.mjs    # offline self-test
+```
+
+Spec: https://publishers.smartnews.com/hc/en-us/articles/56500436151065-SmartFormat-Specification-Version-2-2
+Note: the hosted validator (sf-validator.smartnews.com) was redirecting to smartnews.com as of Dec 2026, so validation is done in-repo.
