@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-25T17:46:20.589Z",
+  "built": "2026-12-25T22:55:42.591Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -241,15 +241,6 @@
             "webp-inline-image",
             "webp-inline-image"
           ]
-        },
-        {
-          "title": "Are Media Mergers Good for TV Fans? The Hidden Truth Behind Modern Streaming.",
-          "link": "https://www.cabletv.com/news/streaming-mergers-report",
-          "date": "2026-11-25T19:13:32",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
         }
       ],
       "skipped": [
@@ -296,6 +287,10 @@
         {
           "title": "Save $1,000+ On TVs, Internet, And More With These Black Friday 2026 Deals",
           "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Are Media Mergers Good for TV Fans? The Hidden Truth Behind Modern Streaming.",
+          "why": "too old"
         },
         {
           "title": "Peacock’s $2.99 Black Friday Deal Sounds Great — Until You See What’s Missing",
@@ -1374,11 +1369,10 @@
           "item 23 thumbnail is WebP",
           "item 24 thumbnail is WebP",
           "item 25 thumbnail is WebP",
-          "item 26 thumbnail is WebP",
-          "item 27 thumbnail is WebP"
+          "item 26 thumbnail is WebP"
         ],
-        "bytes": 220841,
-        "items": 27
+        "bytes": 197986,
+        "items": 26
       }
     },
     "hsi": {
