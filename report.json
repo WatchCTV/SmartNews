@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-25T10:33:29.291Z",
+  "built": "2026-12-25T17:46:20.589Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -299,7 +299,7 @@
         },
         {
           "title": "Peacock’s $2.99 Black Friday Deal Sounds Great — Until You See What’s Missing",
-          "why": "title: \\bdeals?\\b"
+          "why": "too old; title: \\bdeals?\\b"
         },
         {
           "title": "How One California Bar Is Preparing For The First-Ever NFL Thanksgiving Eve Game",
