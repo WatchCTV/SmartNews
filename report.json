@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-24T21:59:35.056Z",
+  "built": "2026-12-25T02:35:31.854Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -250,16 +250,6 @@
             "webp-inline-image",
             "webp-inline-image"
           ]
-        },
-        {
-          "title": "How One California Bar Is Preparing For The First-Ever NFL Thanksgiving Eve Game",
-          "link": "https://www.cabletv.com/news/nfl-thanksgiving-eve-game-bars-restaurants",
-          "date": "2026-11-24T22:43:53",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
         }
       ],
       "skipped": [
@@ -310,6 +300,10 @@
         {
           "title": "Peacock’s $2.99 Black Friday Deal Sounds Great — Until You See What’s Missing",
           "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "How One California Bar Is Preparing For The First-Ever NFL Thanksgiving Eve Game",
+          "why": "too old"
         },
         {
           "title": "Despite 2026 Price Hikes, Disney+ and Hulu Just Dropped a $5 Black Friday Deal",
@@ -1381,11 +1375,10 @@
           "item 24 thumbnail is WebP",
           "item 25 thumbnail is WebP",
           "item 26 thumbnail is WebP",
-          "item 27 thumbnail is WebP",
-          "item 28 thumbnail is WebP"
+          "item 27 thumbnail is WebP"
         ],
-        "bytes": 228099,
-        "items": 28
+        "bytes": 220841,
+        "items": 27
       }
     },
     "hsi": {
