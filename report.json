@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-26T09:59:15.120Z",
+  "built": "2026-12-26T16:25:29.118Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -1595,12 +1595,6 @@
           "link": "https://www.highspeedinternet.com/resources/rocket-lab-to-acquire-iridium",
           "date": "2026-07-06T17:39:04",
           "issues": []
-        },
-        {
-          "title": "What Is the Digital Divide?",
-          "link": "https://www.highspeedinternet.com/resources/what-is-the-digital-divide",
-          "date": "2026-06-29T13:16:39",
-          "issues": []
         }
       ],
       "skipped": [
@@ -1947,6 +1941,10 @@
         {
           "title": "What Is the Spectrum One Bundle?",
           "why": "title: ^what is (the )?(xfinity|spectrum|verizon|at&t|t-mobile|cox|starlink|frontier|optimum)\\b"
+        },
+        {
+          "title": "What Is the Digital Divide?",
+          "why": "too old"
         },
         {
           "title": "How To Get Low-Income Internet through Kinetic",
@@ -2684,8 +2682,8 @@
           "item 35 thumbnail is WebP",
           "item 36 thumbnail is WebP"
         ],
-        "bytes": 435797,
-        "items": 37
+        "bytes": 422102,
+        "items": 36
       }
     },
     "si": {
