@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-27T07:15:57.735Z",
+  "built": "2026-12-27T14:39:29.012Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -282,7 +282,7 @@
         },
         {
           "title": "Best Black Friday Streaming Deals for 2026: Save on Disney+, HBO Max, Paramount+, and More",
-          "why": "title: \\bdeals?\\b"
+          "why": "too old; title: \\bdeals?\\b"
         },
         {
           "title": "Save $1,000+ On TVs, Internet, And More With These Black Friday 2026 Deals",
