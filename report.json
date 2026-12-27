@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-27T00:49:40.881Z",
+  "built": "2026-12-27T07:15:57.735Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -286,7 +286,7 @@
         },
         {
           "title": "Save $1,000+ On TVs, Internet, And More With These Black Friday 2026 Deals",
-          "why": "title: \\bdeals?\\b"
+          "why": "too old; title: \\bdeals?\\b"
         },
         {
           "title": "Are Media Mergers Good for TV Fans? The Hidden Truth Behind Modern Streaming.",
