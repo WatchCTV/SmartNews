@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-27T19:47:27.126Z",
+  "built": "2026-12-27T23:55:42.764Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -2824,14 +2824,6 @@
           "issues": [
             "webp-inline-image"
           ]
-        },
-        {
-          "title": "Starlink Mobile: Everything We Know About SpaceX’s Satellite Cell Service",
-          "link": "https://www.satelliteinternet.com/resources/starlink-mobile/",
-          "date": "2026-06-30T22:05:44",
-          "issues": [
-            "webp-inline-image"
-          ]
         }
       ],
       "skipped": [
@@ -2942,6 +2934,10 @@
         {
           "title": "Can You Use Starlink Mini While Driving? We Tested It",
           "why": "title: ^can (you|i)\\b"
+        },
+        {
+          "title": "Starlink Mobile: Everything We Know About SpaceX’s Satellite Cell Service",
+          "why": "too old"
         },
         {
           "title": "Top 9 States with the Most Bigfoot Sightings",
@@ -3986,11 +3982,10 @@
           "item 13 thumbnail is WebP",
           "item 14 thumbnail is WebP",
           "item 15 thumbnail is WebP",
-          "item 16 thumbnail is WebP",
-          "item 17 thumbnail is WebP"
+          "item 16 thumbnail is WebP"
         ],
-        "bytes": 102633,
-        "items": 17
+        "bytes": 96220,
+        "items": 16
       }
     }
   }
