@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-28T06:34:24.533Z",
+  "built": "2026-12-28T17:49:56.776Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -244,6 +244,10 @@
         }
       ],
       "skipped": [
+        {
+          "title": "New Year Savings: Free Samsung TV Deal From AT&T",
+          "why": "title: \\bdeals?\\b"
+        },
         {
           "title": "Need a Last-Minute Christmas Gift? Here Are 14 Streaming Gift Cards You Can Send Instantly",
           "why": "title: gift cards?"
@@ -1335,10 +1339,6 @@
         {
           "title": "The Sith List: How to Watch Every Star Wars Movie and Show in Order",
           "why": "too old; excluded category"
-        },
-        {
-          "title": "Kings of the World: How to Watch All the Best Picture Winners of the 1990s",
-          "why": "too old; excluded category"
         }
       ],
       "validation": {
@@ -1936,7 +1936,7 @@
         },
         {
           "title": "How To Get Low-Income Internet Through Mediacom",
-          "why": "excluded category; title: ^how to get low-income"
+          "why": "too old; excluded category; title: ^how to get low-income"
         },
         {
           "title": "What Is the Spectrum One Bundle?",
