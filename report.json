@@ -1,9 +1,19 @@
 {
-  "built": "2026-12-29T18:01:36.802Z",
+  "built": "2026-12-29T23:39:21.728Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
       "items": [
+        {
+          "title": "How Expensive Would A Streaming Service Have to Get Before You’d Cancel? Fans Weigh In",
+          "link": "https://www.cabletv.com/news/how-expensive-can-streaming-get-survey",
+          "date": "2026-12-29T14:00:33",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
         {
           "title": "MyFree DIRECTV Adds More Free Channels In Time for the Holidays",
           "link": "https://www.cabletv.com/news/myfree-directv-new-channels",
@@ -244,6 +254,10 @@
         }
       ],
       "skipped": [
+        {
+          "title": "New Year Savings: Free Samsung TV or Up to $300 in Gift Cards From Frontier",
+          "why": "title: gift cards?"
+        },
         {
           "title": "New Year Savings: Free Samsung TV Deal From AT&T",
           "why": "title: \\bdeals?\\b"
@@ -1331,14 +1345,6 @@
         {
           "title": "10 Best Movies and Shows New to Peacock in March 2026",
           "why": "too old"
-        },
-        {
-          "title": "11 Best ’90s Goosebumps Episodes Ranked: Slappy, Evil Masks, and More",
-          "why": "too old"
-        },
-        {
-          "title": "The Sith List: How to Watch Every Star Wars Movie and Show in Order",
-          "why": "too old; excluded category"
         }
       ],
       "validation": {
@@ -1369,10 +1375,11 @@
           "item 23 thumbnail is WebP",
           "item 24 thumbnail is WebP",
           "item 25 thumbnail is WebP",
-          "item 26 thumbnail is WebP"
+          "item 26 thumbnail is WebP",
+          "item 27 thumbnail is WebP"
         ],
-        "bytes": 197986,
-        "items": 26
+        "bytes": 207301,
+        "items": 27
       }
     },
     "hsi": {
@@ -2690,6 +2697,18 @@
       "feed": "https://watchctv.github.io/SmartNews/si.xml",
       "items": [
         {
+          "title": "How Does Fixed Wireless Internet Work?",
+          "link": "https://www.satelliteinternet.com/resources/how-does-fixed-wireless-work/",
+          "date": "2026-12-28T23:48:57",
+          "issues": []
+        },
+        {
+          "title": "Most Reliable 5G Home Internet: What to Look For Before You Sign Up (2027)",
+          "link": "https://www.satelliteinternet.com/resources/most-reliable-5g-home-internet/",
+          "date": "2026-12-28T23:38:20",
+          "issues": []
+        },
+        {
           "title": "How Long Will Alaska Need to Wait for Affordable Starlink?",
           "link": "https://www.satelliteinternet.com/resources/starlink-alaska-demand-surcharge/",
           "date": "2026-12-22T22:11:17",
@@ -3948,14 +3967,6 @@
           "why": "too old"
         },
         {
-          "title": "The Best 5 Wi-Fi Boosters",
-          "why": "too old"
-        },
-        {
-          "title": "How Much Data Does Netflix Use?",
-          "why": "too old"
-        },
-        {
           "title": "Hughesnet Enters Bankruptcy: What Customers Need to Know About Their Internet",
           "why": "too commercial (16 affiliate links, 4 CTAs)"
         }
@@ -3963,8 +3974,6 @@
       "validation": {
         "errs": [],
         "warns": [
-          "item 1 thumbnail is WebP",
-          "item 2 thumbnail is WebP",
           "item 3 thumbnail is WebP",
           "item 4 thumbnail is WebP",
           "item 5 thumbnail is WebP",
@@ -3977,10 +3986,12 @@
           "item 12 thumbnail is WebP",
           "item 13 thumbnail is WebP",
           "item 14 thumbnail is WebP",
-          "item 15 thumbnail is WebP"
+          "item 15 thumbnail is WebP",
+          "item 16 thumbnail is WebP",
+          "item 17 thumbnail is WebP"
         ],
-        "bytes": 92333,
-        "items": 15
+        "bytes": 108513,
+        "items": 17
       }
     }
   }
