@@ -16,8 +16,8 @@ const DROP = 'script,style,noscript,form,input,select,textarea,button,iframe,svg
   '[data-widget="divider"],[data-widget="page-anchor"],[data-widget="simple-button"],.sandstone-disclaimers,' +
   // WPBakery / HSI zip-code lead-gen blocks
   '.zip-finder,.zip-finder__comp,.find-zip,.input-group';
-const AFFILIATE = /(\/aff_c\b|[?&]offer_id=|^tel:|^mailto:|^sms:|go\.(highspeedinternet|satelliteinternet)\.com)/i;
-const CTA_TEXT = /^(view plans?|see plans?|explore .{0,30}plans?|call \(?\d|call now|order now|shop now|get (this )?deal|check availability|sign up for .{0,20}|enter your zip.*|see more)$/i;
+const AFFILIATE = /(\/aff_c\b|[?&]offer_id=|^tel:|^mailto:|^sms:|go\.(highspeedinternet|satelliteinternet|cabletv)\.com|[?&]tag=[a-z0-9-]+-2\d\b|linksynergy|tkqlhce|jdoqocy|anrdoezrs|dpbolvw|sjv\.io|pxf\.io)/i;
+const CTA_TEXT = /^(view (.{1,25} )?plans?|see (.{1,25} )?plans?|explore .{0,30}plans?|call \(?\d|call now|order now|shop now|get (this )?deal|check availability|sign up( for .{0,20})?|enter your zip.*|see more|(rent|buy|watch|stream)( it| now| free)?( free)? (from|on|with) .{2,30}|start (your )?free trial|try .{2,25} free)$/i;
 const SHORTCODE = /\[\/?(vc_|et_pb_|su_|fusion_)[^\]]*\]/g;
 
 export function stripShortcodes(html) {
@@ -61,7 +61,8 @@ export function cleanBody(doc, opts = {}) {
     host.remove();
   });
 
-  // 3) Affiliate / CTA links: unwrap affiliate links to plain text; remove pure-CTA links.
+  // 3) Affiliate / CTA links: button-styled links are CTAs by definition; unwrap affiliate text links; remove pure-CTA links.
+  root.querySelectorAll('a[class*="button"],a[class*="btn"]').forEach(a => a.remove());
   root.querySelectorAll('a').forEach(a => {
     const href = (a.getAttribute('href') || '').trim();
     const txt = a.textContent.replace(/\s+/g, ' ').trim();
@@ -129,7 +130,7 @@ export function cleanBody(doc, opts = {}) {
 
 // How commercial is a raw body? Counted before cleaning so the cleaner can't hide a sales page.
 export function commercialScore(rawHtml) {
-  const aff = (rawHtml.match(/href="[^"]*(\/aff_c\b|[?&](amp;)?offer_id=|go\.(highspeedinternet|satelliteinternet)\.com)/gi) || []).length;
+  const aff = (rawHtml.match(/href="[^"]*(\/aff_c\b|[?&](amp;)?offer_id=|go\.(highspeedinternet|satelliteinternet|cabletv)\.com|[?&](amp;)?tag=[a-z0-9-]+-2\d\b)/gi) || []).length;
   const cta = (rawHtml.replace(/<[^>]+>/g, ' ').match(/\b(view plans|check availability|order (now|online)|call now|shop now|get (this )?deal)\b/gi) || []).length;
   return { aff, cta };
 }

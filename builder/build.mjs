@@ -49,6 +49,22 @@ async function logoFor(site) {
 
 const report = { built: new Date().toISOString(), sites: {} };
 let failed = false;
+const built = {}; // site key -> kept items, reused by combined feeds
+
+async function finalize(site, kept, skipped) {
+  const lastBuild = kept.length ? rfc822(kept[0].p.date_gmt) : new Date().toUTCString().replace('GMT', '+0000');
+  const xml = buildFeed(site, kept.map(k => k.item), lastBuild);
+  // Strict well-formedness check (xmldom), then structural checks (linkedom XML DOM).
+  new XMLParser({ onError: (lvl, msg) => { if (lvl !== 'warning') throw new Error('XML not well-formed: ' + msg); } }).parseFromString(xml, 'text/xml');
+  const v = validateFeed(xml, new LDOMParser().parseFromString(xml, 'text/xml'));
+  // Only replace the published file when the new build is clean; otherwise the last good feed stays up.
+  if (!v.errs.length && kept.length) await writeFile(`${OUT}/${site.out}`, xml);
+  else console.log(`  kept previous ${site.out} (new build had errors)`);
+  report.sites[site.key] = { feed: `${cfg.pagesBase}/${site.out}`, ...(site.sources ? { sources: site.sources } : {}), items: kept.map(k => ({ title: k.p._title, link: k.p.link, date: k.p.date_gmt, from: k.site, issues: k.body.issues })), skipped, validation: v };
+  console.log(`items: ${kept.length}, skipped: ${skipped.length}, bytes: ${v.bytes}`);
+  v.errs.forEach(e => console.log('  ERROR', e)); v.warns.forEach(w => console.log('  warn ', w));
+  if (v.errs.length || !kept.length) failed = true;
+}
 
 for (let site of cfg.sites) {
   if (only.length && !only.includes(site.key)) continue;
@@ -89,6 +105,7 @@ for (let site of cfg.sites) {
     full.sort((a, b) => b.date_gmt.localeCompare(a.date_gmt));
 
     const kept = [];
+    const budget = site.maxBytes ?? 900_000; let used = 4_000; // channel overhead
     for (const p of full) {
       p._title = decode(d0, p.title.rendered).trim();
       const cs = commercialScore(p.content.rendered);
@@ -98,25 +115,43 @@ for (let site of cfg.sites) {
       p._catNames = (p.categories || []).map(c => cats[c]).filter(Boolean);
       const { document } = parseHTML(`<html><body>${stripShortcodes(p.content.rendered)}</body></html>`);
       const body = cleanBody(document, { base: site.base });
-      kept.push({ p, body, item: buildItem(p, body, site) });
+      const item = buildItem(p, body, site);
+      const size = Buffer.byteLength(item);
+      if (used + size > budget) { skipped.push({ title: p._title, why: 'feed size budget reached (~1MB SmartFormat limit)' }); continue; }
+      used += size;
+      kept.push({ p, body, item, site: site.key });
     }
+    built[site.key] = kept;
 
-    const lastBuild = kept.length ? rfc822(kept[0].p.date_gmt) : new Date().toUTCString().replace('GMT', '+0000');
-    const xml = buildFeed(site, kept.map(k => k.item), lastBuild);
-    // Strict well-formedness check (xmldom), then structural checks (linkedom XML DOM).
-    new XMLParser({ onError: (lvl, msg) => { if (lvl !== 'warning') throw new Error('XML not well-formed: ' + msg); } }).parseFromString(xml, 'text/xml');
-    const v = validateFeed(xml, new LDOMParser().parseFromString(xml, 'text/xml'));
-
-    // Only replace the published file when the new build is clean; otherwise the last good feed stays up.
-    if (!v.errs.length && kept.length) await writeFile(`${OUT}/${site.out}`, xml);
-    else console.log(`  kept previous ${site.out} (new build had errors)`);
-    report.sites[site.key] = { feed: `${cfg.pagesBase}/${site.out}`, items: kept.map(k => ({ title: k.p._title, link: k.p.link, date: k.p.date_gmt, issues: k.body.issues })), skipped, validation: v };
-    console.log(`items: ${kept.length}, skipped: ${skipped.length}, bytes: ${v.bytes}`);
-    v.errs.forEach(e => console.log('  ERROR', e)); v.warns.forEach(w => console.log('  warn ', w));
-    if (v.errs.length || !kept.length) failed = true;
+    await finalize(site, kept, skipped);
   } catch (e) {
     console.error(`${site.key} failed:`, e.message); failed = true;
     report.sites[site.key] = { error: e.message };
+  }
+}
+
+// Combined feeds (e.g. Home Internet IQ = HSI + SI): merge already-cleaned items, newest first, deduped, same size budget.
+for (const combo of cfg.combined || []) {
+  if (only.length && !only.includes(combo.key)) continue;
+  console.log(`\n=== ${combo.key} (combined: ${combo.sources.join(' + ')})`);
+  try {
+    const norm = t => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const seen = new Set(), skipped = [], kept = [];
+    const pool = combo.sources.flatMap(k => (built[k] || []).filter(() => report.sites[k] && !report.sites[k].validation?.errs.length))
+      .sort((a, b) => b.p.date_gmt.localeCompare(a.p.date_gmt));
+    let used = 4_000;
+    for (const k of pool) {
+      if (seen.has(norm(k.p._title))) { skipped.push({ title: k.p._title, why: 'duplicate title across brands' }); continue; }
+      const size = Buffer.byteLength(k.item);
+      if (kept.length >= (combo.maxItems || 80) || used + size > (combo.maxBytes ?? 900_000)) { skipped.push({ title: k.p._title, why: 'feed size budget reached (~1MB SmartFormat limit)' }); continue; }
+      seen.add(norm(k.p._title)); used += size; kept.push(k);
+    }
+    const missing = combo.sources.filter(k => !built[k]);
+    if (missing.length) throw new Error(`source feeds not built: ${missing.join(', ')}`);
+    await finalize({ ...combo, logoUrl: `${cfg.pagesBase}/${combo.logo}`, darkLogoUrl: combo.darkLogo ? `${cfg.pagesBase}/${combo.darkLogo}` : undefined }, kept, skipped);
+  } catch (e) {
+    console.error(`${combo.key} failed:`, e.message); failed = true;
+    report.sites[combo.key] = { error: e.message };
   }
 }
 

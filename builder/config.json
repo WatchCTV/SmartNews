@@ -4,29 +4,49 @@
     {
       "key": "ctv",
       "out": "ctv.xml",
-      "note": "Preview of the refreshed CTV feed. The live feed SmartNews ingests is feed.xml (built by fetch-feed.yml). Swap after review.",
+      "note": "Refreshed CTV feed: news + entertainment editorial (rankings, weekly picks, renewals, kids, anime). The live feed SmartNews ingests is feed.xml (fetch-feed.yml); swap after review.",
       "base": "https://www.cabletv.com",
       "title": "CableTV.com",
       "link": "https://www.cabletv.com/category/news",
-      "description": "Entertainment news",
+      "description": "TV, streaming and movie news",
       "copyright": "© Clearlink. All rights reserved.",
       "defaultAuthor": "CableTV.com Staff",
       "logoUrl": "https://raw.githubusercontent.com/WatchCTV/SmartNews/main/CableTV.com%20RSS%20Logo%20Header.png",
       "ttl": 30,
       "maxAgeDays": 30,
-      "maxItems": 50,
+      "maxItems": 60,
       "includeCategories": [
-        3557
+        3557,
+        3554,
+        29543,
+        29538,
+        29542,
+        29539
       ],
       "excludeCategories": [
         29516,
         29546,
         29583,
-        25558
+        25558,
+        7768,
+        7732,
+        29550,
+        29515,
+        7765,
+        29553
       ],
       "excludeTitlePatterns": [
         "^how to watch",
         "^where to watch",
+        "^what channel is",
+        "\\btv guide\\b",
+        "schedule this week",
+        "lineups? this week",
+        "\\bschedule\\b.*how to watch",
+        "plans and pricing",
+        "\\bvs\\.?\\s",
+        "^(?!.*our review).*\\breview\\b",
+        "^best (live|on-demand|tv and internet|streaming services|internet)",
         "\\bdeals?\\b",
         "gift cards?",
         "\\bsave\\b",
@@ -36,15 +56,19 @@
         "% off",
         "^(get|keep) your\\b",
         "fiber-powered",
-        "\\bholiday season with\\b"
+        "\\bholiday season with\\b",
+        "spiciest|steamiest|sexiest",
+        "^your ultimate guide to watching",
+        "^how to use\\b"
       ],
       "excludeLinkPatterns": [
         "/lp/"
       ],
       "allowSlugs": [],
       "blockSlugs": [],
-      "maxAffiliateLinks": 10,
-      "maxCtas": 4
+      "maxAffiliateLinks": 20,
+      "maxCtas": 4,
+      "maxBytes": 900000
     },
     {
       "key": "hsi",
@@ -175,6 +199,26 @@
       ],
       "maxAffiliateLinks": 10,
       "maxCtas": 4
+    }
+  ],
+  "combined": [
+    {
+      "key": "hiq",
+      "out": "home-internet-iq.xml",
+      "title": "Home Internet IQ",
+      "link": "https://www.highspeedinternet.com/resources",
+      "description": "Home internet and tech news",
+      "copyright": "© Clearlink. All rights reserved.",
+      "logo": "logos/hiq.png",
+      "darkLogo": "logos/hiq-dark.png",
+      "ttl": 60,
+      "maxItems": 80,
+      "maxBytes": 900000,
+      "sources": [
+        "hsi",
+        "si"
+      ],
+      "note": "Combined HighSpeedInternet.com + SatelliteInternet.com feed under the Home Internet IQ name (matches the YouTube channel). Items keep their own site links and bylines."
     }
   ]
 }
