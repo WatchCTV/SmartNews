@@ -106,6 +106,10 @@ for (let site of cfg.sites) {
 
     const kept = [];
     const budget = site.maxBytes ?? 900_000; let used = 4_000; // channel overhead
+    // Priority categories (e.g. CTV news) claim the size budget first; the feed itself is re-sorted by date below.
+    const pri = new Set(site.priorityCategories || []);
+    const isPri = p => (p.categories || []).some(c => pri.has(c)) ? 0 : 1;
+    if (pri.size) full.sort((a, b) => isPri(a) - isPri(b) || b.date_gmt.localeCompare(a.date_gmt));
     for (const p of full) {
       p._title = decode(d0, p.title.rendered).trim();
       const cs = commercialScore(p.content.rendered);
@@ -121,6 +125,7 @@ for (let site of cfg.sites) {
       used += size;
       kept.push({ p, body, item, site: site.key });
     }
+    kept.sort((a, b) => b.p.date_gmt.localeCompare(a.p.date_gmt));
     built[site.key] = kept;
 
     await finalize(site, kept, skipped);

@@ -4,7 +4,7 @@
     {
       "key": "ctv",
       "out": "ctv.xml",
-      "note": "Refreshed CTV feed: news + entertainment editorial (rankings, weekly picks, renewals, kids, anime). The live feed SmartNews ingests is feed.xml (fetch-feed.yml); swap after review.",
+      "note": "Refreshed CTV feed: news (budgeted first) + entertainment editorial + How/Where to Watch guides. The live feed SmartNews ingests is feed.xml (fetch-feed.yml); swap after review.",
       "base": "https://www.cabletv.com",
       "title": "CableTV.com",
       "link": "https://www.cabletv.com/category/news",
@@ -14,18 +14,21 @@
       "logoUrl": "https://raw.githubusercontent.com/WatchCTV/SmartNews/main/CableTV.com%20RSS%20Logo%20Header.png",
       "ttl": 30,
       "maxAgeDays": 30,
-      "maxItems": 60,
+      "maxItems": 100,
       "includeCategories": [
         3557,
         3554,
         29543,
         29538,
         29542,
-        29539
+        29539,
+        29546,
+        29540,
+        29545,
+        7767
       ],
       "excludeCategories": [
         29516,
-        29546,
         29583,
         25558,
         7768,
@@ -36,13 +39,6 @@
         29553
       ],
       "excludeTitlePatterns": [
-        "^how to watch",
-        "^where to watch",
-        "^what channel is",
-        "\\btv guide\\b",
-        "schedule this week",
-        "lineups? this week",
-        "\\bschedule\\b.*how to watch",
         "plans and pricing",
         "\\bvs\\.?\\s",
         "^(?!.*our review).*\\breview\\b",
@@ -58,7 +54,6 @@
         "fiber-powered",
         "\\bholiday season with\\b",
         "spiciest|steamiest|sexiest",
-        "^your ultimate guide to watching",
         "^how to use\\b"
       ],
       "excludeLinkPatterns": [
@@ -68,7 +63,10 @@
       "blockSlugs": [],
       "maxAffiliateLinks": 20,
       "maxCtas": 4,
-      "maxBytes": 900000
+      "maxBytes": 900000,
+      "priorityCategories": [
+        3557
+      ]
     },
     {
       "key": "hsi",
@@ -206,7 +204,7 @@
       "key": "iq",
       "out": "internet-iq.xml",
       "title": "Internet IQ",
-      "link": "https://www.highspeedinternet.com/resources",
+      "link": "https://www.highspeedinternet.com/",
       "description": "The smarter way to internet",
       "copyright": "© Clearlink. All rights reserved.",
       "logo": "logos/internet-iq.png",
