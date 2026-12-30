@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-30T19:54:14.494Z",
+  "built": "2026-12-30T20:46:48.804Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -11,6 +11,36 @@
           "from": "ctv",
           "issues": [
             "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "2027 Dakar Rally Brings the Heat With Nightly U.S. Coverage",
+          "link": "https://www.cabletv.com/sports/watch-dakar-rally",
+          "date": "2026-12-30T16:39:38",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "NFL Schedule This Week: Your TV Guide to Every Week 17 Game",
+          "link": "https://www.cabletv.com/sports/nfl-schedule-this-week",
+          "date": "2026-12-30T15:12:28",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch Super Bowl Halftime Show: Time, Channels, and More",
+          "link": "https://www.cabletv.com/sports/watch-super-bowl-halftime-show",
+          "date": "2026-12-29T22:22:11",
+          "from": "ctv",
+          "issues": [
             "webp-inline-image",
             "webp-inline-image"
           ]
@@ -36,6 +66,13 @@
           ]
         },
         {
+          "title": "Where to Watch ‘Pendulum’: Joseph Gordon-Levitt Joins a Sinister Retreat",
+          "link": "https://www.cabletv.com/entertainment/where-to-watch-pendulum",
+          "date": "2026-12-29T18:16:38",
+          "from": "ctv",
+          "issues": []
+        },
+        {
           "title": "How Expensive Would A Streaming Service Have to Get Before You’d Cancel? Fans Weigh In",
           "link": "https://www.cabletv.com/news/how-expensive-can-streaming-get-survey",
           "date": "2026-12-29T14:00:33",
@@ -47,9 +84,62 @@
           ]
         },
         {
+          "title": "How To Watch the 2027 Rose Parade: Start Time, TV Channels, and Streaming",
+          "link": "https://www.cabletv.com/sports/watch-rose-parade",
+          "date": "2026-12-28T21:28:02",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Late-Night TV Show Lineups This Week: Kimmel, Fallon, Meyers, and More (Dec. 28–Jan. 3)",
+          "link": "https://www.cabletv.com/entertainment/late-night-tv-this-week",
+          "date": "2026-12-28T16:59:01",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "Where to Watch ‘The Beekeeper 2’: This Time, the Beekeepers Are the Villains",
+          "link": "https://www.cabletv.com/entertainment/where-to-watch-the-beekeeper-2",
+          "date": "2026-12-26T14:16:47",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "How To Watch the 2027 Golden Globes: Channels, Date, Time, and More",
+          "link": "https://www.cabletv.com/entertainment/watch-the-golden-globes",
+          "date": "2026-12-23T21:22:05",
+          "from": "ctv",
+          "issues": []
+        },
+        {
           "title": "MyFree DIRECTV Adds More Free Channels In Time for the Holidays",
           "link": "https://www.cabletv.com/news/myfree-directv-new-channels",
           "date": "2026-12-23T20:49:55",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch the Premier League on Boxing Day 2026",
+          "link": "https://www.cabletv.com/sports/watch-premier-league-boxing-day",
+          "date": "2026-12-23T17:24:24",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch the Minnesota Wild: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-minnesota-wild",
+          "date": "2026-12-23T16:24:48",
           "from": "ctv",
           "issues": [
             "webp-inline-image",
@@ -69,6 +159,26 @@
           ]
         },
         {
+          "title": "How To Watch Football on Christmas 2026",
+          "link": "https://www.cabletv.com/sports/watch-football-on-christmas",
+          "date": "2026-12-23T04:26:06",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch the 2026 NFL Christmas Games on Netflix",
+          "link": "https://www.cabletv.com/sports/watch-netflix-nfl-christmas",
+          "date": "2026-12-23T03:19:11",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
           "title": "Will There Be Another Season of ‘The Pitt’? Here’s what we know",
           "link": "https://www.cabletv.com/entertainment/the-pitt-season-4-renewal",
           "date": "2026-12-23T00:29:23",
@@ -76,6 +186,22 @@
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch the Anaheim Ducks: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-anaheim-ducks",
+          "date": "2026-12-22T22:58:32",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "How To Watch the Edmonton Oilers: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-edmonton-oilers",
+          "date": "2026-12-22T18:11:10",
+          "from": "ctv",
+          "issues": [
             "webp-inline-image"
           ]
         },
@@ -100,6 +226,13 @@
             "webp-inline-image",
             "webp-inline-image"
           ]
+        },
+        {
+          "title": "Where to Watch ‘Clayface’: VOD, Streaming, and More",
+          "link": "https://www.cabletv.com/entertainment/where-to-watch-clayface",
+          "date": "2026-12-22T14:24:42",
+          "from": "ctv",
+          "issues": []
         },
         {
           "title": "January 2027 Brings a Host of New Anime Titles for the Winter Simulcast Season: Our Picks",
@@ -132,6 +265,27 @@
             "webp-inline-image",
             "webp-inline-image",
             "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch College Football Bowl Games: 2026–27 TV Schedule",
+          "link": "https://www.cabletv.com/sports/watch-college-football-bowl-games",
+          "date": "2026-12-21T16:22:27",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch the College Football Playoff: 2026–27 TV Schedule & Channel Guide",
+          "link": "https://www.cabletv.com/sports/watch-college-football-playoff",
+          "date": "2026-12-21T15:57:21",
+          "from": "ctv",
+          "issues": [
             "webp-inline-image",
             "webp-inline-image"
           ]
@@ -174,9 +328,55 @@
           ]
         },
         {
+          "title": "How To Watch the Phoenix Suns: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-phoenix-suns",
+          "date": "2026-12-18T23:30:11",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "How To Watch the Carolina Hurricanes: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-carolina-hurricanes",
+          "date": "2026-12-18T23:05:23",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "How To Watch the Toronto Raptors: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-toronto-raptors",
+          "date": "2026-12-18T23:01:42",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "How To Watch the Houston Rockets: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-houston-rockets",
+          "date": "2026-12-18T18:08:46",
+          "from": "ctv",
+          "issues": []
+        },
+        {
           "title": "FCC Eases Local TV Ownership Rules — What It Means for TV Fans",
           "link": "https://www.cabletv.com/news/fcc-local-tv-ownership-rules",
           "date": "2026-12-18T18:04:18",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch the Charlotte Hornets: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-charlotte-hornets",
+          "date": "2026-12-18T17:11:22",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "How To Watch the 2026 NCAA Women’s Volleyball Tournament",
+          "link": "https://www.cabletv.com/sports/watch-ncaa-womens-volleyball-tournament",
+          "date": "2026-12-18T16:00:11",
           "from": "ctv",
           "issues": [
             "webp-inline-image",
@@ -207,6 +407,13 @@
           ]
         },
         {
+          "title": "How To Watch the Pittsburgh Penguins: 2026–2027 Season TV Guide",
+          "link": "https://www.cabletv.com/sports/watch-pittsburgh-penguins",
+          "date": "2026-12-17T23:53:56",
+          "from": "ctv",
+          "issues": []
+        },
+        {
           "title": "YouTube TV Adds More Movies to Select Plans",
           "link": "https://www.cabletv.com/news/youtube-tv-sony-movies",
           "date": "2026-12-17T21:49:15",
@@ -216,6 +423,20 @@
             "webp-inline-image",
             "webp-inline-image"
           ]
+        },
+        {
+          "title": "How To Watch the 2026–2027 Brooklyn Nets Season",
+          "link": "https://www.cabletv.com/sports/watch-brooklyn-nets",
+          "date": "2026-12-17T20:51:58",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "How To Watch the Denver Nuggets in 2026–2027",
+          "link": "https://www.cabletv.com/sports/watch-denver-nuggets",
+          "date": "2026-12-17T16:27:02",
+          "from": "ctv",
+          "issues": []
         },
         {
           "title": "Optimum Officially Files For Chapter 11 Bankruptcy: What It Means For Customers and Your Service",
@@ -261,17 +482,6 @@
           ]
         },
         {
-          "title": "The Best Florence Pugh Movies, Ranked by an Expert",
-          "link": "https://www.cabletv.com/entertainment/florence-pugh-movies",
-          "date": "2026-12-16T15:19:51",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
           "title": "Skydance Pulls ‘Star Trek’ Plans From Paramount+, Brings The Sci-Fi Titan Over to HBO Max",
           "link": "https://www.cabletv.com/news/star-trek-on-hbo-max",
           "date": "2026-12-15T23:53:22",
@@ -301,6 +511,13 @@
           "issues": []
         },
         {
+          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
+          "link": "https://www.cabletv.com/entertainment/where-to-watch-werwulf",
+          "date": "2026-12-15T19:56:01",
+          "from": "ctv",
+          "issues": []
+        },
+        {
           "title": "TV Viewing Is Changing, and Fans Have a Lot to Say About It",
           "link": "https://www.cabletv.com/news/tv-viewing-experience-survey",
           "date": "2026-12-15T00:43:56",
@@ -319,19 +536,6 @@
           "issues": []
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Dec. 14–20)",
-          "link": "https://www.cabletv.com/what-to-watch/december-14-2026",
-          "date": "2026-12-14T17:51:07",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
           "title": "Starlink Cuts Rates in Half Through Christmas — Just Watch Out for Surge Pricing After 6 Months",
           "link": "https://www.cabletv.com/news/starlink-holiday-deal-2026",
           "date": "2026-12-11T21:54:27",
@@ -346,6 +550,13 @@
           "title": "WISH-TV and MyINDY-TV 23 Return to DIRECTV After Nearly 7 Years",
           "link": "https://www.cabletv.com/news/wish-tv-back-on-directv",
           "date": "2026-12-11T21:17:30",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "Where to Watch ‘Jumanji: Open World’: The Game Finally Breaks Out Into the Real World",
+          "link": "https://www.cabletv.com/entertainment/where-to-watch-jumanji-open-world",
+          "date": "2026-12-11T15:37:49",
           "from": "ctv",
           "issues": []
         },
@@ -368,33 +579,11 @@
           "issues": []
         },
         {
-          "title": "He’s a Bad MF: The 10 Best Samuel L. Jackson Movies, Ranked",
-          "link": "https://www.cabletv.com/entertainment/samuel-l-jackson-movies-and-tv-shows",
-          "date": "2026-12-10T19:29:59",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
           "title": "MyFree DIRECTV Adds Premium Streaming Add-Ons, no TV Package Needed",
           "link": "https://www.cabletv.com/news/myfree-directv-add-ons",
           "date": "2026-12-10T01:36:42",
           "from": "ctv",
           "issues": []
-        },
-        {
-          "title": "By His Name: The 7 Best Timothée Chalamet Movies and TV Shows",
-          "link": "https://www.cabletv.com/entertainment/timothee-chalamet-movies",
-          "date": "2026-12-10T00:06:25",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
         },
         {
           "title": "Will MLB.TV Subscribers Be Charged for 2027 During the Lockout?",
@@ -413,52 +602,6 @@
           "date": "2026-12-09T16:47:23",
           "from": "ctv",
           "issues": [
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "From Disney Darling to Hollywood Heavyweight: Selena Gomez’s 13 Best Movie and TV Roles, Ranked",
-          "link": "https://www.cabletv.com/entertainment/selena-gomez-movies-and-shows",
-          "date": "2026-12-08T19:36:32",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Dec. 7–13, 2026)",
-          "link": "https://www.cabletv.com/what-to-watch/december-7-2026",
-          "date": "2026-12-07T18:21:28",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "From Drogo to Lobo: The 10 Best Jason Momoa Movies and Shows",
-          "link": "https://www.cabletv.com/entertainment/jason-momoa-movies-and-shows",
-          "date": "2026-12-05T15:33:04",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "Are You Not Entertained?! The 10 Best Russell Crowe Roles",
-          "link": "https://www.cabletv.com/entertainment/russell-crowe-movies-and-tv-shows",
-          "date": "2026-12-05T15:29:27",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
             "webp-inline-image",
             "webp-inline-image"
           ]
@@ -486,28 +629,6 @@
           ]
         },
         {
-          "title": "Tom Cruise’s Best Roles in Movies: Top Ten Most Rewatchable Films",
-          "link": "https://www.cabletv.com/entertainment/best-tom-cruise-roles",
-          "date": "2026-12-03T15:46:06",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "Big Guy, Bigger Chaos: David Harbour’s 10 Best Movies and TV Shows, Ranked",
-          "link": "https://www.cabletv.com/entertainment/david-harbour-movies-and-tv-shows",
-          "date": "2026-12-03T01:20:52",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
           "title": "The Disney+/Hulu “Merger” is Here, But It’s Not What Subscribers Expected.",
           "link": "https://www.cabletv.com/news/disney-plus-live-tv-rollout",
           "date": "2026-12-02T22:06:39",
@@ -517,115 +638,20 @@
             "webp-inline-image",
             "webp-inline-image"
           ]
-        },
-        {
-          "title": "From Princesses to Monsters: The 7 Best Anne Hathaway Movies and TV Shows",
-          "link": "https://www.cabletv.com/entertainment/anne-hathaway-movies-and-tv-shows",
-          "date": "2026-12-02T16:24:17",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "Xfinity Announces Bill Increases for TV, Phone Customers",
-          "link": "https://www.cabletv.com/news/xfinity-price-increase-december-2026",
-          "date": "2026-12-01T23:50:23",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "EuroLeague Basketball Finds US Broadcast Replacement After FanDuel TV Phaseout",
-          "link": "https://www.cabletv.com/news/euroleague-broadcast-rights-yahoo-sports",
-          "date": "2026-12-01T19:05:56",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "Jeremy Allen White’s Best Roles: Top 10, Ranked",
-          "link": "https://www.cabletv.com/entertainment/best-jeremy-allen-white-roles",
-          "date": "2026-12-01T16:29:26",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "The Best New Kids Movies Streaming in December",
-          "link": "https://www.cabletv.com/entertainment/new-kids-movies-to-stream",
-          "date": "2026-12-01T14:30:24",
-          "from": "ctv",
-          "issues": []
         }
       ],
       "skipped": [
         {
-          "title": "Where to Watch ‘Ghosts’: Season 6 Gets a Twice-Weekly Schedule on CBS",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘Surviving a Scandal’: The ABC Docuseries Streams on Disney+ and Hulu",
-          "why": "title: ^where to watch"
-        },
-        {
           "title": "New Year Savings: Fiber Internet Deal Pays Up to $300 Back on New Signups by January 6",
           "why": "title: \\bdeals?\\b"
-        },
-        {
-          "title": "Where to Watch ‘Baywatch’: The New Series Brings Hobie Buchannon Back to FOX",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘The Rockford Files’: David Boreanaz’s Reboot on NBC and Peacock",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘When Calls the Heart’ Season 14: Hope Valley Plans a Wedding",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘Pendulum’: Joseph Gordon-Levitt Joins a Sinister Retreat",
-          "why": "title: ^where to watch"
         },
         {
           "title": "New Year Savings: Free Samsung TV or Up to $300 in Gift Cards From Frontier",
           "why": "title: gift cards?"
         },
         {
-          "title": "Late-Night TV Show Lineups This Week: Kimmel, Fallon, Meyers, and More (Dec. 28–Jan. 3)",
-          "why": "excluded category; title: lineups? this week"
-        },
-        {
           "title": "New Year Savings: Free Samsung TV Deal From AT&T",
           "why": "title: \\bdeals?\\b"
-        },
-        {
-          "title": "Where to Watch ‘NCIS: Sydney’ Season 4: NCIS Returns Down Under",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘The Beekeeper 2’: This Time, the Beekeepers Are the Villains",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "How To Watch the 2027 Golden Globes: Channels, Date, Time, and More",
-          "why": "title: ^how to watch"
-        },
-        {
-          "title": "Where to Watch ‘Ginny & Georgia’ Season 4: The Show’s Shortest Wait Between Seasons",
-          "why": "title: ^where to watch"
         },
         {
           "title": "Need a Last-Minute Christmas Gift? Here Are 14 Streaming Gift Cards You Can Send Instantly",
@@ -636,52 +662,24 @@
           "why": "title: \\bdeals?\\b"
         },
         {
-          "title": "Where to Watch ‘Ahsoka’ Season 2: Hayden Christensen’s Anakin Is Back",
-          "why": "title: ^where to watch"
+          "title": "How To Watch the 2027 Rose Bowl: Wake Forest vs. Texas",
+          "why": "title: \\bvs\\.?\\s"
         },
         {
-          "title": "Where to Watch ‘The Rookie’ Season 9: Chenford’s Proposal Ended in a Kidnapping",
-          "why": "title: ^where to watch"
+          "title": "How To Watch the 2027 Peach Bowl: Georgia vs. BYU",
+          "why": "title: \\bvs\\.?\\s"
         },
         {
-          "title": "Where to Watch ‘Mayor of Kingstown’ Season 5: The Final Season Almost Didn’t Happen",
-          "why": "title: ^where to watch"
+          "title": "How To Watch the 2027 Cotton Bowl: Notre Dame vs. Iowa",
+          "why": "title: \\bvs\\.?\\s"
         },
         {
-          "title": "Where to Watch ‘Matlock’ Season 3: An 18-Month Time Jump and a New Law Firm",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘Clayface’: VOD, Streaming, and More",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘The Rookie North’: John Nolan Crosses Over for the Premiere",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘Will Trent’ Season 5: The GBI Has a New Boss",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch the Critics Choice Awards 2027: ‘The Odyssey’ Breaks Nominations Record",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘Dick Clark’s New Year’s Rockin’ Eve 2027′: Live on ABC and Disney+",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘Emily in Paris’ Season 6: The Final Season Takes Emily to Greece and Monaco",
-          "why": "title: ^where to watch"
+          "title": "How To Watch the 2026 Fiesta Bowl: Utah vs. Miami",
+          "why": "title: \\bvs\\.?\\s"
         },
         {
           "title": "Give Yourself the Gift of a Lower Internet Bill: Brightspeed Just Paired $120 in Savings With a $250 Reward Card",
           "why": "title: \\$\\d+ (in )?savings"
-        },
-        {
-          "title": "Where To Watch “The Pitt”: Season 3 Will Be Streaming Soon",
-          "why": "title: ^where to watch"
         },
         {
           "title": "Hallmark Movies Now Streaming on Disney+ and Hulu in New Deal",
@@ -692,36 +690,20 @@
           "why": "title: \\bdeals?\\b"
         },
         {
-          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
-          "why": "title: ^where to watch"
+          "title": "NBA League Pass Review 2026–2027",
+          "why": "title: ^(?!.*our review).*\\breview\\b"
         },
         {
-          "title": "Where To Watch ‘The Further Mis-Adventures of Cliff Booth’: From IMAX to Netflix",
-          "why": "title: ^where to watch"
+          "title": "MLB.TV Plans and Pricing",
+          "why": "title: plans and pricing"
         },
         {
-          "title": "Where To Watch ‘The Day the Music Died’: The ‘American Pie’ Doc Is Streaming Now",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘Harry Potter’: Season 1 Keeps the Book’s Original British Title",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘The Masked Singer’ Season 15: A New Production Company Takes the Stage",
-          "why": "title: ^where to watch"
-        },
-        {
-          "title": "Where to Watch ‘Jumanji: Open World’: The Game Finally Breaks Out Into the Real World",
-          "why": "title: ^where to watch"
+          "title": "NFL+ Review: Is It Worth It for Football Fans?",
+          "why": "title: ^(?!.*our review).*\\breview\\b"
         },
         {
           "title": "Keep Your Family Connected This Holiday Season With Xfinity Fiber-Powered Internet and Xfinity Mobile",
           "why": "title: ^(get|keep) your\\b"
-        },
-        {
-          "title": "Where to Watch ‘Mayfair Witches: Salem Coven’: Season 3 Traps Rowan in Salem",
-          "why": "title: ^where to watch"
         },
         {
           "title": "Last Chance: Score Up to a $200 Amazon Gift Card With Select Verizon Internet Plans",
@@ -732,32 +714,188 @@
           "why": "title: ^(get|keep) your\\b"
         },
         {
-          "title": "Where To Watch ‘Avengers: Doomsday’: Robert Downey Jr. Returns as the Villain",
-          "why": "title: ^where to watch"
+          "title": "How To Watch the 2026 Holiday Bowl: Duke vs. Arizona",
+          "why": "title: \\bvs\\.?\\s"
         },
         {
-          "title": "How to Watch Every Marvel Movie and Series in Order",
-          "why": "title: ^how to watch"
+          "title": "NHL Center Ice Review",
+          "why": "title: ^(?!.*our review).*\\breview\\b"
         },
         {
-          "title": "Where To Watch ‘Practical Magic 2’: The Hit Sequel Comes to Streaming This Week",
-          "why": "title: ^where to watch"
+          "title": "Streaming Bundle Deals: Netflix, Hulu, HBO Max, and More",
+          "why": "excluded category; title: \\bdeals?\\b"
         },
         {
-          "title": "Where To Watch ‘Dune’: Catch Up Before ‘Part Three’ Hits Theaters Dec. 18",
-          "why": "title: ^where to watch"
+          "title": "How To Watch the Citrus Bowl: Wisconsin vs. Oklahoma",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Sun Bowl: SMU vs. UCLA",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Gator Bowl: Louisville vs. Auburn",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Cactus Bowl: Minnesota vs. UCF",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Hawaii Bowl: San Diego State vs. UNLV",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Frisco Bowl: Liberty vs. New Mexico",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the New Orleans Bowl: Louisiana vs. Jacksonville State",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Myrtle Beach Bowl: App State vs. Middle Tennessee",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Poinsettia Bowl: Stanford vs. Oregon State",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Puerto Rico Bowl: Miami (Ohio) vs. Delaware",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the San Juan Bowl: Fresno State vs. South Alabama",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Gasparilla Bowl: Cincinnati vs. Alabama",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the First Responder Bowl: Memphis vs. Louisiana Tech",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Famous Idaho Potato Bowl: Western Michigan vs. Texas State",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Fenway Bowl: James Madison vs. Pittsburgh",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Duke’s Mayo Bowl: Illinois vs. North Carolina",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Independence Bowl: Arizona State vs. Washington",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Cure Bowl: Toledo vs. Georgia Southern",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Frisco Football Classic: North Texas vs. Buffalo",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the 2026 Boca Raton Bowl: UConn vs. Florida Atlantic",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Birmingham Bowl: East Carolina vs. South Carolina",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Armed Forces Bowl: UTSA vs. Air Force",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Snoop Dogg Arizona Bowl: Ohio vs. North Dakota State",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Alamo Bowl: Houston vs. Oregon",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the New Mexico Bowl: Wyoming vs. Tulane",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Texas Bowl: Baylor vs. Missouri",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the ReliaQuest Bowl: Florida vs. Nebraska",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Best On-Demand Streaming Services 2026: Apple TV, Netflix, and More",
+          "why": "excluded category; title: ^best (live|on-demand|tv and internet|streaming services|internet)"
+        },
+        {
+          "title": "How To Watch the Pop-Tarts Bowl: Oklahoma State vs. Clemson",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Pinstripe Bowl: Virginia vs. Northwestern",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Music City Bowl: Penn State vs. Kentucky",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Military Bowl: Army vs. Virginia Tech",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Liberty Bowl: Iowa State vs. LSU",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Las Vegas Bowl: USC vs. Ole Miss",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the 68 Ventures Bowl: Marshall vs. Central Michigan",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Celebration Bowl: Prairie View A&M vs. South Carolina State",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the Salute to Veterans Bowl: Kennesaw State vs. Tulsa",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How to Use YouTube Kids: Setting Up Parental Controls and Best Practices",
+          "why": "title: ^how to use\\b"
         },
         {
           "title": "Missed Black Friday? Optimum Just Extended Its Biggest Holiday Deals Into Cyber Week (Including $600 Gift Cards)",
           "why": "title: \\bdeals?\\b"
         },
         {
-          "title": "Hot Love on Ice: The Spiciest Heated Rivalry Episodes",
-          "why": "title: spiciest|steamiest|sexiest"
+          "title": "How To Watch the 2026 Big Ten Football Championship: Indiana vs. UCLA",
+          "why": "title: \\bvs\\.?\\s"
         },
         {
-          "title": "Where To Watch Only Murders in the Building: Season 6 Takes the Case to London",
-          "why": "title: ^where to watch"
+          "title": "How To Watch the 2026 Mountain West Football Championship: North Dakota State vs. New Mexico",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "How To Watch the 2026 SEC Football Championship: Georgia vs. Texas",
+          "why": "title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "Hot Love on Ice: The Spiciest Heated Rivalry Episodes",
+          "why": "title: spiciest|steamiest|sexiest"
         },
         {
           "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 30–Dec. 6, 2026)",
@@ -777,7 +915,7 @@
         },
         {
           "title": "Where To Watch ‘Violent Night 2’: Theaters and Streaming Rights",
-          "why": "too old; title: ^where to watch"
+          "why": "too old"
         },
         {
           "title": "Are Media Mergers Good for TV Fans? The Hidden Truth Behind Modern Streaming.",
@@ -792,772 +930,556 @@
           "why": "too old"
         },
         {
+          "title": "How To Watch Creighton Bluejays Women’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch the NFL Black Friday Game: Pittsburgh Steelers vs. Denver Broncos",
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "What Channel Is The Cowboy Channel On?",
+          "why": "too old"
+        },
+        {
           "title": "Despite 2026 Price Hikes, Disney+ and Hulu Just Dropped a $5 Black Friday Deal",
           "why": "too old; title: \\bdeals?\\b"
         },
         {
-          "title": "Where To Watch The Lord of the Rings Movies and Shows: Middle-earth Is Split Between Two Streamers",
-          "why": "too old; title: ^where to watch"
+          "title": "Where to Watch ‘Ghosts’: Season 6 Gets a Twice-Weekly Schedule on CBS",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 23–29)",
-          "why": "too old"
+          "title": "Where to Watch ‘Surviving a Scandal’: The ABC Docuseries Streams on Disney+ and Hulu",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Look Out, the Best Black Friday Streaming Deal of the Year Just Dropped",
-          "why": "too old; title: \\bdeals?\\b"
+          "title": "Where to Watch ‘Baywatch’: The New Series Brings Hobie Buchannon Back to FOX",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Daisy Edgar-Jones’ Best Movies and Top TV Show Appearances",
-          "why": "too old"
+          "title": "How To Watch the 2027 Super Bowl",
+          "why": "too commercial (11 affiliate links, 12 CTAs)"
         },
         {
-          "title": "9 Best Jeremy Strong Movies and TV Shows to Stream Now, Ranked",
-          "why": "too old"
+          "title": "How To Watch the NFL Playoffs in 2027",
+          "why": "too commercial (14 affiliate links, 12 CTAs)"
         },
         {
-          "title": "This Year’s Macy’s Thanksgiving Day Parade Will Look a Lot Different for Broadway Fans",
-          "why": "too old"
+          "title": "Where to Watch ‘The Rockford Files’: David Boreanaz’s Reboot on NBC and Peacock",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Black Friday 2026 Deals: Save $300+ On This Slim Designer 4K Art TV",
-          "why": "too old; title: \\bdeals?\\b"
+          "title": "Where to Watch ‘When Calls the Heart’ Season 14: Hope Valley Plans a Wedding",
+          "why": "too commercial (10 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Beyond Rudolph: 10 Strange Christmas Specials You Need To See",
-          "why": "too old"
+          "title": "What Channel Is MSG Network On?",
+          "why": "too commercial (11 affiliate links, 12 CTAs)"
         },
         {
-          "title": "Major League Volleyball Lands ESPN, NBC Sports in Landmark Media Deal",
-          "why": "too old; title: \\bdeals?\\b"
+          "title": "How To Watch the 2027 NHL Winter Classic Live",
+          "why": "too commercial (12 affiliate links, 12 CTAs)"
         },
         {
-          "title": "Fubo is Becoming More Similar to Hulu + Live TV as Disney Consolidates Its Streaming Services",
-          "why": "too old"
+          "title": "Where to Watch ‘NCIS: Sydney’ Season 4: NCIS Returns Down Under",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Amazon’s Kicked Off Black Friday With Up to 80% Off Streaming Services — Plus One Better Deal Elsewhere",
-          "why": "too old; title: \\bdeals?\\b"
+          "title": "Where to Watch ‘Ginny & Georgia’ Season 4: The Show’s Shortest Wait Between Seasons",
+          "why": "too commercial (10 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Best Jacob Elordi Movies and TV Shows: Ranking His Most Iconic Roles",
-          "why": "too old"
+          "title": "Where to Watch ‘Ahsoka’ Season 2: Hayden Christensen’s Anakin Is Back",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "The 12 Spiciest ‘Euphoria’ Episodes: From Hazing Violence to That Infamous Bathroom Scene",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "Where to Watch ‘The Rookie’ Season 9: Chenford’s Proposal Ended in a Kidnapping",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "DIRECTV’s Early Black Friday Deal Slashes Live TV to $50 (Plus Two Free Streaming Perks)",
-          "why": "too old; title: \\bdeals?\\b"
+          "title": "Where to Watch ‘Mayor of Kingstown’ Season 5: The Final Season Almost Didn’t Happen",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Which Actors Have Played James Bond? Every Bond Actor Since 1962",
-          "why": "too old"
+          "title": "Where to Watch ‘Matlock’ Season 3: An 18-Month Time Jump and a New Law Firm",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "T-Mobile Is Giving Away Free iPhone 18 Pros for Black Friday — Even If You Don’t Have a Phone to Trade In",
-          "why": "too old"
+          "title": "Where to Watch ‘The Rookie North’: John Nolan Crosses Over for the Premiere",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 16 – 22)",
-          "why": "too old"
+          "title": "Where to Watch ‘Will Trent’ Season 5: The GBI Has a New Boss",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "How to Watch Percy Jackson: Where to Stream All Three Seasons",
-          "why": "too old; title: ^how to watch"
+          "title": "Where to Watch the Critics Choice Awards 2027: ‘The Odyssey’ Breaks Nominations Record",
+          "why": "too commercial (10 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Skip the Standards: 13 Underrated Christmas Movies To Shake Up Your Holiday Watchlist",
-          "why": "too old"
+          "title": "Where to Watch ‘Dick Clark’s New Year’s Rockin’ Eve 2027′: Live on ABC and Disney+",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Black Friday 2026 Deals: Save More Than $1,500 On This Huge TCL TV",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
+          "title": "Where to Watch ‘Emily in Paris’ Season 6: The Final Season Takes Emily to Greece and Monaco",
+          "why": "too commercial (10 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Where To Watch ‘Blade Runner 2099’ on Streaming and Cable",
-          "why": "too old; title: ^where to watch"
+          "title": "Where To Watch “The Pitt”: Season 3 Will Be Streaming Soon",
+          "why": "too commercial (11 affiliate links, 11 CTAs)"
         },
         {
-          "title": "What Channel Is Discovery Family On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘Other Mommy’: Is Jessica Chastain’s Doppelganger Horror Streaming?",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch the San Antonio Spurs: 2026–2027 Season TV Guide",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "The James Gunn Era is Over, Says Newly Merged Skydance: What Does This Mean for DC Fans?",
-          "why": "too old"
+          "title": "How To Watch the Boston Celtics in 2026–2027",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Veterans Day Is Tomorrow: How Military Families Can Score Big Bill Credits and 50% Off Streaming Today",
-          "why": "too old; excluded category; title: % off"
+          "title": "The Best Florence Pugh Movies, Ranked by an Expert",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Charge! On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch NBA Games on TV: Your 2026-2027 Streaming & Channel Guide",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Oxygen On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Rhode Island Rams Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 6 TV and Movie Picks (Nov. 9–15)",
-          "why": "too old"
+          "title": "How To Watch Rice Owls Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Black Friday 2026 Deals: Save $50 on Apple AirPods Pro 3",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
+          "title": "How To Watch UC San Diego Tritons Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Our Most-Anticipated New and Upcoming Animated Shows in 2026",
-          "why": "too old"
+          "title": "How To Watch Pittsburgh Panthers Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Based on Real Events: The 9 Best True Crime Documentaries",
-          "why": "too old"
+          "title": "How To Watch San Diego State Aztecs Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Want a Free TV for the Holidays? Verizon’s Early Black Friday Deal Has You Covered.",
-          "why": "too old; title: \\bdeals?\\b"
+          "title": "How To Watch UCF Knights Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Soapy, Sexy, Trashy: The 8 Spiciest Episodes of ‘The Hunting Wives’",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "How To Watch Wake Forest Demon Deacons Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Turkey TV: The 10 Best Thanksgiving Episodes",
-          "why": "too old"
+          "title": "How To Watch Xavier Musketeers Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "You Can Watch About 475 NBA G League Games for Free This Season — Here’s How",
-          "why": "too old"
+          "title": "College Football Schedule This Week: Your TV Guide to Every Postseason Game",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘Yellowjackets’: Is Season 4 on Streaming?",
-          "why": "too old; excluded category; title: ^where to watch"
+          "title": "How To Watch Boston College Eagles Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "“If You Think It Was Made Up, It Probably Was.” “MP3” Cast Interview Reveals a Behind-the-Scenes Look at Dropout’s Musical Comedy",
-          "why": "too old"
+          "title": "How To Watch Butler Bulldogs Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "T-Mobile’s New Plan Solves the Worst Part of Home Internet",
-          "why": "too old; excluded category"
+          "title": "How To Watch Columbia Lions Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘Godzilla Minus Zero’: It’s the First Japanese Film Shot for IMAX",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch DePaul Blue Demons Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘Wild Horse Nine’: Martin McDonagh Sends the CIA to Easter Island",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch Harvard Crimson Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Cooking Channel On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Missouri State Lady Bears Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Destination America On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Murray State Racers Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Discovery Life On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Monday Night Football: 2026 Schedule & TV Plans",
+          "why": "too commercial (13 affiliate links, 12 CTAs)"
         },
         {
-          "title": "What Channel Is BYUtv On?",
-          "why": "too old; title: ^what channel is"
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Dec. 14–20)",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is FXM On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the 2026 MLS Playoffs",
+          "why": "too commercial (11 affiliate links, 8 CTAs)"
         },
         {
-          "title": "What Channel Is HITN On?",
-          "why": "too old; title: ^what channel is"
+          "title": "Where To Watch ‘The Further Mis-Adventures of Cliff Booth’: From IMAX to Netflix",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "What Channel Is HLN On?",
-          "why": "too old; title: ^what channel is"
+          "title": "Where To Watch ‘The Day the Music Died’: The ‘American Pie’ Doc Is Streaming Now",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "What Channel Is C-SPAN On?",
-          "why": "too old; title: ^what channel is"
+          "title": "Where to Watch ‘Harry Potter’: Season 1 Keeps the Book’s Original British Title",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "What Channel Is Nick at Nite On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the NBA Without Cable",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is CNN en Español On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the Atlanta Hawks: 2026-2027 Season TV Guide",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is CNN International On?",
-          "why": "too old; title: ^what channel is"
+          "title": "Where to Watch ‘The Masked Singer’ Season 15: A New Production Company Takes the Stage",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "What Channel Is Cleo TV On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the NBA on MLK Day 2027",
+          "why": "too commercial (12 affiliate links, 12 CTAs)"
         },
         {
-          "title": "What Channel Is TV Land On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the NBA on Christmas Day in 2026",
+          "why": "too commercial (11 affiliate links, 12 CTAs)"
         },
         {
-          "title": "What Channel Is Discovery en Español On?",
-          "why": "too old; title: ^what channel is"
+          "title": "He’s a Bad MF: The 10 Best Samuel L. Jackson Movies, Ranked",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Speed, Spies, and Witches: Sandra Bullock’s 9 Best Roles",
-          "why": "too old"
+          "title": "How To Watch Washington State Cougars Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘Euphoria’: Is Season 3 the Final Chapter?",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch Grand Canyon Antelopes Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Hallmark Mystery On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch North Dakota State Bison Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is BabyFirst TV On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch North Dakota State Bison Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is BBC America On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Northern Iowa Panthers Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is FOX Weather On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Liberty Flames Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Fox Business Network On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch North Texas Mean Green Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is NewsNation On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Oregon State Beavers Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Great American Family On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch League One Volleyball: 2026–27 LOVB TV Guide",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Fuse On?",
-          "why": "too old; title: ^what channel is"
+          "title": "Where to Watch ‘Mayfair Witches: Salem Coven’: Season 3 Traps Rowan in Salem",
+          "why": "too commercial (10 affiliate links, 10 CTAs)"
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 2–8)",
-          "why": "too old"
+          "title": "By His Name: The 7 Best Timothée Chalamet Movies and TV Shows",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Optimum Prepares to File for Bankruptcy — What It Means for Customers",
-          "why": "too old; excluded category"
+          "title": "How To Watch the 2027 College Football National Championship",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is INSP On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the 2027 Sugar Bowl",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is C-SPAN2 On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the 2027 Orange Bowl",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is BET Her On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch the 2027 Fiesta Bowl Parade Live",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Boomerang On?",
-          "why": "too old; title: ^what channel is"
+          "title": "Where To Watch ‘Avengers: Doomsday’: Robert Downey Jr. Returns as the Villain",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is American Heroes Channel On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Akron Zips Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is AXS TV On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Boston College Eagles Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Travel Channel On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Butler Bulldogs Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is BBC News On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch California Golden Bears Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is CNBC World On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch DePaul Blue Demons Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is aspireTV On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Drake Bulldogs Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is REELZ On?",
-          "why": "too old; title: ^what channel is"
+          "title": "How To Watch Georgia Tech Yellow Jackets Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "7 Horror Movies to Stream This Halloween, Ranked by Superfans",
-          "why": "too old"
+          "title": "How To Watch the 2026 NBA Cup",
+          "why": "too commercial (13 affiliate links, 12 CTAs)"
         },
         {
-          "title": "Has ‘Avatar: Seven Havens’ Been Renewed for Season 2? All the Details We Know Right Now.",
-          "why": "too old"
+          "title": "How to Watch Every Marvel Movie and Series in Order",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "The 8 Spiciest Episodes of ‘House of the Dragon’: From the Cursed Wedding to That Impromptu Kiss",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "From Disney Darling to Hollywood Heavyweight: Selena Gomez’s 13 Best Movie and TV Roles, Ranked",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Want to Watch Every Chronicles of Narnia Movie? I Tracked Them All Down.",
-          "why": "too old; excluded category"
+          "title": "How To Watch the 2026 Army-Navy Football Game",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘The Odyssey’: Nolan Shot Every Frame on IMAX Film",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch the College Football Playoff First Round",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Nicole Kidman’s Best Roles in Movies and TV",
-          "why": "too old"
+          "title": "How To Watch Oregon State Beavers Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "10 Best Fall Movies to Watch This Season (That Aren’t Halloween Picks)",
-          "why": "too old"
+          "title": "How To Watch Providence Friars Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is MS NOW On?",
-          "why": "too old; excluded category; title: ^what channel is"
+          "title": "How To Watch Seton Hall Pirates Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Emotional ESPN Documentary Follows NYC Marathon Runners Dealing With Addiction",
-          "why": "too old"
+          "title": "How To Watch SMU Mustangs Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Apple’s $2,000 iPhone Duo Is Out: Here Are the Deals That Cut the Price in Half",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
+          "title": "How To Watch South Florida Bulls Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is Fox News On?",
-          "why": "too old; excluded category; title: ^what channel is"
+          "title": "How To Watch Mississippi State Bulldogs Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Your Room Is Ready: The 9 Spiciest Episodes of ‘The White Lotus’",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "How To Watch Missouri Tigers Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is CNN On?",
-          "why": "too old; excluded category; title: ^what channel is"
+          "title": "How To Watch B1G+ for Live Big Ten Sports",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Tired of TV Ad Tracking? Why People Are Using AI To Dumb Down Smart TVs",
-          "why": "too old"
+          "title": "How To Watch BallerTV for Live Sports and Replays",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Sparkly Vampires, Dark Heroes: Robert Pattinson’s Top 10 Roles",
-          "why": "too old"
+          "title": "How To Watch Texas A&M Aggies Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Don’t Wait for Late November — Xfinity Just Quietly Dropped Its Best Deal of the Year",
-          "why": "too old; title: \\bdeals?\\b"
+          "title": "How To Watch Ball State Cardinals Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Gojira Plus 38: How To Watch All the Godzilla Movies",
-          "why": "too old; excluded category"
+          "title": "How To Watch California Golden Bears Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "They Float! How to Watch Every IT Movie and Show in Order",
-          "why": "too old; excluded category"
+          "title": "How To Watch Cincinnati Bearcats Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 6 TV and Movie Picks (Oct. 26–Nov. 1)",
-          "why": "too old"
+          "title": "How To Watch Florida State Seminoles Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "How To Watch the 2026 Midterm Elections",
-          "why": "too old; title: ^how to watch"
+          "title": "How To Watch Georgetown Hoyas Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Be A Goldfish: Where To Watch ‘Ted Lasso’",
-          "why": "too old"
+          "title": "How To Watch Georgia Tech Yellow Jackets Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "9 Channels Will Air Super Bowl LXI, and Star Wars Is Involved",
-          "why": "too old"
+          "title": "How To Watch Green Bay Phoenix Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Fubo Adds Seven NBA Regional Sports Networks In These Markets",
-          "why": "too old"
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Dec. 7–13, 2026)",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "“Glee” is Coming Back With a Reboot at Disney+/Hulu, Lea Michele Returning",
-          "why": "too old"
+          "title": "Where To Watch ‘Practical Magic 2’: The Hit Sequel Comes to Streaming This Week",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "Where To Watch the ‘Meet the Parents’ Movies Before ‘Focker-in-Law’: Only One Is on a Streaming Service",
-          "why": "too old; title: ^where to watch"
+          "title": "Where To Watch ‘Dune’: Catch Up Before ‘Part Three’ Hits Theaters Dec. 18",
+          "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
         {
-          "title": "What Channel Is ION Mystery On?",
-          "why": "too old; title: ^what channel is"
+          "title": "From Drogo to Lobo: The 10 Best Jason Momoa Movies and Shows",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "The Best Horror Anime On Streaming — Spooky Stories on Crunchyroll and Netflix",
-          "why": "too old"
+          "title": "Are You Not Entertained?! The 10 Best Russell Crowe Roles",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Amazon Prime Video and DIRECTV Offer the Best Cheap NBA Deals This Season",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
+          "title": "How To Watch South Dakota State Jackrabbits Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where NBA and NHL Teams Went After FanDuel Sports Network Closed",
-          "why": "too old"
+          "title": "How To Watch Princeton Tigers Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘The Hunger Games’ Before ‘Sunrise on the Reaping’: The Entire Franchise Just Switched Streaming Homes",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch Richmond Spiders Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "DIRECTV Takes a Page From YouTube TV With This Expanded Sports Feature",
-          "why": "too old"
+          "title": "How To Watch the 2026 CFP Selection Show",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch Every Dexter Series Ahead of “Dexter: Resurrection” Season 2 on Streaming and Cable",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch St. John’s Red Storm Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 6 TV and Movie Picks (Oct. 19–25)",
-          "why": "too old"
+          "title": "How To Watch James Madison Dukes Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "C’est Très Bon! The Spiciest ‘Emily in Paris’ Episodes",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "How To Watch Marquette Golden Eagles Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "‘Doctor Who’ Is Coming Back for a Special Movie Event, in Theaters One Night Only",
-          "why": "too old"
+          "title": "How To Watch Miami Hurricanes Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "The Spiciest Episodes in Every ‘Bridgerton’ Season So Far, from Polin to Benophie",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "How To Watch Virginia Tech Hokies Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘The Hunting Wives’: It Was Never Supposed to Be a Netflix Show",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch Mississippi State Bulldogs Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘Stick’ Season 2: Owen Wilson’s Washed-Up Pro Is Plotting His Own Comeback",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch Santa Clara Broncos Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "How a Home Internet Connection Actually Reaches Your House",
-          "why": "too old"
+          "title": "How To Watch Seton Hall Pirates Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Toys, Monsters, Feelings: All 31 Pixar Movies, Ranked",
-          "why": "too old"
+          "title": "How To Watch South Florida Bulls Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "The Spiciest Episodes of American Horror Story",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "How To Watch Wake Forest Demon Deacons Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘Crystal Lake’: The Writer Who Created Jason’s Mom Is Back",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch Xavier Musketeers Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "The 9 Spiciest ‘Minx’ Episodes: From Full-Frontal Male Nudity to Even More Full-Frontal Male Nudity",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "How To Watch Houston Cougars Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Oct. 12–18)",
-          "why": "too old"
+          "title": "How To Watch New Mexico Lobos Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is TNT On?",
-          "why": "too old; excluded category; title: ^what channel is"
+          "title": "How To Watch Pittsburgh Panthers Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "‘Bridgerton’ Prequel in the Works at Netflix: The Untitled Lady Violet Project",
-          "why": "too old"
+          "title": "How To Watch Providence Friars Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where to Watch ‘Avatar Aang: The Last Airbender’ and the Whole Avatar Series in Chronological Order",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch BYU Cougars Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Binge or Cringe: Is ‘Avatar: Seven Havens’ a Worthy Successor to ‘The Last Airbender?’",
-          "why": "too old"
+          "title": "How To Watch Clemson Tigers Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Where To Watch ‘I Saw the TV Glow’: The Cult Horror Film Emma Stone Helped Produce",
-          "why": "too old; title: ^where to watch"
+          "title": "How To Watch Colorado Buffaloes Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Will There Be a Season 5 of ‘Ted Lasso’? Execs and Fans Weigh In.",
-          "why": "too old"
+          "title": "How To Watch Colorado State Rams Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Code Red: The 13 Spiciest “Grey’s Anatomy” Episodes",
-          "why": "too old; title: spiciest|steamiest|sexiest"
+          "title": "How To Watch Fairfield Stags Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Last-Minute Prime Day Streaming Deals — How to Lock In Discounts Before Time Runs Out",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
+          "title": "How To Watch Georgia Bulldogs Women’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Paramount and Warner Bros. Officially Merge: What’s Next for Skydance",
-          "why": "too old"
+          "title": "How To Watch the 2026 Concacaf W Championship",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "Noire Grimoire: The 10 Best Black Horror Movies",
-          "why": "too old"
+          "title": "Tom Cruise’s Best Roles in Movies: Top Ten Most Rewatchable Films",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "How to Watch All of the Spider-Man Movies, Including ‘Brand New Day’",
-          "why": "too old; excluded category; title: ^how to watch"
+          "title": "Big Guy, Bigger Chaos: David Harbour’s 10 Best Movies and TV Shows, Ranked",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Oct. 5–11)",
-          "why": "too old"
+          "title": "How To Watch Boise State Broncos Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "What Channel Is HISTORY Channel On?",
-          "why": "too old; title: ^what channel is"
-        },
-        {
-          "title": "What Channel Is Discovery Channel On?",
-          "why": "too old; title: ^what channel is"
-        },
-        {
-          "title": "Top Sports Streaming Services for NFL, NBA, MLB, and Soccer Fans",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "The Combined HBO Max/Paramount+ Streaming Service May Be Too Expensive For Consumers",
-          "why": "too old"
-        },
-        {
-          "title": "Movies on TV for Halloween Schedule 2026: ‘Hocus Pocus’ Out-Airs Every Slasher",
-          "why": "too old"
-        },
-        {
-          "title": "Where To Watch ‘Evil Dead Burn’: The Deadite Outbreak That Skips the Necronomicon",
-          "why": "too old; title: ^where to watch"
-        },
-        {
-          "title": "650 Hours of Horror: How to Watch AMC FearFest (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "Huluween: Halloween Movies and Shows on Hulu and Disney+",
-          "why": "too old"
-        },
-        {
-          "title": "How to Watch Freeform’s 31 Nights of Halloween",
-          "why": "too old; title: ^how to watch"
-        },
-        {
-          "title": "Upcoming Anime Simulcasts, Fall 2026: New Anime on Crunchyroll, Netflix, and More",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Halloween: The Ultimate Horror Streaming Guide (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "It Came From Within: The 10 Best Body Horror Movies",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on Tubi (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on Shudder (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on Screambox (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on Prime Video (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on Peacock (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on Paramount+ (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on Netflix (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "Disney’s Monstober Schedule 2026: Is the Spooky Tradition Back for Another Year?",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on HBO Max (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "31 Days of Horror Movies on Hulu (2026)",
-          "why": "too old"
-        },
-        {
-          "title": "Fubo Adds New NHL Regional Sports Networks in These Four Markets",
-          "why": "too old"
-        },
-        {
-          "title": "Best Home Internet Services Across the US in 2026",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Sept. 28–Oct. 4)",
-          "why": "too old"
-        },
-        {
-          "title": "5 Tips to Up Your Internet Game and Ditch Buffering Ahead of Football Season",
-          "why": "too old"
-        },
-        {
-          "title": "Every Netflix, HBO Max, and Hulu Price Increase: The History of Streaming Service Prices",
-          "why": "too old"
-        },
-        {
-          "title": "Spectrum-Cox Merger: TV Channels, Price Hikes, And Other Questions Answered",
-          "why": "too old"
-        },
-        {
-          "title": "Why Your WiFi Router Matters More Than Your Plan Tier",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "A New Era of NHL Broadcasting in Canada Is Around the Corner, And Fans Hate It",
-          "why": "too old"
-        },
-        {
-          "title": "The Most Disturbing Moments in Kids Movies: Perfect for Halloween Frights",
-          "why": "too old"
-        },
-        {
-          "title": "How Real Customers Rated gFiber in Our 2026 Customer Satisfaction Survey",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Pop One In: How to Watch the V/H/S Movies in Order",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "2 in 5 Sports Fans Skipped Subscriptions in Favor of These Hacks",
-          "why": "too old"
-        },
-        {
-          "title": "Art Is Subjective: How to Watch the Terrifier Movies in Order",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Mind Melt: The 10 Best Psychological Horror Films",
-          "why": "too old"
-        },
-        {
-          "title": "Don’t Overpay for Hockey: Stream the NHL Season with DIRECTV’s MySports Deal",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
-        },
-        {
-          "title": "The Best Scary Movies for Kids: Family-Friendly Halloween Movies",
-          "why": "too old"
-        },
-        {
-          "title": "Not Too Scary: The Top 10 Family Halloween Movies",
-          "why": "too old"
-        },
-        {
-          "title": "California Attorney General Reaches Settlement With Paramount Skydance",
-          "why": "too old"
-        },
-        {
-          "title": "How to Get Cheap Internet (Including Free & Low-Income Options)",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Sept. 21–27)",
-          "why": "too old"
-        },
-        {
-          "title": "‘Saturday Night Live’ Season 52, Revealed: New Cast Members, Hosts, Premiere Date, and More",
-          "why": "too old"
-        },
-        {
-          "title": "Snag $300 in Amazon Credit Before This Verizon Offer Vanishes — Just 12 Days Left",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "How To Watch the Sacramento Kings: 2026-2027 Season TV Guide",
-          "why": "too old; excluded category; title: ^how to watch"
-        },
-        {
-          "title": "YOLO: Best Horror Movies of the 2010s",
-          "why": "too old"
-        },
-        {
-          "title": "How To Watch the Oklahoma City Thunder: 2026-2027 Season TV Guide",
-          "why": "too old; excluded category; title: ^how to watch"
-        },
-        {
-          "title": "Like and Sub-scream: 7 YouTuber-Made Horror Movies You Need To Watch",
-          "why": "too old"
-        },
-        {
-          "title": "Cover Your Eyes: The 10 Scariest Horror Movies of the 2000s",
-          "why": "too old"
-        },
-        {
-          "title": "‘Oh, Mary!’ Becomes the Latest Broadway Show to Hit Streaming",
-          "why": "too old"
-        },
-        {
-          "title": "Watch Scary Movies, Get Paid: Apply for Our Halloween Thrillternship",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Get Yer Thrills: The Top 10 Thriller Movies of All Time",
-          "why": "too old"
-        },
-        {
-          "title": "Best in Show: The 10 Best Werewolf Movies",
-          "why": "too old"
-        },
-        {
-          "title": "The Best PG-13 Horror Movies to Stream in 2026",
-          "why": "too old"
-        },
-        {
-          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Sept. 14–20)",
-          "why": "too old"
-        },
-        {
-          "title": "Fan Poll: The 16 Greatest Family Films, Ranked",
-          "why": "too old"
-        },
-        {
-          "title": "The Best Halloween Movies to Stream in 2026",
-          "why": "too old"
-        },
-        {
-          "title": "NHL Local TV Channels Shift Again for the 2026–2027 Season",
-          "why": "too old; excluded category"
+          "title": "How To Watch Colorado Buffaloes Men’s Basketball",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         }
       ],
       "validation": {
@@ -1565,24 +1487,27 @@
         "warns": [
           "item 1 thumbnail is WebP",
           "item 2 thumbnail is WebP",
-          "item 3 thumbnail is WebP",
           "item 4 thumbnail is WebP",
           "item 5 thumbnail is WebP",
           "item 6 thumbnail is WebP",
           "item 7 thumbnail is WebP",
           "item 8 thumbnail is WebP",
+          "item 9 body mentions a CTA phrase in prose (review)",
           "item 9 thumbnail is WebP",
           "item 10 thumbnail is WebP",
           "item 11 thumbnail is WebP",
+          "item 12 body mentions a CTA phrase in prose (review)",
           "item 12 thumbnail is WebP",
           "item 13 thumbnail is WebP",
-          "item 14 thumbnail is WebP",
+          "item 14 body mentions a CTA phrase in prose (review)",
+          "item 15 body mentions a CTA phrase in prose (review)",
           "item 15 thumbnail is WebP",
           "item 16 thumbnail is WebP",
-          "item 17 thumbnail is WebP",
           "item 18 thumbnail is WebP",
           "item 19 thumbnail is WebP",
+          "item 20 body mentions a CTA phrase in prose (review)",
           "item 20 thumbnail is WebP",
+          "item 21 body mentions a CTA phrase in prose (review)",
           "item 21 thumbnail is WebP",
           "item 22 thumbnail is WebP",
           "item 23 thumbnail is WebP",
@@ -1590,12 +1515,14 @@
           "item 25 thumbnail is WebP",
           "item 26 thumbnail is WebP",
           "item 27 thumbnail is WebP",
-          "item 28 thumbnail is WebP",
+          "item 28 body mentions a CTA phrase in prose (review)",
           "item 29 thumbnail is WebP",
           "item 30 thumbnail is WebP",
           "item 31 thumbnail is WebP",
           "item 32 thumbnail is WebP",
+          "item 33 body mentions a CTA phrase in prose (review)",
           "item 33 thumbnail is WebP",
+          "item 34 body mentions a CTA phrase in prose (review)",
           "item 34 thumbnail is WebP",
           "item 35 thumbnail is WebP",
           "item 36 thumbnail is WebP",
@@ -1604,10 +1531,10 @@
           "item 39 thumbnail is WebP",
           "item 40 thumbnail is WebP",
           "item 41 thumbnail is WebP",
+          "item 42 body mentions a CTA phrase in prose (review)",
           "item 42 thumbnail is WebP",
           "item 43 thumbnail is WebP",
           "item 44 thumbnail is WebP",
-          "item 45 thumbnail is WebP",
           "item 46 thumbnail is WebP",
           "item 47 thumbnail is WebP",
           "item 48 thumbnail is WebP",
@@ -1615,10 +1542,23 @@
           "item 50 thumbnail is WebP",
           "item 51 thumbnail is WebP",
           "item 52 thumbnail is WebP",
-          "item 53 thumbnail is WebP"
+          "item 53 thumbnail is WebP",
+          "item 54 thumbnail is WebP",
+          "item 55 thumbnail is WebP",
+          "item 56 thumbnail is WebP",
+          "item 57 thumbnail is WebP",
+          "item 58 thumbnail is WebP",
+          "item 59 thumbnail is WebP",
+          "item 60 thumbnail is WebP",
+          "item 61 thumbnail is WebP",
+          "item 62 thumbnail is WebP",
+          "item 63 thumbnail is WebP",
+          "item 64 thumbnail is WebP",
+          "item 65 thumbnail is WebP",
+          "item 66 thumbnail is WebP"
         ],
-        "bytes": 532403,
-        "items": 53
+        "bytes": 894907,
+        "items": 66
       }
     },
     "hsi": {
@@ -4748,7 +4688,7 @@
           "item 52 thumbnail is WebP",
           "item 53 thumbnail is WebP"
         ],
-        "bytes": 529390,
+        "bytes": 529381,
         "items": 53
       }
     }
