@@ -88,6 +88,10 @@ export function cleanBody(doc, opts = {}) {
     if (!t.querySelector('thead')) rows[0].querySelectorAll('td').forEach(td => { const th = doc.createElement('th'); th.innerHTML = td.innerHTML; td.replaceWith(th); });
   });
 
+  // 4b) House promos inside the story (newsletter sign-ups, "follow us"): SmartNews flagged these on CTV in 2025.
+  const PROMO = /(subscribe to .{0,60}?newsletter|sign up for (our|the) .{0,40}?newsletter|join (our|the) .{0,30}?newsletter|get (our|the) newsletter|follow (us|cabletv\.com|highspeedinternet\.com) on)/i;
+  root.querySelectorAll('p,li,div,aside,blockquote').forEach(e => { if (e.isConnected && PROMO.test(e.textContent) && e.textContent.trim().length < 400 && !e.querySelector('p,h2,h3,table')) e.remove(); });
+
   // 5) Images: absolute src, best size, no lazy placeholders; drop tracking pixels/icons/avatars.
   root.querySelectorAll('img').forEach(img => {
     let src = img.getAttribute('src') || img.getAttribute('data-src') || '';
@@ -240,6 +244,7 @@ export function validateFeed(xml, doc) {
     if (/<(p|div|td)>\s*(view plans|call now|check availability|enter your zip[^<]{0,40})\s*<\//i.test(body)) errs.push(`${lab} body has a standalone CTA block`);
     else if (/\b(view plans|call now|check availability|enter your zip)\b/i.test(text)) warns.push(`${lab} body mentions a CTA phrase in prose (review)`);
     if (/href="\//.test(body)) errs.push(`${lab} body has relative links`);
+    if (/subscribe to [^<]{0,60}?newsletter|sign up for (our|the) [^<]{0,40}?newsletter/i.test(text)) errs.push(`${lab} body has a newsletter promo`);
     if (/(\.\.\.|…)\s*$/.test(text)) warns.push(`${lab} body ends with an ellipsis — truncated?`);
     const th = kid(it, 'media:thumbnail')?.getAttribute('url') || '';
     if (/\.webp(\?|$)/i.test(th)) warns.push(`${lab} thumbnail is WebP`);
