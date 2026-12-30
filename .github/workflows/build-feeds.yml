@@ -32,11 +32,15 @@ jobs:
       - name: Build feeds from live sites
         working-directory: builder
         run: OUT_DIR=$GITHUB_WORKSPACE node build.mjs || echo "BUILD_FAILED=1" >> $GITHUB_ENV
+      - name: Build IMDb NewsDesk feed (imdb.xml, derived from ctv.xml)
+        working-directory: builder
+        run: OUT_DIR=$GITHUB_WORKSPACE node imdb.mjs || echo "BUILD_FAILED=1" >> $GITHUB_ENV
       - name: Commit and push
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add -A ctv.xml hsi.xml si.xml internet-iq.xml logos report.json index.html 2>/dev/null || true
+          git add -A imdb.xml 2>/dev/null || true
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Build SmartFormat feeds $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

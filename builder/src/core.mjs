@@ -119,10 +119,21 @@ export function cleanBody(doc, opts = {}) {
   };
   walk(root);
 
-  // 7) Wrap stray top-level text into <p>; remove empties.
+  // 7) Wrap stray top-level text into <p>; remove empties. A run of text and inline tags is one sentence flow, so it
+  // shares a <p>; blank lines in the text are paragraph breaks (WordPress stores them that way inside shortcodes).
+  const INLINE = /^(a|em|strong|b|i|u|s|sup|sub|small|code|span|br)$/i;
+  let run = null;
+  const flow = before => { if (!run) { run = doc.createElement('p'); root.insertBefore(run, before); } return run; };
   for (const n of [...root.childNodes]) {
-    if (n.nodeType === 3 && n.textContent.trim()) { const p = doc.createElement('p'); n.replaceWith(p); p.appendChild(n); }
-    else if (n.nodeType === 3 || n.nodeType === 8) n.remove();
+    if (n.nodeType === 8) { n.remove(); continue; }
+    if (n.nodeType === 3) {
+      n.textContent.split(/\r?\n[ \t\u00a0]*\r?\n/).forEach((part, i) => {
+        if (i) run = null;
+        if (part.trim() || (run && part)) flow(n).appendChild(doc.createTextNode(part));
+      });
+      n.remove();
+    } else if (n.nodeType === 1 && INLINE.test(n.tagName)) flow(n).appendChild(n);
+    else run = null;
   }
   const empty = () => root.querySelectorAll('p,h2,h3,h4,li,figure,blockquote,strong,em,b,i').forEach(e => { if (!e.textContent.trim() && !e.querySelector('img')) e.remove(); });
   empty(); empty();
