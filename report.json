@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-30T21:24:39.364Z",
+  "built": "2026-12-30T22:07:42.400Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -449,31 +449,16 @@
           ]
         },
         {
-          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
-          "link": "https://www.cabletv.com/entertainment/yellowjackets-season-5-renewal",
-          "date": "2026-12-16T22:04:54",
+          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
+          "link": "https://www.cabletv.com/sports/watch-chicago-bulls",
+          "date": "2026-12-16T22:34:45",
           "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
+          "issues": []
         },
         {
           "title": "Skydance Brings Paramount Pictures Titles to Movies Anywhere, Opening Up Easier Movie Ownership",
           "link": "https://www.cabletv.com/news/paramount-movies-on-movies-anywhere",
           "date": "2026-12-16T21:32:50",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
-          "link": "https://www.cabletv.com/entertainment/steve-martin-movies-and-tv-shows",
-          "date": "2026-12-16T15:39:00",
           "from": "ctv",
           "issues": [
             "webp-inline-image",
@@ -511,13 +496,6 @@
           "issues": []
         },
         {
-          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
-          "link": "https://www.cabletv.com/entertainment/where-to-watch-werwulf",
-          "date": "2026-12-15T19:56:01",
-          "from": "ctv",
-          "issues": []
-        },
-        {
           "title": "TV Viewing Is Changing, and Fans Have a Lot to Say About It",
           "link": "https://www.cabletv.com/news/tv-viewing-experience-survey",
           "date": "2026-12-15T00:43:56",
@@ -550,13 +528,6 @@
           "title": "WISH-TV and MyINDY-TV 23 Return to DIRECTV After Nearly 7 Years",
           "link": "https://www.cabletv.com/news/wish-tv-back-on-directv",
           "date": "2026-12-11T21:17:30",
-          "from": "ctv",
-          "issues": []
-        },
-        {
-          "title": "Where to Watch ‘Jumanji: Open World’: The Game Finally Breaks Out Into the Real World",
-          "link": "https://www.cabletv.com/entertainment/where-to-watch-jumanji-open-world",
-          "date": "2026-12-11T15:37:49",
           "from": "ctv",
           "issues": []
         },
@@ -1030,7 +1001,7 @@
           "why": "too commercial (11 affiliate links, 11 CTAs)"
         },
         {
-          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
+          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
@@ -1042,11 +1013,19 @@
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
+          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
+        },
+        {
           "title": "The Best Florence Pugh Movies, Ranked by an Expert",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
           "title": "How To Watch NBA Games on TV: Your 2026-2027 Streaming & Channel Guide",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
+        },
+        {
+          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
@@ -1148,6 +1127,10 @@
         {
           "title": "Where to Watch ‘The Masked Singer’ Season 15: A New Production Company Takes the Stage",
           "why": "too commercial (11 affiliate links, 10 CTAs)"
+        },
+        {
+          "title": "Where to Watch ‘Jumanji: Open World’: The Game Finally Breaks Out Into the Real World",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
           "title": "How To Watch the NBA on MLK Day 2027",
@@ -1552,13 +1535,10 @@
           "item 60 thumbnail is WebP",
           "item 61 thumbnail is WebP",
           "item 62 thumbnail is WebP",
-          "item 63 thumbnail is WebP",
-          "item 64 thumbnail is WebP",
-          "item 65 thumbnail is WebP",
-          "item 66 thumbnail is WebP"
+          "item 63 thumbnail is WebP"
         ],
-        "bytes": 894907,
-        "items": 66
+        "bytes": 896452,
+        "items": 63
       }
     },
     "hsi": {
