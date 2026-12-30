@@ -1,13 +1,45 @@
 {
-  "built": "2026-12-30T15:10:56.345Z",
+  "built": "2026-12-30T19:36:18.166Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
       "items": [
         {
+          "title": "The Best New Kids Movies Streaming in January 2027",
+          "link": "https://www.cabletv.com/entertainment/new-kids-movies-to-stream-2",
+          "date": "2026-12-30T17:56:59",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Counting Sheep: The 10 Best Kids Movies to Stream for Free this January",
+          "link": "https://www.cabletv.com/entertainment/best-free-kids-movies",
+          "date": "2026-12-29T20:32:02",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Spider-Man, Meet Mark Rober: 10 of the Best New Kids Shows to Stream This Month",
+          "link": "https://www.cabletv.com/entertainment/new-kids-shows",
+          "date": "2026-12-29T19:00:01",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
           "title": "How Expensive Would A Streaming Service Have to Get Before You’d Cancel? Fans Weigh In",
           "link": "https://www.cabletv.com/news/how-expensive-can-streaming-get-survey",
           "date": "2026-12-29T14:00:33",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -18,6 +50,29 @@
           "title": "MyFree DIRECTV Adds More Free Channels In Time for the Holidays",
           "link": "https://www.cabletv.com/news/myfree-directv-new-channels",
           "date": "2026-12-23T20:49:55",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "He’s Been Chewed Out Before: The 13 Brad Pitt Movies, Ranked",
+          "link": "https://www.cabletv.com/entertainment/brad-pitt-movies",
+          "date": "2026-12-23T16:11:37",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Will There Be Another Season of ‘The Pitt’? Here’s what we know",
+          "link": "https://www.cabletv.com/entertainment/the-pitt-season-4-renewal",
+          "date": "2026-12-23T00:29:23",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -28,6 +83,18 @@
           "title": "It Pains Me to Say It, But The Live-Action Zelda Movie Looks Good, Actually",
           "link": "https://www.cabletv.com/news/the-legend-of-zelda-movie-direct-recap",
           "date": "2026-12-22T18:01:28",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "The Best TV Shows of 2026: 30 Boob-Tube Bangers to Binge",
+          "link": "https://www.cabletv.com/entertainment/best-tv-shows-of-2026",
+          "date": "2026-12-22T16:07:56",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -38,6 +105,7 @@
           "title": "January 2027 Brings a Host of New Anime Titles for the Winter Simulcast Season: Our Picks",
           "link": "https://www.cabletv.com/news/anime-to-watch-winter-2027",
           "date": "2026-12-22T01:20:55",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -48,6 +116,57 @@
           "title": "Cyberattack Disrupts Bill Pay — What Internet and TV Customers Need to Know",
           "link": "https://www.cabletv.com/news/csg-cyberattack-bill-pay",
           "date": "2026-12-21T19:23:11",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 6 TV and Movie Picks (Dec. 21–27)",
+          "link": "https://www.cabletv.com/what-to-watch/december-21-2026",
+          "date": "2026-12-21T18:58:18",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Best Margot Robbie Movies and TV Shows: Ranking Her Most Iconic Roles",
+          "link": "https://www.cabletv.com/entertainment/margot-robbie-movies",
+          "date": "2026-12-21T15:41:52",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Upcoming Anime Simulcasts, Winter 2027: New Anime on Crunchyroll, Netflix, and More",
+          "link": "https://www.cabletv.com/anime/upcoming-anime-simulcasts",
+          "date": "2026-12-21T14:00:51",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Charming Shenanigans: The 10 Best Paul Rudd Movies and TV Shows, Ranked",
+          "link": "https://www.cabletv.com/entertainment/paul-rudd-movies-and-tv-shows",
+          "date": "2026-12-19T22:49:45",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -58,6 +177,7 @@
           "title": "FCC Eases Local TV Ownership Rules — What It Means for TV Fans",
           "link": "https://www.cabletv.com/news/fcc-local-tv-ownership-rules",
           "date": "2026-12-18T18:04:18",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -68,6 +188,18 @@
           "title": "This NWSL Team Will Broadcast Nearly 10 Games for Free Over the Air in 2027",
           "link": "https://www.cabletv.com/news/gotham-fc-signs-deal-with-fox-5-ny",
           "date": "2026-12-18T15:53:51",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Powerfully Paternal: The 10 Best Pedro Pascal Movies and TV Shows, Ranked",
+          "link": "https://www.cabletv.com/entertainment/pedro-pascal-movies-and-tv-shows",
+          "date": "2026-12-18T01:14:42",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -78,6 +210,7 @@
           "title": "YouTube TV Adds More Movies to Select Plans",
           "link": "https://www.cabletv.com/news/youtube-tv-sony-movies",
           "date": "2026-12-17T21:49:15",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -88,7 +221,19 @@
           "title": "Optimum Officially Files For Chapter 11 Bankruptcy: What It Means For Customers and Your Service",
           "link": "https://www.cabletv.com/news/optimum-files-bankruptcy",
           "date": "2026-12-17T13:25:13",
+          "from": "ctv",
           "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
+          "link": "https://www.cabletv.com/entertainment/yellowjackets-season-5-renewal",
+          "date": "2026-12-16T22:04:54",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
             "webp-inline-image",
             "webp-inline-image"
           ]
@@ -97,6 +242,29 @@
           "title": "Skydance Brings Paramount Pictures Titles to Movies Anywhere, Opening Up Easier Movie Ownership",
           "link": "https://www.cabletv.com/news/paramount-movies-on-movies-anywhere",
           "date": "2026-12-16T21:32:50",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
+          "link": "https://www.cabletv.com/entertainment/steve-martin-movies-and-tv-shows",
+          "date": "2026-12-16T15:39:00",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "The Best Florence Pugh Movies, Ranked by an Expert",
+          "link": "https://www.cabletv.com/entertainment/florence-pugh-movies",
+          "date": "2026-12-16T15:19:51",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -107,6 +275,7 @@
           "title": "Skydance Pulls ‘Star Trek’ Plans From Paramount+, Brings The Sci-Fi Titan Over to HBO Max",
           "link": "https://www.cabletv.com/news/star-trek-on-hbo-max",
           "date": "2026-12-15T23:53:22",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -117,6 +286,7 @@
           "title": "Another Regional Sports Network Could Bite the Dust – And It’s A Huge One",
           "link": "https://www.cabletv.com/news/spectrum-sportsnet-to-shut-down",
           "date": "2026-12-15T21:52:38",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -127,12 +297,14 @@
           "title": "Is ‘Crystal Lake’ Returning for Season 2 After Big Streaming Numbers?",
           "link": "https://www.cabletv.com/news/crystal-lake-season-2",
           "date": "2026-12-15T19:59:58",
+          "from": "ctv",
           "issues": []
         },
         {
           "title": "TV Viewing Is Changing, and Fans Have a Lot to Say About It",
           "link": "https://www.cabletv.com/news/tv-viewing-experience-survey",
           "date": "2026-12-15T00:43:56",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -143,12 +315,27 @@
           "title": "Will Netflix Winning Rights to the Men’s World Cup Cost TV Fans More?",
           "link": "https://www.cabletv.com/news/netflix-world-cup-rights",
           "date": "2026-12-14T20:03:51",
+          "from": "ctv",
           "issues": []
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Dec. 14–20)",
+          "link": "https://www.cabletv.com/what-to-watch/december-14-2026",
+          "date": "2026-12-14T17:51:07",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
         },
         {
           "title": "Starlink Cuts Rates in Half Through Christmas — Just Watch Out for Surge Pricing After 6 Months",
           "link": "https://www.cabletv.com/news/starlink-holiday-deal-2026",
           "date": "2026-12-11T21:54:27",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -159,12 +346,14 @@
           "title": "WISH-TV and MyINDY-TV 23 Return to DIRECTV After Nearly 7 Years",
           "link": "https://www.cabletv.com/news/wish-tv-back-on-directv",
           "date": "2026-12-11T21:17:30",
+          "from": "ctv",
           "issues": []
         },
         {
           "title": "Nickelodeon’s “Garfield” Reboot Is A Colorful Trip for New and Old Fans: Our Review",
           "link": "https://www.cabletv.com/news/garfield-2026-review",
           "date": "2026-12-11T14:00:56",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -175,18 +364,43 @@
           "title": "Comcast Stops Selling Xfinity NOW Prepaid Internet and TV to New Customers",
           "link": "https://www.cabletv.com/news/comcast-xfinity-now-prepaid",
           "date": "2026-12-11T00:47:51",
+          "from": "ctv",
           "issues": []
+        },
+        {
+          "title": "He’s a Bad MF: The 10 Best Samuel L. Jackson Movies, Ranked",
+          "link": "https://www.cabletv.com/entertainment/samuel-l-jackson-movies-and-tv-shows",
+          "date": "2026-12-10T19:29:59",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
         },
         {
           "title": "MyFree DIRECTV Adds Premium Streaming Add-Ons, no TV Package Needed",
           "link": "https://www.cabletv.com/news/myfree-directv-add-ons",
           "date": "2026-12-10T01:36:42",
+          "from": "ctv",
           "issues": []
+        },
+        {
+          "title": "By His Name: The 7 Best Timothée Chalamet Movies and TV Shows",
+          "link": "https://www.cabletv.com/entertainment/timothee-chalamet-movies",
+          "date": "2026-12-10T00:06:25",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
         },
         {
           "title": "Will MLB.TV Subscribers Be Charged for 2027 During the Lockout?",
           "link": "https://www.cabletv.com/news/mlb-tv-billing-delay-mlb-lockout",
           "date": "2026-12-09T18:06:51",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -197,7 +411,54 @@
           "title": "Verizon Acquires Fiber ISP Fidium: What You Need To Know",
           "link": "https://www.cabletv.com/news/verizon-fidium-merger-announced",
           "date": "2026-12-09T16:47:23",
+          "from": "ctv",
           "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "From Disney Darling to Hollywood Heavyweight: Selena Gomez’s 13 Best Movie and TV Roles, Ranked",
+          "link": "https://www.cabletv.com/entertainment/selena-gomez-movies-and-shows",
+          "date": "2026-12-08T19:36:32",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Dec. 7–13, 2026)",
+          "link": "https://www.cabletv.com/what-to-watch/december-7-2026",
+          "date": "2026-12-07T18:21:28",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "From Drogo to Lobo: The 10 Best Jason Momoa Movies and Shows",
+          "link": "https://www.cabletv.com/entertainment/jason-momoa-movies-and-shows",
+          "date": "2026-12-05T15:33:04",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Are You Not Entertained?! The 10 Best Russell Crowe Roles",
+          "link": "https://www.cabletv.com/entertainment/russell-crowe-movies-and-tv-shows",
+          "date": "2026-12-05T15:29:27",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
             "webp-inline-image",
             "webp-inline-image"
           ]
@@ -206,6 +467,7 @@
           "title": "The MLB Lockout Is Here. How Many Games Could Fans Miss on TV?",
           "link": "https://www.cabletv.com/news/mlb-lockout-games-missed",
           "date": "2026-12-04T16:52:22",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -216,6 +478,29 @@
           "title": "What the Hulu–Disney+ App Merger Means for TV Fans so Far",
           "link": "https://www.cabletv.com/news/disney-plus-hulu-app-merger",
           "date": "2026-12-03T22:26:57",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Tom Cruise’s Best Roles in Movies: Top Ten Most Rewatchable Films",
+          "link": "https://www.cabletv.com/entertainment/best-tom-cruise-roles",
+          "date": "2026-12-03T15:46:06",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Big Guy, Bigger Chaos: David Harbour’s 10 Best Movies and TV Shows, Ranked",
+          "link": "https://www.cabletv.com/entertainment/david-harbour-movies-and-tv-shows",
+          "date": "2026-12-03T01:20:52",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -226,6 +511,18 @@
           "title": "The Disney+/Hulu “Merger” is Here, But It’s Not What Subscribers Expected.",
           "link": "https://www.cabletv.com/news/disney-plus-live-tv-rollout",
           "date": "2026-12-02T22:06:39",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "From Princesses to Monsters: The 7 Best Anne Hathaway Movies and TV Shows",
+          "link": "https://www.cabletv.com/entertainment/anne-hathaway-movies-and-tv-shows",
+          "date": "2026-12-02T16:24:17",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -236,6 +533,7 @@
           "title": "Xfinity Announces Bill Increases for TV, Phone Customers",
           "link": "https://www.cabletv.com/news/xfinity-price-increase-december-2026",
           "date": "2026-12-01T23:50:23",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -246,21 +544,88 @@
           "title": "EuroLeague Basketball Finds US Broadcast Replacement After FanDuel TV Phaseout",
           "link": "https://www.cabletv.com/news/euroleague-broadcast-rights-yahoo-sports",
           "date": "2026-12-01T19:05:56",
+          "from": "ctv",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
             "webp-inline-image"
           ]
+        },
+        {
+          "title": "Jeremy Allen White’s Best Roles: Top 10, Ranked",
+          "link": "https://www.cabletv.com/entertainment/best-jeremy-allen-white-roles",
+          "date": "2026-12-01T16:29:26",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "The Best New Kids Movies Streaming in December",
+          "link": "https://www.cabletv.com/entertainment/new-kids-movies-to-stream",
+          "date": "2026-12-01T14:30:24",
+          "from": "ctv",
+          "issues": []
         }
       ],
       "skipped": [
+        {
+          "title": "Where to Watch ‘Ghosts’: Season 6 Gets a Twice-Weekly Schedule on CBS",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Surviving a Scandal’: The ABC Docuseries Streams on Disney+ and Hulu",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "New Year Savings: Fiber Internet Deal Pays Up to $300 Back on New Signups by January 6",
+          "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Where to Watch ‘Baywatch’: The New Series Brings Hobie Buchannon Back to FOX",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘The Rockford Files’: David Boreanaz’s Reboot on NBC and Peacock",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘When Calls the Heart’ Season 14: Hope Valley Plans a Wedding",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Pendulum’: Joseph Gordon-Levitt Joins a Sinister Retreat",
+          "why": "title: ^where to watch"
+        },
         {
           "title": "New Year Savings: Free Samsung TV or Up to $300 in Gift Cards From Frontier",
           "why": "title: gift cards?"
         },
         {
+          "title": "Late-Night TV Show Lineups This Week: Kimmel, Fallon, Meyers, and More (Dec. 28–Jan. 3)",
+          "why": "excluded category; title: lineups? this week"
+        },
+        {
           "title": "New Year Savings: Free Samsung TV Deal From AT&T",
           "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Where to Watch ‘NCIS: Sydney’ Season 4: NCIS Returns Down Under",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘The Beekeeper 2’: This Time, the Beekeepers Are the Villains",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "How To Watch the 2027 Golden Globes: Channels, Date, Time, and More",
+          "why": "title: ^how to watch"
+        },
+        {
+          "title": "Where to Watch ‘Ginny & Georgia’ Season 4: The Show’s Shortest Wait Between Seasons",
+          "why": "title: ^where to watch"
         },
         {
           "title": "Need a Last-Minute Christmas Gift? Here Are 14 Streaming Gift Cards You Can Send Instantly",
@@ -271,8 +636,52 @@
           "why": "title: \\bdeals?\\b"
         },
         {
+          "title": "Where to Watch ‘Ahsoka’ Season 2: Hayden Christensen’s Anakin Is Back",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘The Rookie’ Season 9: Chenford’s Proposal Ended in a Kidnapping",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Mayor of Kingstown’ Season 5: The Final Season Almost Didn’t Happen",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Matlock’ Season 3: An 18-Month Time Jump and a New Law Firm",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Clayface’: VOD, Streaming, and More",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘The Rookie North’: John Nolan Crosses Over for the Premiere",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Will Trent’ Season 5: The GBI Has a New Boss",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch the Critics Choice Awards 2027: ‘The Odyssey’ Breaks Nominations Record",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Dick Clark’s New Year’s Rockin’ Eve 2027′: Live on ABC and Disney+",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Emily in Paris’ Season 6: The Final Season Takes Emily to Greece and Monaco",
+          "why": "title: ^where to watch"
+        },
+        {
           "title": "Give Yourself the Gift of a Lower Internet Bill: Brightspeed Just Paired $120 in Savings With a $250 Reward Card",
           "why": "title: \\$\\d+ (in )?savings"
+        },
+        {
+          "title": "Where To Watch “The Pitt”: Season 3 Will Be Streaming Soon",
+          "why": "title: ^where to watch"
         },
         {
           "title": "Hallmark Movies Now Streaming on Disney+ and Hulu in New Deal",
@@ -283,8 +692,36 @@
           "why": "title: \\bdeals?\\b"
         },
         {
+          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where To Watch ‘The Further Mis-Adventures of Cliff Booth’: From IMAX to Netflix",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where To Watch ‘The Day the Music Died’: The ‘American Pie’ Doc Is Streaming Now",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Harry Potter’: Season 1 Keeps the Book’s Original British Title",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘The Masked Singer’ Season 15: A New Production Company Takes the Stage",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where to Watch ‘Jumanji: Open World’: The Game Finally Breaks Out Into the Real World",
+          "why": "title: ^where to watch"
+        },
+        {
           "title": "Keep Your Family Connected This Holiday Season With Xfinity Fiber-Powered Internet and Xfinity Mobile",
           "why": "title: ^(get|keep) your\\b"
+        },
+        {
+          "title": "Where to Watch ‘Mayfair Witches: Salem Coven’: Season 3 Traps Rowan in Salem",
+          "why": "title: ^where to watch"
         },
         {
           "title": "Last Chance: Score Up to a $200 Amazon Gift Card With Select Verizon Internet Plans",
@@ -295,8 +732,40 @@
           "why": "title: ^(get|keep) your\\b"
         },
         {
+          "title": "Where To Watch ‘Avengers: Doomsday’: Robert Downey Jr. Returns as the Villain",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "How to Watch Every Marvel Movie and Series in Order",
+          "why": "title: ^how to watch"
+        },
+        {
+          "title": "Where To Watch ‘Practical Magic 2’: The Hit Sequel Comes to Streaming This Week",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "Where To Watch ‘Dune’: Catch Up Before ‘Part Three’ Hits Theaters Dec. 18",
+          "why": "title: ^where to watch"
+        },
+        {
           "title": "Missed Black Friday? Optimum Just Extended Its Biggest Holiday Deals Into Cyber Week (Including $600 Gift Cards)",
           "why": "title: \\bdeals?\\b"
+        },
+        {
+          "title": "Hot Love on Ice: The Spiciest Heated Rivalry Episodes",
+          "why": "title: spiciest|steamiest|sexiest"
+        },
+        {
+          "title": "Where To Watch Only Murders in the Building: Season 6 Takes the Case to London",
+          "why": "title: ^where to watch"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 30–Dec. 6, 2026)",
+          "why": "too old"
+        },
+        {
+          "title": "Best David Tennant Movies and TV Shows: Ranking His Most Iconic Roles",
+          "why": "too old"
         },
         {
           "title": "Best Black Friday Streaming Deals for 2026: Save on Disney+, HBO Max, Paramount+, and More",
@@ -305,6 +774,10 @@
         {
           "title": "Save $1,000+ On TVs, Internet, And More With These Black Friday 2026 Deals",
           "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Where To Watch ‘Violent Night 2’: Theaters and Streaming Rights",
+          "why": "too old; title: ^where to watch"
         },
         {
           "title": "Are Media Mergers Good for TV Fans? The Hidden Truth Behind Modern Streaming.",
@@ -323,8 +796,24 @@
           "why": "too old; title: \\bdeals?\\b"
         },
         {
+          "title": "Where To Watch The Lord of the Rings Movies and Shows: Middle-earth Is Split Between Two Streamers",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 23–29)",
+          "why": "too old"
+        },
+        {
           "title": "Look Out, the Best Black Friday Streaming Deal of the Year Just Dropped",
           "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Daisy Edgar-Jones’ Best Movies and Top TV Show Appearances",
+          "why": "too old"
+        },
+        {
+          "title": "9 Best Jeremy Strong Movies and TV Shows to Stream Now, Ranked",
+          "why": "too old"
         },
         {
           "title": "This Year’s Macy’s Thanksgiving Day Parade Will Look a Lot Different for Broadway Fans",
@@ -333,6 +822,10 @@
         {
           "title": "Black Friday 2026 Deals: Save $300+ On This Slim Designer 4K Art TV",
           "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Beyond Rudolph: 10 Strange Christmas Specials You Need To See",
+          "why": "too old"
         },
         {
           "title": "Major League Volleyball Lands ESPN, NBC Sports in Landmark Media Deal",
@@ -347,16 +840,52 @@
           "why": "too old; title: \\bdeals?\\b"
         },
         {
+          "title": "Best Jacob Elordi Movies and TV Shows: Ranking His Most Iconic Roles",
+          "why": "too old"
+        },
+        {
+          "title": "The 12 Spiciest ‘Euphoria’ Episodes: From Hazing Violence to That Infamous Bathroom Scene",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
           "title": "DIRECTV’s Early Black Friday Deal Slashes Live TV to $50 (Plus Two Free Streaming Perks)",
           "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Which Actors Have Played James Bond? Every Bond Actor Since 1962",
+          "why": "too old"
         },
         {
           "title": "T-Mobile Is Giving Away Free iPhone 18 Pros for Black Friday — Even If You Don’t Have a Phone to Trade In",
           "why": "too old"
         },
         {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 16 – 22)",
+          "why": "too old"
+        },
+        {
+          "title": "How to Watch Percy Jackson: Where to Stream All Three Seasons",
+          "why": "too old; title: ^how to watch"
+        },
+        {
+          "title": "Skip the Standards: 13 Underrated Christmas Movies To Shake Up Your Holiday Watchlist",
+          "why": "too old"
+        },
+        {
           "title": "Black Friday 2026 Deals: Save More Than $1,500 On This Huge TCL TV",
           "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Where To Watch ‘Blade Runner 2099’ on Streaming and Cable",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "What Channel Is Discovery Family On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "Where To Watch ‘Other Mommy’: Is Jessica Chastain’s Doppelganger Horror Streaming?",
+          "why": "too old; title: ^where to watch"
         },
         {
           "title": "The James Gunn Era is Over, Says Newly Merged Skydance: What Does This Mean for DC Fans?",
@@ -367,12 +896,40 @@
           "why": "too old; excluded category; title: % off"
         },
         {
+          "title": "What Channel Is Charge! On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Oxygen On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 6 TV and Movie Picks (Nov. 9–15)",
+          "why": "too old"
+        },
+        {
           "title": "Black Friday 2026 Deals: Save $50 on Apple AirPods Pro 3",
           "why": "too old; excluded category; title: \\bdeals?\\b"
         },
         {
+          "title": "Our Most-Anticipated New and Upcoming Animated Shows in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "Based on Real Events: The 9 Best True Crime Documentaries",
+          "why": "too old"
+        },
+        {
           "title": "Want a Free TV for the Holidays? Verizon’s Early Black Friday Deal Has You Covered.",
           "why": "too old; title: \\bdeals?\\b"
+        },
+        {
+          "title": "Soapy, Sexy, Trashy: The 8 Spiciest Episodes of ‘The Hunting Wives’",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
+          "title": "Turkey TV: The 10 Best Thanksgiving Episodes",
+          "why": "too old"
         },
         {
           "title": "You Can Watch About 475 NBA G League Games for Free This Season — Here’s How",
@@ -391,7 +948,163 @@
           "why": "too old; excluded category"
         },
         {
+          "title": "Where To Watch ‘Godzilla Minus Zero’: It’s the First Japanese Film Shot for IMAX",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "Where To Watch ‘Wild Horse Nine’: Martin McDonagh Sends the CIA to Easter Island",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "What Channel Is Cooking Channel On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Destination America On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Discovery Life On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is BYUtv On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is FXM On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is HITN On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is HLN On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is C-SPAN On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Nick at Nite On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is CNN en Español On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is CNN International On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Cleo TV On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is TV Land On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Discovery en Español On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "Speed, Spies, and Witches: Sandra Bullock’s 9 Best Roles",
+          "why": "too old"
+        },
+        {
+          "title": "Where To Watch ‘Euphoria’: Is Season 3 the Final Chapter?",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "What Channel Is Hallmark Mystery On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is BabyFirst TV On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is BBC America On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is FOX Weather On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Fox Business Network On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is NewsNation On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Great American Family On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Fuse On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 2–8)",
+          "why": "too old"
+        },
+        {
           "title": "Optimum Prepares to File for Bankruptcy — What It Means for Customers",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "What Channel Is INSP On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is C-SPAN2 On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is BET Her On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Boomerang On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is American Heroes Channel On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is AXS TV On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Travel Channel On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is BBC News On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is CNBC World On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is aspireTV On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is REELZ On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "7 Horror Movies to Stream This Halloween, Ranked by Superfans",
           "why": "too old"
         },
         {
@@ -400,6 +1113,30 @@
         },
         {
           "title": "The 8 Spiciest Episodes of ‘House of the Dragon’: From the Cursed Wedding to That Impromptu Kiss",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
+          "title": "Want to Watch Every Chronicles of Narnia Movie? I Tracked Them All Down.",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Where To Watch ‘The Odyssey’: Nolan Shot Every Frame on IMAX Film",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "Nicole Kidman’s Best Roles in Movies and TV",
+          "why": "too old"
+        },
+        {
+          "title": "10 Best Fall Movies to Watch This Season (That Aren’t Halloween Picks)",
+          "why": "too old"
+        },
+        {
+          "title": "What Channel Is MS NOW On?",
+          "why": "too old; excluded category; title: ^what channel is"
+        },
+        {
+          "title": "Emotional ESPN Documentary Follows NYC Marathon Runners Dealing With Addiction",
           "why": "too old"
         },
         {
@@ -407,7 +1144,23 @@
           "why": "too old; excluded category; title: \\bdeals?\\b"
         },
         {
+          "title": "What Channel Is Fox News On?",
+          "why": "too old; excluded category; title: ^what channel is"
+        },
+        {
+          "title": "Your Room Is Ready: The 9 Spiciest Episodes of ‘The White Lotus’",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
+          "title": "What Channel Is CNN On?",
+          "why": "too old; excluded category; title: ^what channel is"
+        },
+        {
           "title": "Tired of TV Ad Tracking? Why People Are Using AI To Dumb Down Smart TVs",
+          "why": "too old"
+        },
+        {
+          "title": "Sparkly Vampires, Dark Heroes: Robert Pattinson’s Top 10 Roles",
           "why": "too old"
         },
         {
@@ -415,8 +1168,24 @@
           "why": "too old; title: \\bdeals?\\b"
         },
         {
+          "title": "Gojira Plus 38: How To Watch All the Godzilla Movies",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "They Float! How to Watch Every IT Movie and Show in Order",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 6 TV and Movie Picks (Oct. 26–Nov. 1)",
+          "why": "too old"
+        },
+        {
           "title": "How To Watch the 2026 Midterm Elections",
           "why": "too old; title: ^how to watch"
+        },
+        {
+          "title": "Be A Goldfish: Where To Watch ‘Ted Lasso’",
+          "why": "too old"
         },
         {
           "title": "9 Channels Will Air Super Bowl LXI, and Star Wars Is Involved",
@@ -431,6 +1200,18 @@
           "why": "too old"
         },
         {
+          "title": "Where To Watch the ‘Meet the Parents’ Movies Before ‘Focker-in-Law’: Only One Is on a Streaming Service",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "What Channel Is ION Mystery On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "The Best Horror Anime On Streaming — Spooky Stories on Crunchyroll and Netflix",
+          "why": "too old"
+        },
+        {
           "title": "Amazon Prime Video and DIRECTV Offer the Best Cheap NBA Deals This Season",
           "why": "too old; excluded category; title: \\bdeals?\\b"
         },
@@ -439,11 +1220,39 @@
           "why": "too old"
         },
         {
+          "title": "Where To Watch ‘The Hunger Games’ Before ‘Sunrise on the Reaping’: The Entire Franchise Just Switched Streaming Homes",
+          "why": "too old; title: ^where to watch"
+        },
+        {
           "title": "DIRECTV Takes a Page From YouTube TV With This Expanded Sports Feature",
           "why": "too old"
         },
         {
           "title": "Where To Watch Every Dexter Series Ahead of “Dexter: Resurrection” Season 2 on Streaming and Cable",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 6 TV and Movie Picks (Oct. 19–25)",
+          "why": "too old"
+        },
+        {
+          "title": "C’est Très Bon! The Spiciest ‘Emily in Paris’ Episodes",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
+          "title": "‘Doctor Who’ Is Coming Back for a Special Movie Event, in Theaters One Night Only",
+          "why": "too old"
+        },
+        {
+          "title": "The Spiciest Episodes in Every ‘Bridgerton’ Season So Far, from Polin to Benophie",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
+          "title": "Where To Watch ‘The Hunting Wives’: It Was Never Supposed to Be a Netflix Show",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "Where To Watch ‘Stick’ Season 2: Owen Wilson’s Washed-Up Pro Is Plotting His Own Comeback",
           "why": "too old; title: ^where to watch"
         },
         {
@@ -455,11 +1264,35 @@
           "why": "too old"
         },
         {
+          "title": "The Spiciest Episodes of American Horror Story",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
           "title": "Where To Watch ‘Crystal Lake’: The Writer Who Created Jason’s Mom Is Back",
           "why": "too old; title: ^where to watch"
         },
         {
+          "title": "The 9 Spiciest ‘Minx’ Episodes: From Full-Frontal Male Nudity to Even More Full-Frontal Male Nudity",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Oct. 12–18)",
+          "why": "too old"
+        },
+        {
+          "title": "What Channel Is TNT On?",
+          "why": "too old; excluded category; title: ^what channel is"
+        },
+        {
           "title": "‘Bridgerton’ Prequel in the Works at Netflix: The Untitled Lady Violet Project",
+          "why": "too old"
+        },
+        {
+          "title": "Where to Watch ‘Avatar Aang: The Last Airbender’ and the Whole Avatar Series in Chronological Order",
+          "why": "too old; title: ^where to watch"
+        },
+        {
+          "title": "Binge or Cringe: Is ‘Avatar: Seven Havens’ a Worthy Successor to ‘The Last Airbender?’",
           "why": "too old"
         },
         {
@@ -471,6 +1304,10 @@
           "why": "too old"
         },
         {
+          "title": "Code Red: The 13 Spiciest “Grey’s Anatomy” Episodes",
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
           "title": "Last-Minute Prime Day Streaming Deals — How to Lock In Discounts Before Time Runs Out",
           "why": "too old; excluded category; title: \\bdeals?\\b"
         },
@@ -479,11 +1316,35 @@
           "why": "too old"
         },
         {
-          "title": "Top Sports Streaming Services for NFL, NBA, MLB, and Soccer Fans",
+          "title": "Noire Grimoire: The 10 Best Black Horror Movies",
           "why": "too old"
         },
         {
+          "title": "How to Watch All of the Spider-Man Movies, Including ‘Brand New Day’",
+          "why": "too old; excluded category; title: ^how to watch"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Oct. 5–11)",
+          "why": "too old"
+        },
+        {
+          "title": "What Channel Is HISTORY Channel On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "What Channel Is Discovery Channel On?",
+          "why": "too old; title: ^what channel is"
+        },
+        {
+          "title": "Top Sports Streaming Services for NFL, NBA, MLB, and Soccer Fans",
+          "why": "too old; excluded category"
+        },
+        {
           "title": "The Combined HBO Max/Paramount+ Streaming Service May Be Too Expensive For Consumers",
+          "why": "too old"
+        },
+        {
+          "title": "Movies on TV for Halloween Schedule 2026: ‘Hocus Pocus’ Out-Airs Every Slasher",
           "why": "too old"
         },
         {
@@ -491,7 +1352,67 @@
           "why": "too old; title: ^where to watch"
         },
         {
+          "title": "650 Hours of Horror: How to Watch AMC FearFest (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "Huluween: Halloween Movies and Shows on Hulu and Disney+",
+          "why": "too old"
+        },
+        {
+          "title": "How to Watch Freeform’s 31 Nights of Halloween",
+          "why": "too old; title: ^how to watch"
+        },
+        {
+          "title": "Upcoming Anime Simulcasts, Fall 2026: New Anime on Crunchyroll, Netflix, and More",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Halloween: The Ultimate Horror Streaming Guide (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "It Came From Within: The 10 Best Body Horror Movies",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on Tubi (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on Shudder (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on Screambox (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on Prime Video (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on Peacock (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on Paramount+ (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on Netflix (2026)",
+          "why": "too old"
+        },
+        {
           "title": "Disney’s Monstober Schedule 2026: Is the Spooky Tradition Back for Another Year?",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on HBO Max (2026)",
+          "why": "too old"
+        },
+        {
+          "title": "31 Days of Horror Movies on Hulu (2026)",
           "why": "too old"
         },
         {
@@ -500,6 +1421,10 @@
         },
         {
           "title": "Best Home Internet Services Across the US in 2026",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Sept. 28–Oct. 4)",
           "why": "too old"
         },
         {
@@ -516,23 +1441,47 @@
         },
         {
           "title": "Why Your WiFi Router Matters More Than Your Plan Tier",
-          "why": "too old"
+          "why": "too old; excluded category"
         },
         {
           "title": "A New Era of NHL Broadcasting in Canada Is Around the Corner, And Fans Hate It",
           "why": "too old"
         },
         {
-          "title": "How Real Customers Rated gFiber in Our 2026 Customer Satisfaction Survey",
+          "title": "The Most Disturbing Moments in Kids Movies: Perfect for Halloween Frights",
           "why": "too old"
+        },
+        {
+          "title": "How Real Customers Rated gFiber in Our 2026 Customer Satisfaction Survey",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Pop One In: How to Watch the V/H/S Movies in Order",
+          "why": "too old; excluded category"
         },
         {
           "title": "2 in 5 Sports Fans Skipped Subscriptions in Favor of These Hacks",
           "why": "too old"
         },
         {
+          "title": "Art Is Subjective: How to Watch the Terrifier Movies in Order",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Mind Melt: The 10 Best Psychological Horror Films",
+          "why": "too old"
+        },
+        {
           "title": "Don’t Overpay for Hockey: Stream the NHL Season with DIRECTV’s MySports Deal",
           "why": "too old; excluded category; title: \\bdeals?\\b"
+        },
+        {
+          "title": "The Best Scary Movies for Kids: Family-Friendly Halloween Movies",
+          "why": "too old"
+        },
+        {
+          "title": "Not Too Scary: The Top 10 Family Halloween Movies",
+          "why": "too old"
         },
         {
           "title": "California Attorney General Reaches Settlement With Paramount Skydance",
@@ -543,6 +1492,10 @@
           "why": "too old; excluded category"
         },
         {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Sept. 21–27)",
+          "why": "too old"
+        },
+        {
           "title": "‘Saturday Night Live’ Season 52, Revealed: New Cast Members, Hosts, Premiere Date, and More",
           "why": "too old"
         },
@@ -551,7 +1504,47 @@
           "why": "too old; excluded category"
         },
         {
+          "title": "How To Watch the Sacramento Kings: 2026-2027 Season TV Guide",
+          "why": "too old; excluded category; title: ^how to watch"
+        },
+        {
+          "title": "YOLO: Best Horror Movies of the 2010s",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch the Oklahoma City Thunder: 2026-2027 Season TV Guide",
+          "why": "too old; excluded category; title: ^how to watch"
+        },
+        {
+          "title": "Like and Sub-scream: 7 YouTuber-Made Horror Movies You Need To Watch",
+          "why": "too old"
+        },
+        {
+          "title": "Cover Your Eyes: The 10 Scariest Horror Movies of the 2000s",
+          "why": "too old"
+        },
+        {
           "title": "‘Oh, Mary!’ Becomes the Latest Broadway Show to Hit Streaming",
+          "why": "too old"
+        },
+        {
+          "title": "Watch Scary Movies, Get Paid: Apply for Our Halloween Thrillternship",
+          "why": "too old; excluded category"
+        },
+        {
+          "title": "Get Yer Thrills: The Top 10 Thriller Movies of All Time",
+          "why": "too old"
+        },
+        {
+          "title": "Best in Show: The 10 Best Werewolf Movies",
+          "why": "too old"
+        },
+        {
+          "title": "The Best PG-13 Horror Movies to Stream in 2026",
+          "why": "too old"
+        },
+        {
+          "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Sept. 14–20)",
           "why": "too old"
         },
         {
@@ -559,792 +1552,12 @@
           "why": "too old"
         },
         {
-          "title": "44% of Sports Fans Follow a Second Game on Their Phones. Here Are the Best Multiview Options.",
+          "title": "The Best Halloween Movies to Stream in 2026",
           "why": "too old"
         },
         {
-          "title": "Short Cuts: The 18 Best Movies Under 90 Minutes",
-          "why": "too old"
-        },
-        {
-          "title": "Nearly Half of Sports Fans Have a Subscription Problem",
-          "why": "too old"
-        },
-        {
-          "title": "Stream NFL Games for Less: Score the Best Peacock Deal Ahead of Kickoff",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
-        },
-        {
-          "title": "Better Late Than Never: YouTube TV Fully Integrates ESPN Unlimited Into Its Platform",
-          "why": "too old"
-        },
-        {
-          "title": "YouTube TV and DIRECTV Subscribers, Here’s How to Claim Your Settlement Money",
-          "why": "too old"
-        },
-        {
-          "title": "Spectrum-Cox Merger Update: Will Your Bill And Service Change?",
-          "why": "too old"
-        },
-        {
-          "title": "You Can Score NFL Sunday Ticket for Just $30 on YouTube TV Right Now — Here’s How",
+          "title": "NHL Local TV Channels Shift Again for the 2026–2027 Season",
           "why": "too old; excluded category"
-        },
-        {
-          "title": "Apple TV, Once An Affordable Option, Just Got Another Price Increase",
-          "why": "too old"
-        },
-        {
-          "title": "Hulu’s Best Comedy Is Coming Back This Winter, So Now’s The Time to Resubscribe",
-          "why": "too old"
-        },
-        {
-          "title": "Live Sports Playbook: What US Fans Pay to Watch in 2026",
-          "why": "too old"
-        },
-        {
-          "title": "Disney+ Adds Free Live College Football — Here’s How to Watch for Less",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "RedZone During US Open a ‘Major Step Forward’ for Tennis Fans, McEnroe Says",
-          "why": "too old"
-        },
-        {
-          "title": "ESPN Unlimited Will Get Its First Price Increase, Alongside ESPN Select and Disney Bundle",
-          "why": "too old"
-        },
-        {
-          "title": "Li’l Death: Where to Watch ‘Teenage Sex and Death at Camp Miasma’",
-          "why": "too old"
-        },
-        {
-          "title": "It’s Time for Peacock’s Annual Price Increase. Here’s What You Need to Know.",
-          "why": "too old"
-        },
-        {
-          "title": "Back-to-School Wireless Savings: T-Mobile Drops $30 Student Rates",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "New ‘Bluey,’ ‘Frozen’ Three-quel, and Live-Action Rapunzel: Everything You Missed at D23",
-          "why": "too old"
-        },
-        {
-          "title": "Spectrum-Cox Merger Finalized: What Happens Next to Your Cable Plan",
-          "why": "too old"
-        },
-        {
-          "title": "The Best Student Discounts for Streaming: Pay Less With These Deals for College Students",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
-        },
-        {
-          "title": "The 2026-2027 NBA Schedule Is Out: Which Teams Have the Most and Fewest National TV Games?",
-          "why": "too old"
-        },
-        {
-          "title": "Score a Free Season of NFL Sunday Ticket with Verizon’s Big Fall Deal",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
-        },
-        {
-          "title": "New ‘Dimension 20’ Main Cast Season Revealed: Toylight",
-          "why": "too old"
-        },
-        {
-          "title": "The Jonas Brothers Return to Disney With New Video Podcast Ahead of ‘Camp Rock 3’",
-          "why": "too old"
-        },
-        {
-          "title": "Disney+ Will Simulcast More College Football as Disney Bets on Sports to Drive Bundle Upgrades",
-          "why": "too old"
-        },
-        {
-          "title": "Broadcast Monopolies Just Became More Powerful, Thanks to Controversial FCC Vote",
-          "why": "too old"
-        },
-        {
-          "title": "Switch to AT&T and Score a Free iPhone 17 Pro, Plus Up to $1,000 in Savings",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Netflix Theft Leads to $105 Million Lawsuit Over Missing Nicolas Cage Movie Screener",
-          "why": "too old"
-        },
-        {
-          "title": "Paramount Delays Merger With Warner Bros. — Here’s Why",
-          "why": "too old"
-        },
-        {
-          "title": "Your YouTube Premium Subscription Just Got a Lot More Valuable, Thanks to Peacock",
-          "why": "too old"
-        },
-        {
-          "title": "US Judge Pauses Paramount-Warner Bros. Merger — For Now",
-          "why": "too old"
-        },
-        {
-          "title": "Back-to-School Savings: Xfinity Unveils Exclusive Student Deals with $200 Gift Cards and Free Peacock",
-          "why": "too old; excluded category; title: \\bdeals?\\b"
-        },
-        {
-          "title": "Sophie Thatcher’s 8 Best Performances: ‘Yellowjackets,’ Star Wars, and More",
-          "why": "too old"
-        },
-        {
-          "title": "We Need a Bigger Boat! Where To Watch Shark Week 2026",
-          "why": "too old"
-        },
-        {
-          "title": "Fubo is Raising Prices By $15—Here’s How It Justifies the Increase",
-          "why": "too old"
-        },
-        {
-          "title": "Bundesliga Moves to USA Network and Fandango in New U.S. Rights Deal",
-          "why": "too old; title: \\bdeals?\\b"
-        },
-        {
-          "title": "Catty, Cringey, Lusty! 8 New Reality Series Streaming in July",
-          "why": "too old"
-        },
-        {
-          "title": "DIRECTV Slashes Sports Prices Just in Time for the World Cup Final",
-          "why": "too old"
-        },
-        {
-          "title": "California Leads 12-State Effort to Block Paramount/Warner Bros. Deal",
-          "why": "too old; title: \\bdeals?\\b"
-        },
-        {
-          "title": "World Cup Viewership Hits Record Highs: Will Casual Soccer Viewing Continue?",
-          "why": "too old"
-        },
-        {
-          "title": "If You’re a PAW Patrol Fan, There’s Only One Streaming Service You NEED to Have",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "How Much Does a Movie Ticket Cost in 2026? State-by-State Prices and Date Night Totals.",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "No Refunds: Playstation Takes Movies Away From Customers Who Purchased VOD",
-          "why": "too old"
-        },
-        {
-          "title": "New Streaming This Week (July 6, 2026): ‘Ghost in the Shell,’ ‘The Westies,’ and ‘Backrooms’ Top the List",
-          "why": "too old"
-        },
-        {
-          "title": "Apple TV is Giving Out Free 4K Upgrades to Its Customers",
-          "why": "too old"
-        },
-        {
-          "title": "‘Apothecary Diaries’ Movie, ‘Delicious in Dungeon’ Season 2, and More From Anime Expo 2026",
-          "why": "too old"
-        },
-        {
-          "title": "24 Best Fourth of July Movies (and Where To Stream Them in 2026)",
-          "why": "too old"
-        },
-        {
-          "title": "America 250 Deals for July 4th: Discounted iPhones, $250 off TV, and More",
-          "why": "too old; title: \\bdeals?\\b"
-        },
-        {
-          "title": "Visión de Campo: Peacock Unveils New Feature for Select World Cup Knockout Matches",
-          "why": "too old"
-        },
-        {
-          "title": "Sick of Loud Ads on Streaming Services? New Law Goes Into Effect July 1.",
-          "why": "too old"
-        },
-        {
-          "title": "Comcast Says Goodbye to NBCUniversal—Is It Thinking of Selling?",
-          "why": "too old"
-        },
-        {
-          "title": "17 Best Returning Shows of 2026: Your Ultimate Premiere Guide",
-          "why": "too old"
-        },
-        {
-          "title": "Jalen Brunson, Messi, Shohei Ohtani Highlight 2026 ESPYs Nominations",
-          "why": "too old"
-        },
-        {
-          "title": "Premier League Fixtures Released: 2026-2027 Opening Weekend Schedule and Broadcast Changes",
-          "why": "too old"
-        },
-        {
-          "title": "Sharing Your Netflix Account Just Got Easier (But Not Any Cheaper)",
-          "why": "too old"
-        },
-        {
-          "title": "DIRECTV Adds AMC+, Shudder, Fanatiz to Genre Packs",
-          "why": "too old"
-        },
-        {
-          "title": "‘The Amazing Digital Circus’ Is Over. Here’s What to Watch Next.",
-          "why": "too old"
-        },
-        {
-          "title": "Streaming This Week: Some Sweetness, Some Spice, and Some Secrets",
-          "why": "too old"
-        },
-        {
-          "title": "Caitlin Clark, Trinity Rodman, and More to Highlight New ESPN Sunday Showcase",
-          "why": "too old"
-        },
-        {
-          "title": "Fox Corporation is Expanding Past Sports and News, Buying Roku For $22 Billion",
-          "why": "too old"
-        },
-        {
-          "title": "From Messi’s Farewell to Haaland’s Debut: 7 Players To Watch at the 2026 FIFA World Cup",
-          "why": "too old"
-        },
-        {
-          "title": "The 10 Best TV and Movie Dads of All Time, Ranked",
-          "why": "too old"
-        },
-        {
-          "title": "2026 World Cup Deals Broken Down: Which Ones Are Worth Your Money?",
-          "why": "too old; title: \\bdeals?\\b"
-        },
-        {
-          "title": "More Soccer Fans Choose DIRECTV Than Any Other Streamer",
-          "why": "too old"
-        },
-        {
-          "title": "DIRECTV Expands Telemundo Reach to 98% of Hispanic TV Homes Ahead of World Cup",
-          "why": "too old"
-        },
-        {
-          "title": "No ‘Doctor Who’ Christmas Special This Year, As Russell T. Davies Exits Production",
-          "why": "too old"
-        },
-        {
-          "title": "Fubo and NBCU Resolved Their Dispute. Here Are the Details of the New Deal",
-          "why": "too old; title: \\bdeals?\\b"
-        },
-        {
-          "title": "Is ‘Game of Thrones’ Good? The Haters Get Our Pound of Flesh and Then Some.",
-          "why": "too old"
-        },
-        {
-          "title": "BET+ is Shutting Down This Month: Everything Subscribers Need To Know",
-          "why": "too old"
-        },
-        {
-          "title": "The 10 Best Scary Movie Quotes, Ranked, Ahead of ‘Scary Movie 6’",
-          "why": "too old"
-        },
-        {
-          "title": "Remembering Anthony Stewart Head: Three of His Best Roles",
-          "why": "too old"
-        },
-        {
-          "title": "The Cost of the World Cup: What Americans Will Spend To Watch the 2026 Tournament",
-          "why": "too old"
-        },
-        {
-          "title": "Say Goodbye To Microtransactions: Find Out Which Kodansha and K-Manga Titles Are Coming to Crunchyroll",
-          "why": "too old"
-        },
-        {
-          "title": "The Secret’s Out: Disney Is Planning to Kill Hulu, And It Doesn’t Want You To Know.",
-          "why": "too old"
-        },
-        {
-          "title": "Millions of NBA, NHL, and Golf Fans Won’t Be Able To Watch High-Stakes Matchups Due to Carriage Dispute",
-          "why": "too old"
-        },
-        {
-          "title": "Can’t Wait for Crunchyroll’s Summer Anime Season? Head to Your Local Theater for a Sneak Peek",
-          "why": "too old"
-        },
-        {
-          "title": "Classic Barbie Movies Are Back: Here’s How You Can Stream ’12 Dancing Princesses’ and More",
-          "why": "too old"
-        },
-        {
-          "title": "Spectrum Streaming: Watch It All Without Breaking Your Budget",
-          "why": "too old"
-        },
-        {
-          "title": "Watch It Before It’s Gone: One of the Best Netflix Originals Is Leaving the Platform Forever",
-          "why": "too old"
-        },
-        {
-          "title": "10 Shows Like ‘Game of Thrones’ That Might Surprise You",
-          "why": "too old"
-        },
-        {
-          "title": "If You Were a Tumblr Kid, Your Favorite ‘Doctor Who’ Episodes Are Getting a New Paywall",
-          "why": "too old"
-        },
-        {
-          "title": "How To Watch Every Taylor Sheridan TV Show",
-          "why": "too old; title: ^how to watch"
-        },
-        {
-          "title": "Taking It to the Street: ‘Sesame Street’ Comes to the World Cup",
-          "why": "too old"
-        },
-        {
-          "title": "Shows Like ‘Yellowstone’ for Your Next Binge-Watch",
-          "why": "too old"
-        },
-        {
-          "title": "Late Night Hosts Strike Back With Special Video Podcast Episode: ‘Strike Force Five’",
-          "why": "too old"
-        },
-        {
-          "title": "Here’s What Real GFiber Customers Think About Their Internet",
-          "why": "too old"
-        },
-        {
-          "title": "2025’s Best Musical Revival Wasn’t Nominated for a Tony—But It Is Getting a Proshot",
-          "why": "too old"
-        },
-        {
-          "title": "Farewell, FanDuel Sports Network: What Comes Next For Sports Viewers?",
-          "why": "too old"
-        },
-        {
-          "title": "The New Animated Pilot From ‘The Amazing Digital Circus’ Production Company: ‘Gameoverse’",
-          "why": "too old"
-        },
-        {
-          "title": "Just Announced: The 2026 Tony Nominations Are Here Ahead of June Ceremony",
-          "why": "too old"
-        },
-        {
-          "title": "Are You Getting Ripped Off by Your Monthly Streaming Bill?",
-          "why": "too old"
-        },
-        {
-          "title": "Cattle Drivers: How to Watch the Yellowstone Spinoffs, Including the Upcoming ‘Dutton Ranch’",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Missing Out On The CW? Here’s How To Stream Live Sports and Next-Day Shows",
-          "why": "too old"
-        },
-        {
-          "title": "‘Ted Lasso’ Returns From The Dead With Season 4 Teaser Trailer, Release Date",
-          "why": "too old"
-        },
-        {
-          "title": "From Snatching Wigs to Penis Pumps: Reality TV’s Unapologetic Mainstream Takeover",
-          "why": "too old"
-        },
-        {
-          "title": "Disney Re-Animates Iconic Songs in Sign Language for Deaf History Month",
-          "why": "too old"
-        },
-        {
-          "title": "New Dungeons & Dragons Show Begins in Baldur’s Gate, Then Gets Spookier",
-          "why": "too old"
-        },
-        {
-          "title": "52.7% of Americans Predict TV Mergers Will Raise Costs—And 54% Are Ready to Jump Ship",
-          "why": "too old"
-        },
-        {
-          "title": "‘Coyote vs. ACME’ Trailer: The Movie David Zaslav Doesn’t Want You To See",
-          "why": "too old"
-        },
-        {
-          "title": "Apple TV’s Sci-Fi Series ‘Silo’ Comes Back For a Third Season This Summer",
-          "why": "too old"
-        },
-        {
-          "title": "YouTube Leads Talks To Stream More 2026 NFL Games: Report",
-          "why": "too old"
-        },
-        {
-          "title": "When Will A24’s ‘Elden Ring’ Movie Come Out? New Details Revealed.",
-          "why": "too old"
-        },
-        {
-          "title": "‘Avengers: Endgame’ Comes Back to Theaters as Doomsday Clock Ticks",
-          "why": "too old"
-        },
-        {
-          "title": "Where To Watch the Real Housewives: What’s Happening With Every Franchise in 2026?",
-          "why": "too old; excluded category; title: ^where to watch"
-        },
-        {
-          "title": "Check Out the New ‘Street Fighter’ Movie Trailer, Fresh Out of CinemaCon",
-          "why": "too old"
-        },
-        {
-          "title": "‘The Lord of the Rings’ Prequel Film Debuts Cast List and Recasts Aragorn",
-          "why": "too old"
-        },
-        {
-          "title": "‘Beef’ Season 2 Cast: Here’s Where You Know Them From",
-          "why": "too old"
-        },
-        {
-          "title": "Why Internet Provider Mergers Are More Popular Than Ever",
-          "why": "too old"
-        },
-        {
-          "title": "Sony Teases New ‘Spider-Man: Beyond the Spider-Verse’ Images, Release Date",
-          "why": "too old"
-        },
-        {
-          "title": "YouTube Premium is Getting More Expensive",
-          "why": "too old"
-        },
-        {
-          "title": "2026 BAFTA TV Awards: Full Nominee List and How to Watch",
-          "why": "too old"
-        },
-        {
-          "title": "‘The Amazing Digital Circus’ Is Ending Earlier Than June 19—Here’s How to Avoid Spoilers",
-          "why": "too old"
-        },
-        {
-          "title": "‘Good Omens’ Season 3 Finally Gets a Release Date—But It’s Not What You Think",
-          "why": "too old"
-        },
-        {
-          "title": "Where to Watch ‘Laguna Beach’: Stream the Original Series and the 2026 Reunion",
-          "why": "too old; title: ^where to watch"
-        },
-        {
-          "title": "NASCAR Driver Takes a Break From Racing to Star in the ‘Malcolm in the Middle’ Reboot",
-          "why": "too old"
-        },
-        {
-          "title": "13 Best Movies Coming to Netflix in 2026",
-          "why": "too old"
-        },
-        {
-          "title": "How To Watch ‘Survivor 50’ Live on CBS and Stream on Paramount+",
-          "why": "too old; excluded category; title: ^how to watch"
-        },
-        {
-          "title": "Here Comes ‘The Bride!’—Watch Her On VOD",
-          "why": "too old"
-        },
-        {
-          "title": "7 Best Movies Coming to Netflix in 2026",
-          "why": "too old"
-        },
-        {
-          "title": "Bored? Tired of Blah TV? Here Are 5 New Shows and Movies You Might’ve Missed Last Week.",
-          "why": "too old"
-        },
-        {
-          "title": "Prime Anime Is Back! Check Out Curated Shows Being Simulcast This Spring.",
-          "why": "too old"
-        },
-        {
-          "title": "Italian Court Rules Netflix Must Refund Customers. Will It Happen in the US Next?",
-          "why": "too old"
-        },
-        {
-          "title": "Crunchyroll Unveils Anime Awards Nominees: Cast Your Vote Before It’s Too Late",
-          "why": "too old"
-        },
-        {
-          "title": "Love the ‘XO, Kitty’ Cast? Here’s Where You Can Stream Their Past Work",
-          "why": "too old"
-        },
-        {
-          "title": "Don’t Miss These 5 New Shows and Movies on Netflix This April",
-          "why": "too old"
-        },
-        {
-          "title": "CableTV.com Recs: Don’t Miss These New Shows and Movies on Hulu This April",
-          "why": "too old"
-        },
-        {
-          "title": "Classic ‘Sesame Street’ Episodes Find Another Home, and You Can Watch Them for Free",
-          "why": "too old"
-        },
-        {
-          "title": "Sesame Street Isn’t Gone—Here’s How to Get There",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "9 Best Zendaya Movies and TV Shows: Ranking Her Most Memorable Roles",
-          "why": "too old"
-        },
-        {
-          "title": "What Paramount+ and CBS Shows Are Canceled? March 2026 Renewal Recap.",
-          "why": "too old"
-        },
-        {
-          "title": "Savannah Bananas Returning to Major TV Channels This Summer",
-          "why": "too old"
-        },
-        {
-          "title": "These 10 New Shows Are Must-See Hits (But #6 Is The Pits)",
-          "why": "too old"
-        },
-        {
-          "title": "Vizio TVs To Require Walmart Account: Report",
-          "why": "too old"
-        },
-        {
-          "title": "Another Trip to Hawkins: ‘Tales From ’85’ Hits Theaters This April",
-          "why": "too old"
-        },
-        {
-          "title": "Beyond ‘Agatha’: Kathryn Hahn Is Disney’s New Mother Gothel",
-          "why": "too old"
-        },
-        {
-          "title": "Watching NFL Games at Bars or Restaurants Could Feel Different Starting in 2026",
-          "why": "too old"
-        },
-        {
-          "title": "Fubo Lands Channel for Championship MLB Team",
-          "why": "too old"
-        },
-        {
-          "title": "Netflix’s Latest Price Increase: Everything You Need to Know",
-          "why": "too old"
-        },
-        {
-          "title": "Crunchyroll Finally Announced Its Spring 2026 Anime Lineup, and It’s a Doozy",
-          "why": "too old"
-        },
-        {
-          "title": "This Fantasy Series Is Finally Getting an Anime, and You Can Watch It Early",
-          "why": "too old"
-        },
-        {
-          "title": "‘Bridgerton’ Season 2 Cast: Where Are They Now?",
-          "why": "too old"
-        },
-        {
-          "title": "Dropout Has a New Animated Series, and You Can Watch the First Episode Right Now",
-          "why": "too old"
-        },
-        {
-          "title": "‘Sonic 4’ Just Found Its Amy Rose and a Release Date",
-          "why": "too old"
-        },
-        {
-          "title": "‘Bridgerton’ Breaks the Mold With Season 5 Leading Couple",
-          "why": "too old"
-        },
-        {
-          "title": "You Won’t Believe the Video Game Film Adaptations Coming in 2026 and 2027",
-          "why": "too old"
-        },
-        {
-          "title": "The New ‘Assassin’s Creed’ Has Been Thinking a Lot About the Roman Empire",
-          "why": "too old"
-        },
-        {
-          "title": "Sorry, ‘Deadpool,’ Spidey Just Shattered Your Record for the Biggest Trailer Ever",
-          "why": "too old"
-        },
-        {
-          "title": "Get Me My Money: HBO’s ‘Euphoria’ Season 3 Is Back on April 12",
-          "why": "too old"
-        },
-        {
-          "title": "How the Verizon-Frontier Internet Merger Affects You",
-          "why": "too old"
-        },
-        {
-          "title": "‘The Wheel of Time’ Returns From Cancellation With a New Animated Series and More",
-          "why": "too old"
-        },
-        {
-          "title": "The 29 Best New Shows to Watch in 2026: The Ultimate Premiere Guide",
-          "why": "too old"
-        },
-        {
-          "title": "Finally, a Don’t-Miss Reboot—Except They Cancelled the Pilot",
-          "why": "too old"
-        },
-        {
-          "title": "Hulu Pulled The Plug on a High-Profile Reboot … Does It Hate Me Specifically?",
-          "why": "too old"
-        },
-        {
-          "title": "What Channel Is FX On?",
-          "why": "too old"
-        },
-        {
-          "title": "Don’t Miss These 14 Exclusive Shows and Movies Before This Streamer Shutters",
-          "why": "too old"
-        },
-        {
-          "title": "BET+ is Shutting Down, Merging With Paramount+ … and Probably HBO Max, Too.",
-          "why": "too old"
-        },
-        {
-          "title": "Spectrum Unveils Clutch TV Feature for March Madness",
-          "why": "too old"
-        },
-        {
-          "title": "These 16 Scary Puppets Will Ruin Your Dreams—and Maybe Your Life",
-          "why": "too old"
-        },
-        {
-          "title": "4 Clever Hacks to Watch March Madness for Free This Season",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Yep, Amazon Prime Video is Getting Worse. Here’s How.",
-          "why": "too old"
-        },
-        {
-          "title": "Every Comedy Fan Needs to Watch These Underrated Sketch Shows (Except You)",
-          "why": "too old"
-        },
-        {
-          "title": "There’s a New ‘Saturday Night Live’ Spinoff—Here’s How to Watch It",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "This Bizarre British Comedy is Coming to the US— on a Niche Streamer",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Google Fiber Acquired By Astound Broadband: What the Latest ISP Merger Means for You",
-          "why": "too old"
-        },
-        {
-          "title": "This Hollywood Mega Star Was in Some of the Worst Movies of All Time",
-          "why": "too old"
-        },
-        {
-          "title": "It’s Not Just ‘Trash TV’—Here’s Why You’re Addicted to the Drama",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Why Ranking Paul Thomas Anderson Movies Is Impossible (But We Tried Anyway)",
-          "why": "too old"
-        },
-        {
-          "title": "Move Over, ‘The Office’—There’s a New King of Workplace Cringe",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "11 Wagner Moura Movies and TV Shows That Rate at Least a 7",
-          "why": "too old"
-        },
-        {
-          "title": "A Busted March Madness Bracket Can Still Win You $500—Here’s How",
-          "why": "too old"
-        },
-        {
-          "title": "Hannah Montana Makes a Surprising Return With New Disney+ Content",
-          "why": "too old"
-        },
-        {
-          "title": "FCC Proposes Lifeline Program Changes, Could Affect Low-Income Internet Access",
-          "why": "too old"
-        },
-        {
-          "title": "The Latest Nintendo Direct Finally Revealed Yoshi’s Surprising Voice Actor",
-          "why": "too old"
-        },
-        {
-          "title": "TV’s 25 Most Overrated Shows of All Time—and Where to Watch Them",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "12 Leonardo DiCaprio Movies That Don’t Suck (Except One)",
-          "why": "too old"
-        },
-        {
-          "title": "‘Doctor Who’ Star Dazzles In An Iconic Play—Stream Free For A Limited Time",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "This ‘Doctor Who’ Timeline Explains It All Ahead of ‘The War Between the Land and the Sea’",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "All 7 Ryan Coogler Movies, from ‘Fruitvale Station’ to ‘Sinners’",
-          "why": "too old"
-        },
-        {
-          "title": "Disney Just Renewed 4 Shows, but Canceled an Award-Winning Favorite",
-          "why": "too old"
-        },
-        {
-          "title": "Doomscrolling Isn’t Just Social Media—It’s Changing How We Stream TV",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "How You Can Watch the Oscars Live 2026: Broadcast, Streaming, Cable",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Soccer Viewership Is Exploding Ahead of the 2026 World Cup: Is Your TV Setup Ready?",
-          "why": "too old"
-        },
-        {
-          "title": "4 Michael B. Jordan TV Roles That Will Surprise You (#4 Is A Soap Opera)",
-          "why": "too old"
-        },
-        {
-          "title": "14 Stories About Real, Historical Women That Are Better Than Fiction",
-          "why": "too old"
-        },
-        {
-          "title": "This Animated Hit Made Box Office History—And It’s Finally Coming to Disney+",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Les Artistes: How to Watch All the Best Picture Winners of the 2010s",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Watch ‘Marty Supreme’: Trailer and Streaming Guide Before the 2026 Oscars",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "No Coin Toss: How to Watch All the Best Picture Winners of the 2000s",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Beloved Cartoons Leave HBO Max, Resurface on an Unlikely Platform: Tubi",
-          "why": "too old"
-        },
-        {
-          "title": "The Road to the 2026 Oscars: 11 Elle Fanning Movies and TV Shows to Stream Right Now (#7 is Truly Great!)",
-          "why": "too old"
-        },
-        {
-          "title": "A New Major Streaming Service Is On The Way: Say Goodbye to HBO Max (Again)",
-          "why": "too old"
-        },
-        {
-          "title": "Get Ready for the 2026 Oscars: How to Stream Oscar Nominee ‘Hamnet’ on Peacock",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Be Cool, Honey Bunny: How to Watch Every Quentin Tarantino Movie in Order",
-          "why": "too old; excluded category"
-        },
-        {
-          "title": "Spectrum, Cox Merger Confirmed By FCC: What It Means For Customers",
-          "why": "too old"
-        },
-        {
-          "title": "How Did Sherlock and Moriarty First Meet? New Clip Reimagines Them as Young and Hot.",
-          "why": "too old"
-        },
-        {
-          "title": "Where to Watch Oscar Best Picture Nominees 2026: Full Streaming Guide",
-          "why": "too old; excluded category; title: ^where to watch"
-        },
-        {
-          "title": "10 Best Movies and Shows New to Peacock in March 2026",
-          "why": "too old"
         }
       ],
       "validation": {
@@ -1376,10 +1589,36 @@
           "item 24 thumbnail is WebP",
           "item 25 thumbnail is WebP",
           "item 26 thumbnail is WebP",
-          "item 27 thumbnail is WebP"
+          "item 27 thumbnail is WebP",
+          "item 28 thumbnail is WebP",
+          "item 29 thumbnail is WebP",
+          "item 30 thumbnail is WebP",
+          "item 31 thumbnail is WebP",
+          "item 32 thumbnail is WebP",
+          "item 33 thumbnail is WebP",
+          "item 34 thumbnail is WebP",
+          "item 35 thumbnail is WebP",
+          "item 36 thumbnail is WebP",
+          "item 37 thumbnail is WebP",
+          "item 38 thumbnail is WebP",
+          "item 39 thumbnail is WebP",
+          "item 40 thumbnail is WebP",
+          "item 41 thumbnail is WebP",
+          "item 42 thumbnail is WebP",
+          "item 43 thumbnail is WebP",
+          "item 44 thumbnail is WebP",
+          "item 45 thumbnail is WebP",
+          "item 46 thumbnail is WebP",
+          "item 47 thumbnail is WebP",
+          "item 48 thumbnail is WebP",
+          "item 49 thumbnail is WebP",
+          "item 50 thumbnail is WebP",
+          "item 51 thumbnail is WebP",
+          "item 52 thumbnail is WebP",
+          "item 53 thumbnail is WebP"
         ],
-        "bytes": 207301,
-        "items": 27
+        "bytes": 537401,
+        "items": 53
       }
     },
     "hsi": {
@@ -1389,210 +1628,245 @@
           "title": "How Many Starlink Satellites Are in Orbit as of December 18?",
           "link": "https://www.highspeedinternet.com/resources/how-many-starlink-satellites-are-in-orbit-december-18-2026",
           "date": "2026-12-18T22:21:25",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "When Will Amazon Leo Be Available?",
           "link": "https://www.highspeedinternet.com/resources/when-will-project-kuiper-be-available",
           "date": "2026-12-14T16:01:45",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Hosting Gigawatts While Waiting on Fiber: The Connectivity Debt of America’s Data Center Boom",
           "link": "https://www.highspeedinternet.com/resources/connectivity-debt-report",
           "date": "2026-11-19T23:52:04",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "2026 State of Online Privacy",
           "link": "https://www.highspeedinternet.com/resources/state-of-online-privacy-2026",
           "date": "2026-11-17T15:27:26",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "7 Ways Free VPNs Put You at Risk",
           "link": "https://www.highspeedinternet.com/resources/how-free-vpns-are-risky",
           "date": "2026-11-06T17:59:19",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Cost of Internet by State in 2026",
           "link": "https://www.highspeedinternet.com/resources/state-cost-of-internet",
           "date": "2026-10-20T13:50:00",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "The 10 Safest and Most Dangerous States for Cybercrime in 2026",
           "link": "https://www.highspeedinternet.com/resources/the-safest-and-most-dangerous-states-for-cybercrime-in-2026",
           "date": "2026-10-13T18:09:43",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "AI Will Always Make Mistakes",
           "link": "https://www.highspeedinternet.com/resources/ai-makes-mistakes",
           "date": "2026-10-07T16:18:14",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "AI Is a Privacy Nightmare",
           "link": "https://www.highspeedinternet.com/resources/ai-is-a-privacy-nightmare",
           "date": "2026-10-07T15:34:11",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "The Mental Health Risks of AI Use",
           "link": "https://www.highspeedinternet.com/resources/mental-health-risks-of-ai",
           "date": "2026-10-02T14:37:19",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "AI Can’t Read",
           "link": "https://www.highspeedinternet.com/resources/ai-cant-read",
           "date": "2026-10-02T14:33:25",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "AI Safety for Internet Users",
           "link": "https://www.highspeedinternet.com/resources/ai-safety-overview",
           "date": "2026-10-02T14:27:12",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "How Much Will Amazon Leo Cost?",
           "link": "https://www.highspeedinternet.com/resources/amazon-leo-cost",
           "date": "2026-09-30T15:07:53",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Do You Need a 20 Gig gFiber Plan?",
           "link": "https://www.highspeedinternet.com/resources/do-you-need-google-fiber-20gig",
           "date": "2026-09-28T15:00:31",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Teaching Kids AI Safety",
           "link": "https://www.highspeedinternet.com/resources/teaching-kids-ai-safety",
           "date": "2026-09-25T14:08:59",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Cox Is Now Spectrum—Here Is What You Need to Know",
           "link": "https://www.highspeedinternet.com/resources/cox-spectrum-merger-clears-final-hurdle",
           "date": "2026-09-16T13:54:44",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Teaching Kids Online Safety",
           "link": "https://www.highspeedinternet.com/resources/teaching-kids-online-safety",
           "date": "2026-09-11T13:00:09",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Scammers Are Cloning Airport and Coffee Shop Wi-Fi Networks",
           "link": "https://www.highspeedinternet.com/resources/evil-twin-wifi-attack-safety-tips",
           "date": "2026-09-11T13:00:06",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "The Impact of Google Fiber",
           "link": "https://www.highspeedinternet.com/resources/impact-of-google-fiber",
           "date": "2026-09-09T11:17:07",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Public Wi-Fi Statistics: How Do We Use It, and Is It Safe?",
           "link": "https://www.highspeedinternet.com/resources/public-wi-fi-statistics",
           "date": "2026-09-03T16:16:46",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "What Counts as Fiber Internet?",
           "link": "https://www.highspeedinternet.com/resources/what-counts-as-fiber",
           "date": "2026-09-01T21:29:50",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "What Is the Deep Web?",
           "link": "https://www.highspeedinternet.com/resources/what-is-the-deep-web",
           "date": "2026-09-01T21:09:34",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "How Many Satellites Are Around the Earth?",
           "link": "https://www.highspeedinternet.com/resources/how-many-satellites-are-in-orbit",
           "date": "2026-09-01T20:52:15",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Spectrum Offers Amazon Prime to Low-Income Subscribers",
           "link": "https://www.highspeedinternet.com/resources/spectrum-offers-free-amazon-prime",
           "date": "2026-08-28T20:37:22",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Is It Your Wi-Fi or Your Laptop?",
           "link": "https://www.highspeedinternet.com/resources/is-a-slowdown-your-wifi-or-your-laptop",
           "date": "2026-08-25T19:46:47",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Is Your Internet Router Acting as a Hotspot?",
           "link": "https://www.highspeedinternet.com/resources/is-your-router-a-hotspot",
           "date": "2026-08-21T15:04:52",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Are You Overpaying for Internet Service?",
           "link": "https://www.highspeedinternet.com/resources/stop-overpaying-for-internet-service",
           "date": "2026-08-19T15:12:21",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "The 10 Fastest and Slowest States for Internet Speed in 2026",
           "link": "https://www.highspeedinternet.com/resources/fastest-slowest-internet",
           "date": "2026-08-07T21:30:18",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "How To Use a VPN",
           "link": "https://www.highspeedinternet.com/resources/how-to-use-a-vpn",
           "date": "2026-08-03T14:16:39",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "What Is a VPN?",
           "link": "https://www.highspeedinternet.com/resources/what-is-a-vpn",
           "date": "2026-08-03T14:03:41",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Verizon Offers Residential 5Gbps",
           "link": "https://www.highspeedinternet.com/resources/verizon-offers-5-gig-residential-internet",
           "date": "2026-07-21T17:09:37",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "What Happens to Your Internet When the Power Goes Out?",
           "link": "https://www.highspeedinternet.com/resources/what-happens-internet-power-outage",
           "date": "2026-07-15T13:56:54",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "New York City Revives Click-to-Cancel Rule",
           "link": "https://www.highspeedinternet.com/resources/new-york-revives-click-to-cancel",
           "date": "2026-07-14T20:19:16",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "Wildfire Power Shutoffs Can Kill Your Cell Signal",
           "link": "https://www.highspeedinternet.com/resources/evacuation-communication-plan",
           "date": "2026-07-08T17:04:46",
+          "from": "hsi",
           "issues": []
         },
         {
           "title": "How To Stay Connected in a Natural Disaster",
           "link": "https://www.highspeedinternet.com/resources/stay-connected-natural-disaster",
           "date": "2026-07-07T15:44:05",
+          "from": "hsi",
           "issues": [
             "webp-inline-image"
           ]
@@ -1601,6 +1875,7 @@
           "title": "Rocket Lab to Acquire Iridium Satellite Network",
           "link": "https://www.highspeedinternet.com/resources/rocket-lab-to-acquire-iridium",
           "date": "2026-07-06T17:39:04",
+          "from": "hsi",
           "issues": []
         }
       ],
@@ -2631,7 +2906,7 @@
         },
         {
           "title": "Wi-Fi 7 Is the Best Yet, and Here’s Why",
-          "why": "too commercial (19 affiliate links, 26 CTAs)"
+          "why": "too commercial (34 affiliate links, 26 CTAs)"
         },
         {
           "title": "The 10G Platform is Improving Multi-gig Cable Internet Speeds",
@@ -2689,7 +2964,7 @@
           "item 35 thumbnail is WebP",
           "item 36 thumbnail is WebP"
         ],
-        "bytes": 422102,
+        "bytes": 421619,
         "items": 36
       }
     },
@@ -2700,18 +2975,21 @@
           "title": "How Does Fixed Wireless Internet Work?",
           "link": "https://www.satelliteinternet.com/resources/how-does-fixed-wireless-work/",
           "date": "2026-12-28T23:48:57",
+          "from": "si",
           "issues": []
         },
         {
           "title": "Most Reliable 5G Home Internet: What to Look For Before You Sign Up (2027)",
           "link": "https://www.satelliteinternet.com/resources/most-reliable-5g-home-internet/",
           "date": "2026-12-28T23:38:20",
+          "from": "si",
           "issues": []
         },
         {
           "title": "How Long Will Alaska Need to Wait for Affordable Starlink?",
           "link": "https://www.satelliteinternet.com/resources/starlink-alaska-demand-surcharge/",
           "date": "2026-12-22T22:11:17",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2720,6 +2998,7 @@
           "title": "Find Out How Much You’ll Pay With Starlink Dynamic Pricing",
           "link": "https://www.satelliteinternet.com/resources/what-you-will-pay-with-starlink-dynamic-pricing/",
           "date": "2026-12-15T21:15:13",
+          "from": "si",
           "issues": [
             "webp-inline-image",
             "webp-inline-image"
@@ -2729,6 +3008,7 @@
           "title": "Starlink Mini 2 Revealed. Residential Max Customers Can Preorder for $999",
           "link": "https://www.satelliteinternet.com/resources/starlink-mini-2-preorders/",
           "date": "2026-12-03T20:32:52",
+          "from": "si",
           "issues": [
             "webp-inline-image",
             "webp-inline-image"
@@ -2738,6 +3018,7 @@
           "title": "Starlink & BEAD: How A New Deal Affects Rural States",
           "link": "https://www.satelliteinternet.com/resources/starlink-bead-how-a-new-deal-affects-rural-states/",
           "date": "2026-12-01T18:14:24",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2746,6 +3027,7 @@
           "title": "Starlink Customers Hit With Price Changes Based on Location",
           "link": "https://www.satelliteinternet.com/resources/starlink-introduces-dynamic-pricing/",
           "date": "2026-10-29T21:55:25",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2754,6 +3036,7 @@
           "title": "Viasat Internet Just Got Even Better for Rural Living",
           "link": "https://www.satelliteinternet.com/resources/viasat-3-f2-unleashed-max/",
           "date": "2026-10-13T15:00:01",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2762,6 +3045,7 @@
           "title": "Starlink Mobile is on Its Way to Be Major Carrier",
           "link": "https://www.satelliteinternet.com/resources/starlink-mobile-is-on-its-way-to-be-major-carrier/",
           "date": "2026-10-08T22:29:32",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2770,6 +3054,7 @@
           "title": "Starship Kicks-Off Next-Generation Starlink",
           "link": "https://www.satelliteinternet.com/resources/starship-kicks-off-next-generation-starlink/",
           "date": "2026-09-30T17:31:17",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2778,6 +3063,7 @@
           "title": "The 10 Small Towns with the Fastest and Slowest Rural Internet 2026",
           "link": "https://www.satelliteinternet.com/resources/10-small-towns-with-the-fastest-and-slowest-rural-internet-2026/",
           "date": "2026-09-29T19:36:05",
+          "from": "si",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -2788,6 +3074,7 @@
           "title": "Starlink Quietly Expands Free Mini Rentals Beyond the Max Plan",
           "link": "https://www.satelliteinternet.com/resources/starlink-mini-free-rental-expansion/",
           "date": "2026-09-22T17:46:51",
+          "from": "si",
           "issues": [
             "webp-inline-image",
             "webp-inline-image"
@@ -2797,6 +3084,7 @@
           "title": "When Can We Realistically Expect Amazon Leo?",
           "link": "https://www.satelliteinternet.com/resources/amazon-leo-satellite-internet-timeline/",
           "date": "2026-09-17T17:15:27",
+          "from": "si",
           "issues": [
             "webp-inline-image",
             "webp-inline-image",
@@ -2808,6 +3096,7 @@
           "title": "SpaceX Offers Louisiana Neighbors Discounted Starlink Internet",
           "link": "https://www.satelliteinternet.com/resources/starlink-louisiana-discount/",
           "date": "2026-08-26T21:28:05",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2816,6 +3105,7 @@
           "title": "Starlink Changes Course With Rentals Going Back to $0",
           "link": "https://www.satelliteinternet.com/resources/starlink-rental/",
           "date": "2026-07-20T16:14:17",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2824,6 +3114,7 @@
           "title": "Starlink V5 Has Arrived. Here’s How to Get The Newest Dish",
           "link": "https://www.satelliteinternet.com/resources/starlink-v5-dish/",
           "date": "2026-07-16T16:45:11",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -2832,6 +3123,7 @@
           "title": "Starlink Confirms Next-Generation Dishes are Launching Soon",
           "link": "https://www.satelliteinternet.com/resources/new-starlink-mini/",
           "date": "2026-07-14T15:29:00",
+          "from": "si",
           "issues": [
             "webp-inline-image"
           ]
@@ -3992,6 +4284,472 @@
         ],
         "bytes": 108513,
         "items": 17
+      }
+    },
+    "hiq": {
+      "feed": "https://watchctv.github.io/SmartNews/home-internet-iq.xml",
+      "sources": [
+        "hsi",
+        "si"
+      ],
+      "items": [
+        {
+          "title": "How Does Fixed Wireless Internet Work?",
+          "link": "https://www.satelliteinternet.com/resources/how-does-fixed-wireless-work/",
+          "date": "2026-12-28T23:48:57",
+          "from": "si",
+          "issues": []
+        },
+        {
+          "title": "Most Reliable 5G Home Internet: What to Look For Before You Sign Up (2027)",
+          "link": "https://www.satelliteinternet.com/resources/most-reliable-5g-home-internet/",
+          "date": "2026-12-28T23:38:20",
+          "from": "si",
+          "issues": []
+        },
+        {
+          "title": "How Long Will Alaska Need to Wait for Affordable Starlink?",
+          "link": "https://www.satelliteinternet.com/resources/starlink-alaska-demand-surcharge/",
+          "date": "2026-12-22T22:11:17",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of December 18?",
+          "link": "https://www.highspeedinternet.com/resources/how-many-starlink-satellites-are-in-orbit-december-18-2026",
+          "date": "2026-12-18T22:21:25",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Find Out How Much You’ll Pay With Starlink Dynamic Pricing",
+          "link": "https://www.satelliteinternet.com/resources/what-you-will-pay-with-starlink-dynamic-pricing/",
+          "date": "2026-12-15T21:15:13",
+          "from": "si",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "When Will Amazon Leo Be Available?",
+          "link": "https://www.highspeedinternet.com/resources/when-will-project-kuiper-be-available",
+          "date": "2026-12-14T16:01:45",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Starlink Mini 2 Revealed. Residential Max Customers Can Preorder for $999",
+          "link": "https://www.satelliteinternet.com/resources/starlink-mini-2-preorders/",
+          "date": "2026-12-03T20:32:52",
+          "from": "si",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink & BEAD: How A New Deal Affects Rural States",
+          "link": "https://www.satelliteinternet.com/resources/starlink-bead-how-a-new-deal-affects-rural-states/",
+          "date": "2026-12-01T18:14:24",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Hosting Gigawatts While Waiting on Fiber: The Connectivity Debt of America’s Data Center Boom",
+          "link": "https://www.highspeedinternet.com/resources/connectivity-debt-report",
+          "date": "2026-11-19T23:52:04",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "2026 State of Online Privacy",
+          "link": "https://www.highspeedinternet.com/resources/state-of-online-privacy-2026",
+          "date": "2026-11-17T15:27:26",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "7 Ways Free VPNs Put You at Risk",
+          "link": "https://www.highspeedinternet.com/resources/how-free-vpns-are-risky",
+          "date": "2026-11-06T17:59:19",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Starlink Customers Hit With Price Changes Based on Location",
+          "link": "https://www.satelliteinternet.com/resources/starlink-introduces-dynamic-pricing/",
+          "date": "2026-10-29T21:55:25",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Cost of Internet by State in 2026",
+          "link": "https://www.highspeedinternet.com/resources/state-cost-of-internet",
+          "date": "2026-10-20T13:50:00",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "The 10 Safest and Most Dangerous States for Cybercrime in 2026",
+          "link": "https://www.highspeedinternet.com/resources/the-safest-and-most-dangerous-states-for-cybercrime-in-2026",
+          "date": "2026-10-13T18:09:43",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Viasat Internet Just Got Even Better for Rural Living",
+          "link": "https://www.satelliteinternet.com/resources/viasat-3-f2-unleashed-max/",
+          "date": "2026-10-13T15:00:01",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink Mobile is on Its Way to Be Major Carrier",
+          "link": "https://www.satelliteinternet.com/resources/starlink-mobile-is-on-its-way-to-be-major-carrier/",
+          "date": "2026-10-08T22:29:32",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "AI Will Always Make Mistakes",
+          "link": "https://www.highspeedinternet.com/resources/ai-makes-mistakes",
+          "date": "2026-10-07T16:18:14",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "AI Is a Privacy Nightmare",
+          "link": "https://www.highspeedinternet.com/resources/ai-is-a-privacy-nightmare",
+          "date": "2026-10-07T15:34:11",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "The Mental Health Risks of AI Use",
+          "link": "https://www.highspeedinternet.com/resources/mental-health-risks-of-ai",
+          "date": "2026-10-02T14:37:19",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "AI Can’t Read",
+          "link": "https://www.highspeedinternet.com/resources/ai-cant-read",
+          "date": "2026-10-02T14:33:25",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "AI Safety for Internet Users",
+          "link": "https://www.highspeedinternet.com/resources/ai-safety-overview",
+          "date": "2026-10-02T14:27:12",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Starship Kicks-Off Next-Generation Starlink",
+          "link": "https://www.satelliteinternet.com/resources/starship-kicks-off-next-generation-starlink/",
+          "date": "2026-09-30T17:31:17",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How Much Will Amazon Leo Cost?",
+          "link": "https://www.highspeedinternet.com/resources/amazon-leo-cost",
+          "date": "2026-09-30T15:07:53",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "The 10 Small Towns with the Fastest and Slowest Rural Internet 2026",
+          "link": "https://www.satelliteinternet.com/resources/10-small-towns-with-the-fastest-and-slowest-rural-internet-2026/",
+          "date": "2026-09-29T19:36:05",
+          "from": "si",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Do You Need a 20 Gig gFiber Plan?",
+          "link": "https://www.highspeedinternet.com/resources/do-you-need-google-fiber-20gig",
+          "date": "2026-09-28T15:00:31",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Teaching Kids AI Safety",
+          "link": "https://www.highspeedinternet.com/resources/teaching-kids-ai-safety",
+          "date": "2026-09-25T14:08:59",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Starlink Quietly Expands Free Mini Rentals Beyond the Max Plan",
+          "link": "https://www.satelliteinternet.com/resources/starlink-mini-free-rental-expansion/",
+          "date": "2026-09-22T17:46:51",
+          "from": "si",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "When Can We Realistically Expect Amazon Leo?",
+          "link": "https://www.satelliteinternet.com/resources/amazon-leo-satellite-internet-timeline/",
+          "date": "2026-09-17T17:15:27",
+          "from": "si",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Cox Is Now Spectrum—Here Is What You Need to Know",
+          "link": "https://www.highspeedinternet.com/resources/cox-spectrum-merger-clears-final-hurdle",
+          "date": "2026-09-16T13:54:44",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Teaching Kids Online Safety",
+          "link": "https://www.highspeedinternet.com/resources/teaching-kids-online-safety",
+          "date": "2026-09-11T13:00:09",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Scammers Are Cloning Airport and Coffee Shop Wi-Fi Networks",
+          "link": "https://www.highspeedinternet.com/resources/evil-twin-wifi-attack-safety-tips",
+          "date": "2026-09-11T13:00:06",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "The Impact of Google Fiber",
+          "link": "https://www.highspeedinternet.com/resources/impact-of-google-fiber",
+          "date": "2026-09-09T11:17:07",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Public Wi-Fi Statistics: How Do We Use It, and Is It Safe?",
+          "link": "https://www.highspeedinternet.com/resources/public-wi-fi-statistics",
+          "date": "2026-09-03T16:16:46",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "What Counts as Fiber Internet?",
+          "link": "https://www.highspeedinternet.com/resources/what-counts-as-fiber",
+          "date": "2026-09-01T21:29:50",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "What Is the Deep Web?",
+          "link": "https://www.highspeedinternet.com/resources/what-is-the-deep-web",
+          "date": "2026-09-01T21:09:34",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "How Many Satellites Are Around the Earth?",
+          "link": "https://www.highspeedinternet.com/resources/how-many-satellites-are-in-orbit",
+          "date": "2026-09-01T20:52:15",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Spectrum Offers Amazon Prime to Low-Income Subscribers",
+          "link": "https://www.highspeedinternet.com/resources/spectrum-offers-free-amazon-prime",
+          "date": "2026-08-28T20:37:22",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "SpaceX Offers Louisiana Neighbors Discounted Starlink Internet",
+          "link": "https://www.satelliteinternet.com/resources/starlink-louisiana-discount/",
+          "date": "2026-08-26T21:28:05",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Is It Your Wi-Fi or Your Laptop?",
+          "link": "https://www.highspeedinternet.com/resources/is-a-slowdown-your-wifi-or-your-laptop",
+          "date": "2026-08-25T19:46:47",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Is Your Internet Router Acting as a Hotspot?",
+          "link": "https://www.highspeedinternet.com/resources/is-your-router-a-hotspot",
+          "date": "2026-08-21T15:04:52",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Are You Overpaying for Internet Service?",
+          "link": "https://www.highspeedinternet.com/resources/stop-overpaying-for-internet-service",
+          "date": "2026-08-19T15:12:21",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "The 10 Fastest and Slowest States for Internet Speed in 2026",
+          "link": "https://www.highspeedinternet.com/resources/fastest-slowest-internet",
+          "date": "2026-08-07T21:30:18",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "How To Use a VPN",
+          "link": "https://www.highspeedinternet.com/resources/how-to-use-a-vpn",
+          "date": "2026-08-03T14:16:39",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "What Is a VPN?",
+          "link": "https://www.highspeedinternet.com/resources/what-is-a-vpn",
+          "date": "2026-08-03T14:03:41",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Verizon Offers Residential 5Gbps",
+          "link": "https://www.highspeedinternet.com/resources/verizon-offers-5-gig-residential-internet",
+          "date": "2026-07-21T17:09:37",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Starlink Changes Course With Rentals Going Back to $0",
+          "link": "https://www.satelliteinternet.com/resources/starlink-rental/",
+          "date": "2026-07-20T16:14:17",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Starlink V5 Has Arrived. Here’s How to Get The Newest Dish",
+          "link": "https://www.satelliteinternet.com/resources/starlink-v5-dish/",
+          "date": "2026-07-16T16:45:11",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "What Happens to Your Internet When the Power Goes Out?",
+          "link": "https://www.highspeedinternet.com/resources/what-happens-internet-power-outage",
+          "date": "2026-07-15T13:56:54",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "New York City Revives Click-to-Cancel Rule",
+          "link": "https://www.highspeedinternet.com/resources/new-york-revives-click-to-cancel",
+          "date": "2026-07-14T20:19:16",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "Starlink Confirms Next-Generation Dishes are Launching Soon",
+          "link": "https://www.satelliteinternet.com/resources/new-starlink-mini/",
+          "date": "2026-07-14T15:29:00",
+          "from": "si",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Wildfire Power Shutoffs Can Kill Your Cell Signal",
+          "link": "https://www.highspeedinternet.com/resources/evacuation-communication-plan",
+          "date": "2026-07-08T17:04:46",
+          "from": "hsi",
+          "issues": []
+        },
+        {
+          "title": "How To Stay Connected in a Natural Disaster",
+          "link": "https://www.highspeedinternet.com/resources/stay-connected-natural-disaster",
+          "date": "2026-07-07T15:44:05",
+          "from": "hsi",
+          "issues": [
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Rocket Lab to Acquire Iridium Satellite Network",
+          "link": "https://www.highspeedinternet.com/resources/rocket-lab-to-acquire-iridium",
+          "date": "2026-07-06T17:39:04",
+          "from": "hsi",
+          "issues": []
+        }
+      ],
+      "skipped": [],
+      "validation": {
+        "errs": [],
+        "warns": [
+          "item 3 thumbnail is WebP",
+          "item 4 thumbnail is WebP",
+          "item 5 thumbnail is WebP",
+          "item 7 thumbnail is WebP",
+          "item 8 thumbnail is WebP",
+          "item 9 thumbnail is WebP",
+          "item 10 thumbnail is WebP",
+          "item 12 thumbnail is WebP",
+          "item 13 thumbnail is WebP",
+          "item 14 thumbnail is WebP",
+          "item 15 thumbnail is WebP",
+          "item 16 thumbnail is WebP",
+          "item 18 thumbnail is WebP",
+          "item 22 thumbnail is WebP",
+          "item 23 thumbnail is WebP",
+          "item 24 thumbnail is WebP",
+          "item 26 thumbnail is WebP",
+          "item 27 thumbnail is WebP",
+          "item 28 thumbnail is WebP",
+          "item 29 thumbnail is WebP",
+          "item 31 thumbnail is WebP",
+          "item 32 thumbnail is WebP",
+          "item 33 thumbnail is WebP",
+          "item 34 thumbnail is WebP",
+          "item 36 thumbnail is WebP",
+          "item 37 thumbnail is WebP",
+          "item 38 thumbnail is WebP",
+          "item 40 thumbnail is WebP",
+          "item 41 thumbnail is WebP",
+          "item 42 body mentions a CTA phrase in prose (review)",
+          "item 42 thumbnail is WebP",
+          "item 45 thumbnail is WebP",
+          "item 46 thumbnail is WebP",
+          "item 47 thumbnail is WebP",
+          "item 49 thumbnail is WebP",
+          "item 50 thumbnail is WebP",
+          "item 52 thumbnail is WebP",
+          "item 53 thumbnail is WebP"
+        ],
+        "bytes": 529379,
+        "items": 53
       }
     }
   }
