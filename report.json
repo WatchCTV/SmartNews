@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-30T19:38:22.124Z",
+  "built": "2026-12-30T19:54:14.494Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -4286,8 +4286,8 @@
         "items": 17
       }
     },
-    "hiq": {
-      "feed": "https://watchctv.github.io/SmartNews/home-internet-iq.xml",
+    "iq": {
+      "feed": "https://watchctv.github.io/SmartNews/internet-iq.xml",
       "sources": [
         "hsi",
         "si"
@@ -4748,7 +4748,7 @@
           "item 52 thumbnail is WebP",
           "item 53 thumbnail is WebP"
         ],
-        "bytes": 529379,
+        "bytes": 529390,
         "items": 53
       }
     }
