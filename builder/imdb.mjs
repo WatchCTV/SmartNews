@@ -29,7 +29,7 @@ for (const it of Array.from(doc.getElementsByTagName('item'))) {
   const paras = [];
   for (const p of document.querySelectorAll('p')) {
     // One <p> can hold several lines (e.g. an "Edited and fact-checked by" note above the story).
-    for (const line of p.textContent.split('\n')) {
+    for (const line of p.textContent.replace(/✦ Edited and fact-checked by[^.]*\.(\s*Status:\s*Verified [\d/]+)?/, '').split('\n')) {
       const s = clean(line);
       if (words(s) >= 8 && !JUNK.test(s) && /[.!?…][”"’)]*$/.test(s)) paras.push(s);
     }
