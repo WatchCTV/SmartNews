@@ -8,7 +8,7 @@ SmartFormat 2.2 feeds for SmartNews, built from each site's WordPress REST API a
 | CableTV.com (refreshed) | https://watchctv.github.io/SmartNews/ctv.xml | Preview. News + entertainment editorial (actor rankings, weekly picks, renewals, kids, anime). Swap in after review (see below). |
 | HighSpeedInternet.com | https://watchctv.github.io/SmartNews/hsi.xml | New — not yet submitted. Internet + tech news: data reports, news, AI/security/networking explainers. |
 | SatelliteInternet.com | https://watchctv.github.io/SmartNews/si.xml | New — not yet submitted. |
-| Home Internet IQ (HSI + SI) | https://watchctv.github.io/SmartNews/home-internet-iq.xml | New — combined HSI and SI under the Home Internet IQ name (matches the YouTube channel). Items keep their own site links and bylines. |
+| Internet IQ (HSI + SI) | https://watchctv.github.io/SmartNews/internet-iq.xml | New — combined HSI and SI under the Internet IQ brand (same as the YouTube channel). Items keep their own site links and bylines. |
 
 Build status and every kept/skipped article with the reason: https://watchctv.github.io/SmartNews/ (and `report.json`).
 
@@ -25,7 +25,7 @@ Build status and every kept/skipped article with the reason: https://watchctv.gi
 4. Writes SmartFormat 2.2 XML with `snf:logo` / `snf:darkModeLogo`, `dc:creator` (real bylines from Yoast), `media:thumbnail`, full text in `content:encoded`.
 5. Validates against the 2.2 spec. **A feed with errors is not published** — the last good file stays up and the run fails so someone notices.
 
-The combined Home Internet IQ feed (`combined` in `builder/config.json`) merges the already-cleaned HSI and SI items, newest first, deduped by title. Its logo is static (`logos/hiq.png`, `logos/hiq-dark.png`).
+The combined Internet IQ feed (`combined` in `builder/config.json`) merges the already-cleaned HSI and SI items, newest first, deduped by title. Its logo is the official channel logo from the Internet IQ logo pack, rendered to 700×100 (`logos/internet-iq.png`, `logos/internet-iq-dark.png`).
 
 Every feed stops adding items at ~900 KB to stay under SmartFormat's ~1 MB limit (`maxBytes`).
 

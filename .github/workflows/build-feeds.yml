@@ -1,4 +1,4 @@
-name: Build SmartFormat feeds (CTV, HSI, SI, Home Internet IQ)
+name: Build SmartFormat feeds (CTV, HSI, SI, Internet IQ)
 # Builds ctv.xml (refreshed CTV preview), hsi.xml and si.xml from each site's WordPress REST API.
 # Does NOT touch feed.xml — that is the live CTV feed SmartNews ingests, built by fetch-feed.yml.
 on:
@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add ctv.xml hsi.xml si.xml home-internet-iq.xml logos report.json index.html 2>/dev/null || true
+          git add -A ctv.xml hsi.xml si.xml internet-iq.xml logos report.json index.html 2>/dev/null || true
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Build SmartFormat feeds $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

@@ -203,14 +203,14 @@
   ],
   "combined": [
     {
-      "key": "hiq",
-      "out": "home-internet-iq.xml",
-      "title": "Home Internet IQ",
+      "key": "iq",
+      "out": "internet-iq.xml",
+      "title": "Internet IQ",
       "link": "https://www.highspeedinternet.com/resources",
-      "description": "Home internet and tech news",
+      "description": "The smarter way to internet",
       "copyright": "© Clearlink. All rights reserved.",
-      "logo": "logos/hiq.png",
-      "darkLogo": "logos/hiq-dark.png",
+      "logo": "logos/internet-iq.png",
+      "darkLogo": "logos/internet-iq-dark.png",
       "ttl": 60,
       "maxItems": 80,
       "maxBytes": 900000,
@@ -218,7 +218,7 @@
         "hsi",
         "si"
       ],
-      "note": "Combined HighSpeedInternet.com + SatelliteInternet.com feed under the Home Internet IQ name (matches the YouTube channel). Items keep their own site links and bylines."
+      "note": "Internet IQ: combined HighSpeedInternet.com + SatelliteInternet.com feed (same brand as the YouTube channel). Items keep their own site links and bylines. Logo: official channel logo from the Internet IQ logo pack."
     }
   ]
 }
