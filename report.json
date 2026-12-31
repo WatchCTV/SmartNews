@@ -1,9 +1,32 @@
 {
-  "built": "2026-12-31T10:55:51.080Z",
+  "built": "2026-12-31T18:46:02.964Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
       "items": [
+        {
+          "title": "How To Watch the Postponed 2027 Rose Parade",
+          "link": "https://www.cabletv.com/sports/watch-rose-parade",
+          "date": "2026-12-31T17:59:02",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "Happy New Year! What Classic Films Are Entering the Public Domain in 2027?",
+          "link": "https://www.cabletv.com/news/public-domain-day-2027",
+          "date": "2026-12-31T14:00:51",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
         {
           "title": "The Best New Kids Movies Streaming in January 2027",
           "link": "https://www.cabletv.com/entertainment/new-kids-movies-to-stream-2",
@@ -78,18 +101,6 @@
           "date": "2026-12-29T14:00:33",
           "from": "ctv",
           "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "How To Watch the 2027 Rose Parade: Start Time, TV Channels, and Streaming",
-          "link": "https://www.cabletv.com/sports/watch-rose-parade",
-          "date": "2026-12-28T21:28:02",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
             "webp-inline-image",
             "webp-inline-image",
             "webp-inline-image"
@@ -449,16 +460,31 @@
           ]
         },
         {
-          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
-          "link": "https://www.cabletv.com/sports/watch-chicago-bulls",
-          "date": "2026-12-16T22:34:45",
+          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
+          "link": "https://www.cabletv.com/entertainment/yellowjackets-season-5-renewal",
+          "date": "2026-12-16T22:04:54",
           "from": "ctv",
-          "issues": []
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
         },
         {
           "title": "Skydance Brings Paramount Pictures Titles to Movies Anywhere, Opening Up Easier Movie Ownership",
           "link": "https://www.cabletv.com/news/paramount-movies-on-movies-anywhere",
           "date": "2026-12-16T21:32:50",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
+          "link": "https://www.cabletv.com/entertainment/steve-martin-movies-and-tv-shows",
+          "date": "2026-12-16T15:39:00",
           "from": "ctv",
           "issues": [
             "webp-inline-image",
@@ -492,6 +518,13 @@
           "title": "Is ‘Crystal Lake’ Returning for Season 2 After Big Streaming Numbers?",
           "link": "https://www.cabletv.com/news/crystal-lake-season-2",
           "date": "2026-12-15T19:59:58",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
+          "link": "https://www.cabletv.com/entertainment/where-to-watch-werwulf",
+          "date": "2026-12-15T19:56:01",
           "from": "ctv",
           "issues": []
         },
@@ -612,6 +645,10 @@
         }
       ],
       "skipped": [
+        {
+          "title": "New Year Savings: 2 Months Free Home Internet Plus a Free TV or Gift Card",
+          "why": "title: gift cards?"
+        },
         {
           "title": "New Year Savings: Fiber Internet Deal Pays Up to $300 Back on New Signups by January 6",
           "why": "title: \\bdeals?\\b"
@@ -869,6 +906,38 @@
           "why": "title: spiciest|steamiest|sexiest"
         },
         {
+          "title": "How To Watch Auburn Tigers Women’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "What Channel Is Women’s Sports Network On?",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch South Carolina Gamecocks Men’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Texas A&M Aggies Men’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch the 2026 College Football Conference Championship Games",
+          "why": "too old"
+        },
+        {
+          "title": "Where To Watch Only Murders in the Building: Season 6 Takes the Case to London",
+          "why": "too old"
+        },
+        {
+          "title": "Jeremy Allen White’s Best Roles: Top 10, Ranked",
+          "why": "too old"
+        },
+        {
+          "title": "The Best New Kids Movies Streaming in December",
+          "why": "too old"
+        },
+        {
           "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Nov. 30–Dec. 6, 2026)",
           "why": "too old"
         },
@@ -907,14 +976,6 @@
         {
           "title": "How To Watch the NFL Black Friday Game: Pittsburgh Steelers vs. Denver Broncos",
           "why": "too old; title: \\bvs\\.?\\s"
-        },
-        {
-          "title": "What Channel Is The Cowboy Channel On?",
-          "why": "too old"
-        },
-        {
-          "title": "Despite 2026 Price Hikes, Disney+ and Hulu Just Dropped a $5 Black Friday Deal",
-          "why": "too old; title: \\bdeals?\\b"
         },
         {
           "title": "Where to Watch ‘Ghosts’: Season 6 Gets a Twice-Weekly Schedule on CBS",
@@ -1001,7 +1062,7 @@
           "why": "too commercial (11 affiliate links, 11 CTAs)"
         },
         {
-          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
+          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
@@ -1013,19 +1074,11 @@
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
           "title": "The Best Florence Pugh Movies, Ranked by an Expert",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
           "title": "How To Watch NBA Games on TV: Your 2026-2027 Streaming & Channel Guide",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
-          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
@@ -1459,54 +1512,50 @@
         {
           "title": "How To Watch Boise State Broncos Men’s Basketball",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
-          "title": "How To Watch Colorado Buffaloes Men’s Basketball",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
         }
       ],
       "validation": {
         "errs": [],
         "warns": [
+          "item 1 body mentions a CTA phrase in prose (review)",
           "item 1 thumbnail is WebP",
           "item 2 thumbnail is WebP",
+          "item 3 thumbnail is WebP",
           "item 4 thumbnail is WebP",
-          "item 5 thumbnail is WebP",
           "item 6 thumbnail is WebP",
           "item 7 thumbnail is WebP",
           "item 8 thumbnail is WebP",
-          "item 9 body mentions a CTA phrase in prose (review)",
           "item 9 thumbnail is WebP",
           "item 10 thumbnail is WebP",
           "item 11 thumbnail is WebP",
-          "item 12 body mentions a CTA phrase in prose (review)",
           "item 12 thumbnail is WebP",
+          "item 13 body mentions a CTA phrase in prose (review)",
           "item 13 thumbnail is WebP",
-          "item 14 body mentions a CTA phrase in prose (review)",
+          "item 14 thumbnail is WebP",
           "item 15 body mentions a CTA phrase in prose (review)",
-          "item 15 thumbnail is WebP",
+          "item 16 body mentions a CTA phrase in prose (review)",
           "item 16 thumbnail is WebP",
-          "item 18 thumbnail is WebP",
+          "item 17 thumbnail is WebP",
           "item 19 thumbnail is WebP",
-          "item 20 body mentions a CTA phrase in prose (review)",
           "item 20 thumbnail is WebP",
           "item 21 body mentions a CTA phrase in prose (review)",
           "item 21 thumbnail is WebP",
+          "item 22 body mentions a CTA phrase in prose (review)",
           "item 22 thumbnail is WebP",
           "item 23 thumbnail is WebP",
           "item 24 thumbnail is WebP",
           "item 25 thumbnail is WebP",
           "item 26 thumbnail is WebP",
           "item 27 thumbnail is WebP",
-          "item 28 body mentions a CTA phrase in prose (review)",
-          "item 29 thumbnail is WebP",
+          "item 28 thumbnail is WebP",
+          "item 29 body mentions a CTA phrase in prose (review)",
           "item 30 thumbnail is WebP",
           "item 31 thumbnail is WebP",
           "item 32 thumbnail is WebP",
-          "item 33 body mentions a CTA phrase in prose (review)",
           "item 33 thumbnail is WebP",
           "item 34 body mentions a CTA phrase in prose (review)",
           "item 34 thumbnail is WebP",
+          "item 35 body mentions a CTA phrase in prose (review)",
           "item 35 thumbnail is WebP",
           "item 36 thumbnail is WebP",
           "item 37 thumbnail is WebP",
@@ -1514,11 +1563,11 @@
           "item 39 thumbnail is WebP",
           "item 40 thumbnail is WebP",
           "item 41 thumbnail is WebP",
-          "item 42 body mentions a CTA phrase in prose (review)",
           "item 42 thumbnail is WebP",
+          "item 43 body mentions a CTA phrase in prose (review)",
           "item 43 thumbnail is WebP",
           "item 44 thumbnail is WebP",
-          "item 46 thumbnail is WebP",
+          "item 45 thumbnail is WebP",
           "item 47 thumbnail is WebP",
           "item 48 thumbnail is WebP",
           "item 49 thumbnail is WebP",
@@ -1535,19 +1584,22 @@
           "item 60 thumbnail is WebP",
           "item 61 thumbnail is WebP",
           "item 62 thumbnail is WebP",
-          "item 63 thumbnail is WebP"
+          "item 63 thumbnail is WebP",
+          "item 64 thumbnail is WebP",
+          "item 65 thumbnail is WebP",
+          "item 66 thumbnail is WebP"
         ],
-        "bytes": 896452,
-        "items": 63
+        "bytes": 896513,
+        "items": 66
       }
     },
     "hsi": {
       "feed": "https://watchctv.github.io/SmartNews/hsi.xml",
       "items": [
         {
-          "title": "How Many Starlink Satellites Are in Orbit as of December 18?",
-          "link": "https://www.highspeedinternet.com/resources/how-many-starlink-satellites-are-in-orbit-december-18-2026",
-          "date": "2026-12-18T22:21:25",
+          "title": "How Many Starlink Satellites Are in Orbit as of December 30?",
+          "link": "https://www.highspeedinternet.com/resources/how-many-starlink-satellites-are-in-orbit-december-30-2026",
+          "date": "2026-12-31T01:31:09",
           "from": "hsi",
           "issues": []
         },
@@ -1800,6 +1852,10 @@
         }
       ],
       "skipped": [
+        {
+          "title": "How Many Starlink Satellites Are in Orbit as of December 18?",
+          "why": "older entry in a weekly series"
+        },
         {
           "title": "How Many Starlink Satellites Are in Orbit as of December 11?",
           "why": "older entry in a weekly series"
@@ -2107,10 +2163,6 @@
         {
           "title": "How To Video Call From a Laptop",
           "why": "title: ^how to (set up|cancel|video call)\\b"
-        },
-        {
-          "title": "Get a Starlink Mini for Just $16 per Month",
-          "why": "excluded category; title: ^(get|save|celebrate)\\b"
         },
         {
           "title": "Get a Starlink Mini for Just $16 per Month",
@@ -2884,7 +2936,7 @@
           "item 35 thumbnail is WebP",
           "item 36 thumbnail is WebP"
         ],
-        "bytes": 421619,
+        "bytes": 421656,
         "items": 36
       }
     },
@@ -4214,6 +4266,13 @@
       ],
       "items": [
         {
+          "title": "How Many Starlink Satellites Are in Orbit as of December 30?",
+          "link": "https://www.highspeedinternet.com/resources/how-many-starlink-satellites-are-in-orbit-december-30-2026",
+          "date": "2026-12-31T01:31:09",
+          "from": "hsi",
+          "issues": []
+        },
+        {
           "title": "How Does Fixed Wireless Internet Work?",
           "link": "https://www.satelliteinternet.com/resources/how-does-fixed-wireless-work/",
           "date": "2026-12-28T23:48:57",
@@ -4235,13 +4294,6 @@
           "issues": [
             "webp-inline-image"
           ]
-        },
-        {
-          "title": "How Many Starlink Satellites Are in Orbit as of December 18?",
-          "link": "https://www.highspeedinternet.com/resources/how-many-starlink-satellites-are-in-orbit-december-18-2026",
-          "date": "2026-12-18T22:21:25",
-          "from": "hsi",
-          "issues": []
         },
         {
           "title": "Find Out How Much You’ll Pay With Starlink Dynamic Pricing",
@@ -4629,7 +4681,7 @@
       "validation": {
         "errs": [],
         "warns": [
-          "item 3 thumbnail is WebP",
+          "item 1 thumbnail is WebP",
           "item 4 thumbnail is WebP",
           "item 5 thumbnail is WebP",
           "item 7 thumbnail is WebP",
@@ -4668,7 +4720,7 @@
           "item 52 thumbnail is WebP",
           "item 53 thumbnail is WebP"
         ],
-        "bytes": 529381,
+        "bytes": 529418,
         "items": 53
       }
     }
