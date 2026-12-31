@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-31T02:42:37.175Z",
+  "built": "2026-12-31T10:55:51.080Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -2113,6 +2113,10 @@
           "why": "excluded category; title: ^(get|save|celebrate)\\b"
         },
         {
+          "title": "Get a Starlink Mini for Just $16 per Month",
+          "why": "excluded category; title: ^(get|save|celebrate)\\b"
+        },
+        {
           "title": "How To Teach Video Calling When You Can’t Be There",
           "why": "excluded category"
         },
@@ -2818,10 +2822,6 @@
         },
         {
           "title": "5 Fast Fixes for T-Mobile 5G Home Internet",
-          "why": "too old"
-        },
-        {
-          "title": "How to Get Wi-Fi While Camping",
           "why": "too old"
         },
         {
