@@ -1,9 +1,32 @@
 {
-  "built": "2027-01-01T17:25:23.654Z",
+  "built": "2027-01-01T23:38:04.410Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
       "items": [
+        {
+          "title": "How To Watch the Postponed 2027 Rose Parade",
+          "link": "https://www.cabletv.com/sports/watch-rose-parade",
+          "date": "2027-01-01T18:43:02",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "New Year Savings: Get a Free iPhone 18 Pro With a Trade-In",
+          "link": "https://www.cabletv.com/news/xfinity-mobile-iphone-18-pro-deal",
+          "date": "2027-01-01T14:36:28",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
         {
           "title": "NFL Schedule This Week: Your TV Guide to Every Week 17 Game",
           "link": "https://www.cabletv.com/sports/nfl-schedule-this-week",
@@ -32,16 +55,18 @@
           ]
         },
         {
-          "title": "How To Watch the Postponed 2027 Rose Parade",
-          "link": "https://www.cabletv.com/sports/watch-rose-parade",
-          "date": "2026-12-31T17:59:02",
+          "title": "How To Watch Notre Dame Football",
+          "link": "https://www.cabletv.com/sports/how-to-watch-notre-dame-football",
+          "date": "2027-01-01T13:02:15",
           "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
+          "issues": []
+        },
+        {
+          "title": "What Channel Is ABC On?",
+          "link": "https://www.cabletv.com/entertainment/what-channel-is-abc",
+          "date": "2027-01-01T13:01:55",
+          "from": "ctv",
+          "issues": []
         },
         {
           "title": "Happy New Year! What Classic Films Are Entering the Public Domain in 2027?",
@@ -437,13 +462,6 @@
           "issues": []
         },
         {
-          "title": "How To Watch the Denver Nuggets in 2026–2027",
-          "link": "https://www.cabletv.com/sports/watch-denver-nuggets",
-          "date": "2026-12-17T16:27:02",
-          "from": "ctv",
-          "issues": []
-        },
-        {
           "title": "Optimum Officially Files For Chapter 11 Bankruptcy: What It Means For Customers and Your Service",
           "link": "https://www.cabletv.com/news/optimum-files-bankruptcy",
           "date": "2026-12-17T13:25:13",
@@ -454,16 +472,31 @@
           ]
         },
         {
-          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
-          "link": "https://www.cabletv.com/sports/watch-chicago-bulls",
-          "date": "2026-12-16T22:34:45",
+          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
+          "link": "https://www.cabletv.com/entertainment/yellowjackets-season-5-renewal",
+          "date": "2026-12-16T22:04:54",
           "from": "ctv",
-          "issues": []
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
         },
         {
           "title": "Skydance Brings Paramount Pictures Titles to Movies Anywhere, Opening Up Easier Movie Ownership",
           "link": "https://www.cabletv.com/news/paramount-movies-on-movies-anywhere",
           "date": "2026-12-16T21:32:50",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
+          "link": "https://www.cabletv.com/entertainment/steve-martin-movies-and-tv-shows",
+          "date": "2026-12-16T15:39:00",
           "from": "ctv",
           "issues": [
             "webp-inline-image",
@@ -497,6 +530,13 @@
           "title": "Is ‘Crystal Lake’ Returning for Season 2 After Big Streaming Numbers?",
           "link": "https://www.cabletv.com/news/crystal-lake-season-2",
           "date": "2026-12-15T19:59:58",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
+          "link": "https://www.cabletv.com/entertainment/where-to-watch-werwulf",
+          "date": "2026-12-15T19:56:01",
           "from": "ctv",
           "issues": []
         },
@@ -854,16 +894,44 @@
           "why": "title: ^how to use\\b"
         },
         {
+          "title": "The Disney+/Hulu “Merger” is Here, But It’s Not What Subscribers Expected.",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Boise State Broncos Men’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Colorado Buffaloes Men’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Dayton Flyers Men’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Florida State Seminoles Men’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Georgetown Hoyas Men’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Memphis Tigers Men’s Basketball",
+          "why": "too old"
+        },
+        {
           "title": "Missed Black Friday? Optimum Just Extended Its Biggest Holiday Deals Into Cyber Week (Including $600 Gift Cards)",
-          "why": "title: \\bdeals?\\b"
+          "why": "too old; title: \\bdeals?\\b"
         },
         {
           "title": "How To Watch the 2026 Big Ten Football Championship: Indiana vs. UCLA",
-          "why": "title: \\bvs\\.?\\s"
+          "why": "too old; title: \\bvs\\.?\\s"
         },
         {
           "title": "How To Watch the 2026 Mountain West Football Championship: North Dakota State vs. New Mexico",
-          "why": "title: \\bvs\\.?\\s"
+          "why": "too old; title: \\bvs\\.?\\s"
         },
         {
           "title": "How To Watch Arkansas Razorbacks Women’s Basketball",
@@ -974,6 +1042,18 @@
           "why": "too commercial (12 affiliate links, 12 CTAs)"
         },
         {
+          "title": "What Channel Is NBC On?",
+          "why": "too commercial (14 affiliate links, 6 CTAs)"
+        },
+        {
+          "title": "What Channel Is FOX On?",
+          "why": "too commercial (13 affiliate links, 10 CTAs)"
+        },
+        {
+          "title": "What Channel Is CBS On?",
+          "why": "too commercial (14 affiliate links, 10 CTAs)"
+        },
+        {
           "title": "Where to Watch ‘Ghosts’: Season 6 Gets a Twice-Weekly Schedule on CBS",
           "why": "too commercial (11 affiliate links, 10 CTAs)"
         },
@@ -1050,11 +1130,15 @@
           "why": "too commercial (10 affiliate links, 10 CTAs)"
         },
         {
+          "title": "How To Watch the Denver Nuggets in 2026–2027",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
+        },
+        {
           "title": "Where To Watch “The Pitt”: Season 3 Will Be Streaming Soon",
           "why": "too commercial (11 affiliate links, 11 CTAs)"
         },
         {
-          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
+          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
@@ -1066,19 +1150,11 @@
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
-          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
           "title": "The Best Florence Pugh Movies, Ranked by an Expert",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
           "title": "How To Watch NBA Games on TV: Your 2026-2027 Streaming & Channel Guide",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
-          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
@@ -1493,12 +1569,12 @@
       "validation": {
         "errs": [],
         "warns": [
+          "item 1 body mentions a CTA phrase in prose (review)",
+          "item 1 thumbnail is WebP",
           "item 2 thumbnail is WebP",
-          "item 4 body mentions a CTA phrase in prose (review)",
           "item 4 thumbnail is WebP",
-          "item 5 thumbnail is WebP",
           "item 6 thumbnail is WebP",
-          "item 7 thumbnail is WebP",
+          "item 7 body mentions a CTA phrase in prose (review)",
           "item 8 thumbnail is WebP",
           "item 9 thumbnail is WebP",
           "item 10 thumbnail is WebP",
@@ -1506,44 +1582,45 @@
           "item 12 thumbnail is WebP",
           "item 13 thumbnail is WebP",
           "item 14 thumbnail is WebP",
-          "item 15 body mentions a CTA phrase in prose (review)",
           "item 15 thumbnail is WebP",
           "item 16 thumbnail is WebP",
-          "item 17 body mentions a CTA phrase in prose (review)",
+          "item 17 thumbnail is WebP",
           "item 18 body mentions a CTA phrase in prose (review)",
           "item 18 thumbnail is WebP",
           "item 19 thumbnail is WebP",
-          "item 20 thumbnail is WebP",
+          "item 20 body mentions a CTA phrase in prose (review)",
           "item 21 body mentions a CTA phrase in prose (review)",
           "item 21 thumbnail is WebP",
-          "item 22 body mentions a CTA phrase in prose (review)",
           "item 22 thumbnail is WebP",
           "item 23 thumbnail is WebP",
+          "item 24 body mentions a CTA phrase in prose (review)",
           "item 24 thumbnail is WebP",
+          "item 25 body mentions a CTA phrase in prose (review)",
           "item 25 thumbnail is WebP",
           "item 26 thumbnail is WebP",
           "item 27 thumbnail is WebP",
           "item 28 thumbnail is WebP",
-          "item 29 body mentions a CTA phrase in prose (review)",
+          "item 29 thumbnail is WebP",
           "item 30 thumbnail is WebP",
           "item 31 thumbnail is WebP",
-          "item 32 thumbnail is WebP",
+          "item 32 body mentions a CTA phrase in prose (review)",
           "item 33 thumbnail is WebP",
-          "item 34 body mentions a CTA phrase in prose (review)",
           "item 34 thumbnail is WebP",
-          "item 35 body mentions a CTA phrase in prose (review)",
           "item 35 thumbnail is WebP",
           "item 36 thumbnail is WebP",
+          "item 37 body mentions a CTA phrase in prose (review)",
           "item 37 thumbnail is WebP",
+          "item 38 body mentions a CTA phrase in prose (review)",
           "item 38 thumbnail is WebP",
           "item 39 thumbnail is WebP",
           "item 40 thumbnail is WebP",
           "item 41 thumbnail is WebP",
           "item 42 thumbnail is WebP",
-          "item 43 body mentions a CTA phrase in prose (review)",
           "item 43 thumbnail is WebP",
           "item 44 thumbnail is WebP",
           "item 45 thumbnail is WebP",
+          "item 46 body mentions a CTA phrase in prose (review)",
+          "item 46 thumbnail is WebP",
           "item 47 thumbnail is WebP",
           "item 48 thumbnail is WebP",
           "item 49 thumbnail is WebP",
@@ -1561,10 +1638,14 @@
           "item 61 thumbnail is WebP",
           "item 62 thumbnail is WebP",
           "item 63 thumbnail is WebP",
-          "item 64 thumbnail is WebP"
+          "item 64 thumbnail is WebP",
+          "item 65 thumbnail is WebP",
+          "item 66 thumbnail is WebP",
+          "item 67 thumbnail is WebP",
+          "item 68 thumbnail is WebP"
         ],
-        "bytes": 896613,
-        "items": 64
+        "bytes": 894283,
+        "items": 68
       }
     },
     "hsi": {
