@@ -1,9 +1,36 @@
 {
-  "built": "2027-01-01T08:20:21.398Z",
+  "built": "2027-01-01T17:25:23.654Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
       "items": [
+        {
+          "title": "NFL Schedule This Week: Your TV Guide to Every Week 17 Game",
+          "link": "https://www.cabletv.com/sports/nfl-schedule-this-week",
+          "date": "2027-01-01T13:02:37",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
+        {
+          "title": "How To Watch the 2026 NFL Christmas Games on Netflix",
+          "link": "https://www.cabletv.com/sports/watch-netflix-nfl-christmas",
+          "date": "2027-01-01T13:02:26",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "How To Watch Football on Christmas 2026",
+          "link": "https://www.cabletv.com/sports/watch-football-on-christmas",
+          "date": "2027-01-01T13:02:21",
+          "from": "ctv",
+          "issues": [
+            "webp-inline-image",
+            "webp-inline-image"
+          ]
+        },
         {
           "title": "How To Watch the Postponed 2027 Rose Parade",
           "link": "https://www.cabletv.com/sports/watch-rose-parade",
@@ -44,17 +71,6 @@
           "date": "2026-12-30T16:39:38",
           "from": "ctv",
           "issues": [
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "NFL Schedule This Week: Your TV Guide to Every Week 17 Game",
-          "link": "https://www.cabletv.com/sports/nfl-schedule-this-week",
-          "date": "2026-12-30T15:12:28",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
             "webp-inline-image"
           ]
         },
@@ -170,26 +186,6 @@
           ]
         },
         {
-          "title": "How To Watch Football on Christmas 2026",
-          "link": "https://www.cabletv.com/sports/watch-football-on-christmas",
-          "date": "2026-12-23T04:26:06",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "How To Watch the 2026 NFL Christmas Games on Netflix",
-          "link": "https://www.cabletv.com/sports/watch-netflix-nfl-christmas",
-          "date": "2026-12-23T03:19:11",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image"
-          ]
-        },
-        {
           "title": "Will There Be Another Season of ‘The Pitt’? Here’s what we know",
           "link": "https://www.cabletv.com/entertainment/the-pitt-season-4-renewal",
           "date": "2026-12-23T00:29:23",
@@ -287,7 +283,6 @@
           "from": "ctv",
           "issues": [
             "webp-inline-image",
-            "webp-inline-image",
             "webp-inline-image"
           ]
         },
@@ -297,7 +292,6 @@
           "date": "2026-12-21T15:57:21",
           "from": "ctv",
           "issues": [
-            "webp-inline-image",
             "webp-inline-image"
           ]
         },
@@ -460,31 +454,16 @@
           ]
         },
         {
-          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
-          "link": "https://www.cabletv.com/entertainment/yellowjackets-season-5-renewal",
-          "date": "2026-12-16T22:04:54",
+          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
+          "link": "https://www.cabletv.com/sports/watch-chicago-bulls",
+          "date": "2026-12-16T22:34:45",
           "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
+          "issues": []
         },
         {
           "title": "Skydance Brings Paramount Pictures Titles to Movies Anywhere, Opening Up Easier Movie Ownership",
           "link": "https://www.cabletv.com/news/paramount-movies-on-movies-anywhere",
           "date": "2026-12-16T21:32:50",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
-          "link": "https://www.cabletv.com/entertainment/steve-martin-movies-and-tv-shows",
-          "date": "2026-12-16T15:39:00",
           "from": "ctv",
           "issues": [
             "webp-inline-image",
@@ -522,13 +501,6 @@
           "issues": []
         },
         {
-          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
-          "link": "https://www.cabletv.com/entertainment/where-to-watch-werwulf",
-          "date": "2026-12-15T19:56:01",
-          "from": "ctv",
-          "issues": []
-        },
-        {
           "title": "TV Viewing Is Changing, and Fans Have a Lot to Say About It",
           "link": "https://www.cabletv.com/news/tv-viewing-experience-survey",
           "date": "2026-12-15T00:43:56",
@@ -561,6 +533,13 @@
           "title": "WISH-TV and MyINDY-TV 23 Return to DIRECTV After Nearly 7 Years",
           "link": "https://www.cabletv.com/news/wish-tv-back-on-directv",
           "date": "2026-12-11T21:17:30",
+          "from": "ctv",
+          "issues": []
+        },
+        {
+          "title": "Where to Watch ‘Jumanji: Open World’: The Game Finally Breaks Out Into the Real World",
+          "link": "https://www.cabletv.com/entertainment/where-to-watch-jumanji-open-world",
+          "date": "2026-12-11T15:37:49",
           "from": "ctv",
           "issues": []
         },
@@ -625,17 +604,6 @@
           "title": "What the Hulu–Disney+ App Merger Means for TV Fans so Far",
           "link": "https://www.cabletv.com/news/disney-plus-hulu-app-merger",
           "date": "2026-12-03T22:26:57",
-          "from": "ctv",
-          "issues": [
-            "webp-inline-image",
-            "webp-inline-image",
-            "webp-inline-image"
-          ]
-        },
-        {
-          "title": "The Disney+/Hulu “Merger” is Here, But It’s Not What Subscribers Expected.",
-          "link": "https://www.cabletv.com/news/disney-plus-live-tv-rollout",
-          "date": "2026-12-02T22:06:39",
           "from": "ctv",
           "issues": [
             "webp-inline-image",
@@ -898,12 +866,36 @@
           "why": "title: \\bvs\\.?\\s"
         },
         {
+          "title": "How To Watch Arkansas Razorbacks Women’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Florida Gators Women’s Basketball",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Notre Dame Fighting Irish Men’s Basketball",
+          "why": "too old"
+        },
+        {
           "title": "How To Watch the 2026 SEC Football Championship: Georgia vs. Texas",
-          "why": "title: \\bvs\\.?\\s"
+          "why": "too old; title: \\bvs\\.?\\s"
+        },
+        {
+          "title": "From Princesses to Monsters: The 7 Best Anne Hathaway Movies and TV Shows",
+          "why": "too old"
+        },
+        {
+          "title": "How To Watch Oklahoma Sooners Men’s Basketball",
+          "why": "too old"
         },
         {
           "title": "Hot Love on Ice: The Spiciest Heated Rivalry Episodes",
-          "why": "title: spiciest|steamiest|sexiest"
+          "why": "too old; title: spiciest|steamiest|sexiest"
+        },
+        {
+          "title": "2026 Major Sports Events TV Schedule: How To Watch the Biggest Competitions",
+          "why": "too old"
         },
         {
           "title": "Xfinity Announces Bill Increases for TV, Phone Customers",
@@ -978,28 +970,8 @@
           "why": "too old; title: \\bdeals?\\b"
         },
         {
-          "title": "Where To Watch ‘Violent Night 2’: Theaters and Streaming Rights",
-          "why": "too old"
-        },
-        {
-          "title": "Are Media Mergers Good for TV Fans? The Hidden Truth Behind Modern Streaming.",
-          "why": "too old"
-        },
-        {
-          "title": "Peacock’s $2.99 Black Friday Deal Sounds Great — Until You See What’s Missing",
-          "why": "too old; title: \\bdeals?\\b"
-        },
-        {
-          "title": "How One California Bar Is Preparing For The First-Ever NFL Thanksgiving Eve Game",
-          "why": "too old"
-        },
-        {
-          "title": "How To Watch Creighton Bluejays Women’s Basketball",
-          "why": "too old"
-        },
-        {
-          "title": "How To Watch the NFL Black Friday Game: Pittsburgh Steelers vs. Denver Broncos",
-          "why": "too old; title: \\bvs\\.?\\s"
+          "title": "How To Watch the NFL Playoffs in 2027",
+          "why": "too commercial (12 affiliate links, 12 CTAs)"
         },
         {
           "title": "Where to Watch ‘Ghosts’: Season 6 Gets a Twice-Weekly Schedule on CBS",
@@ -1016,10 +988,6 @@
         {
           "title": "How To Watch the 2027 Super Bowl",
           "why": "too commercial (11 affiliate links, 12 CTAs)"
-        },
-        {
-          "title": "How To Watch the NFL Playoffs in 2027",
-          "why": "too commercial (14 affiliate links, 12 CTAs)"
         },
         {
           "title": "Where to Watch ‘The Rockford Files’: David Boreanaz’s Reboot on NBC and Peacock",
@@ -1086,7 +1054,7 @@
           "why": "too commercial (11 affiliate links, 11 CTAs)"
         },
         {
-          "title": "How To Watch the 2026–2027 Chicago Bulls Season",
+          "title": "Will There Be Another Season of ‘Yellowjackets’? Here’s the Buzz",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
@@ -1098,11 +1066,19 @@
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
+          "title": "He Hates These Cans! Steve Martin’s Best Movie and TV Roles, Ranked",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
+        },
+        {
           "title": "The Best Florence Pugh Movies, Ranked by an Expert",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
           "title": "How To Watch NBA Games on TV: Your 2026-2027 Streaming & Channel Guide",
+          "why": "feed size budget reached (~1MB SmartFormat limit)"
+        },
+        {
+          "title": "Where to Watch ‘Werwulf’: Robert Eggers’ Christmas Day Horror is Spoken in Middle English",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
@@ -1171,7 +1147,7 @@
         },
         {
           "title": "How To Watch Monday Night Football: 2026 Schedule & TV Plans",
-          "why": "too commercial (13 affiliate links, 12 CTAs)"
+          "why": "too commercial (11 affiliate links, 12 CTAs)"
         },
         {
           "title": "What To Watch This Week: Stream Our Top 7 TV and Movie Picks (Dec. 14–20)",
@@ -1204,10 +1180,6 @@
         {
           "title": "Where to Watch ‘The Masked Singer’ Season 15: A New Production Company Takes the Stage",
           "why": "too commercial (11 affiliate links, 10 CTAs)"
-        },
-        {
-          "title": "Where to Watch ‘Jumanji: Open World’: The Game Finally Breaks Out Into the Real World",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
         },
         {
           "title": "How To Watch the NBA on MLK Day 2027",
@@ -1516,36 +1488,15 @@
         {
           "title": "How To Watch Fairfield Stags Women’s Basketball",
           "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
-          "title": "How To Watch Georgia Bulldogs Women’s Basketball",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
-          "title": "How To Watch the 2026 Concacaf W Championship",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
-          "title": "Tom Cruise’s Best Roles in Movies: Top Ten Most Rewatchable Films",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
-          "title": "Big Guy, Bigger Chaos: David Harbour’s 10 Best Movies and TV Shows, Ranked",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
-        },
-        {
-          "title": "How To Watch Boise State Broncos Men’s Basketball",
-          "why": "feed size budget reached (~1MB SmartFormat limit)"
         }
       ],
       "validation": {
         "errs": [],
         "warns": [
-          "item 1 body mentions a CTA phrase in prose (review)",
-          "item 1 thumbnail is WebP",
           "item 2 thumbnail is WebP",
-          "item 3 thumbnail is WebP",
+          "item 4 body mentions a CTA phrase in prose (review)",
           "item 4 thumbnail is WebP",
+          "item 5 thumbnail is WebP",
           "item 6 thumbnail is WebP",
           "item 7 thumbnail is WebP",
           "item 8 thumbnail is WebP",
@@ -1553,13 +1504,14 @@
           "item 10 thumbnail is WebP",
           "item 11 thumbnail is WebP",
           "item 12 thumbnail is WebP",
-          "item 13 body mentions a CTA phrase in prose (review)",
           "item 13 thumbnail is WebP",
           "item 14 thumbnail is WebP",
           "item 15 body mentions a CTA phrase in prose (review)",
-          "item 16 body mentions a CTA phrase in prose (review)",
+          "item 15 thumbnail is WebP",
           "item 16 thumbnail is WebP",
-          "item 17 thumbnail is WebP",
+          "item 17 body mentions a CTA phrase in prose (review)",
+          "item 18 body mentions a CTA phrase in prose (review)",
+          "item 18 thumbnail is WebP",
           "item 19 thumbnail is WebP",
           "item 20 thumbnail is WebP",
           "item 21 body mentions a CTA phrase in prose (review)",
@@ -1609,12 +1561,10 @@
           "item 61 thumbnail is WebP",
           "item 62 thumbnail is WebP",
           "item 63 thumbnail is WebP",
-          "item 64 thumbnail is WebP",
-          "item 65 thumbnail is WebP",
-          "item 66 thumbnail is WebP"
+          "item 64 thumbnail is WebP"
         ],
-        "bytes": 896513,
-        "items": 66
+        "bytes": 896613,
+        "items": 64
       }
     },
     "hsi": {
