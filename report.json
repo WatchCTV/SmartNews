@@ -1,5 +1,5 @@
 {
-  "built": "2027-01-01T23:38:04.410Z",
+  "built": "2027-01-02T06:16:03.821Z",
   "sites": {
     "ctv": {
       "feed": "https://watchctv.github.io/SmartNews/ctv.xml",
@@ -892,6 +892,10 @@
         {
           "title": "How to Use YouTube Kids: Setting Up Parental Controls and Best Practices",
           "why": "title: ^how to use\\b"
+        },
+        {
+          "title": "Big Guy, Bigger Chaos: David Harbour’s 10 Best Movies and TV Shows, Ranked",
+          "why": "too old"
         },
         {
           "title": "The Disney+/Hulu “Merger” is Here, But It’s Not What Subscribers Expected.",
